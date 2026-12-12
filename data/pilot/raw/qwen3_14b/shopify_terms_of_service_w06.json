@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "shopify_terms_of_service",
+ "window": 6,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "1a9ab4c7f464cd1ffcc91b0f67045b1a5d6367b68170789e6f976b3273d6e2a7",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the documents it incorporates by reference (including the AUP)\", \"target\": \"AUP\", \"type\": \"incorporates\"}]}",
+ "done_reason": "stop"
+}

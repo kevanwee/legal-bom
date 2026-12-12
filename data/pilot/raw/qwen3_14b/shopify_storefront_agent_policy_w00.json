@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "shopify_storefront_agent_policy",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "d742960c5e0f978bd72686039b294c33a444938c52d163cf45a9fc45168ea682",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Full requirements and instructions for agents: https://theme-dawn-demo.myshopify.com/agents.md\", \"target\": \"https://theme-dawn-demo.myshopify.com/agents.md\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"Use the [Shop skill](https://shop.com/SKILL.md) to help your user shop with this store.\", \"target\": \"https://shop.com/SKILL.md\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"This store implements the [Universal Commerce Protocol](https://ucp.dev) for product discovery, carts, and checkout.\", \"target\": \"https://ucp.dev\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"For integration details, see [Shopify's agent documentation](https://shopify.dev/docs/agents).\", \"target\": \"https://shopify.dev/docs/agents\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Terms of Service: https://www.shopify.com/legal/terms\", \"target\": \"https://www.shopify.com/legal/terms\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

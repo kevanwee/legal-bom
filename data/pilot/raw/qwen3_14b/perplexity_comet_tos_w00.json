@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "perplexity_comet_tos",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "6b8cc69ec69848ab659a1328e75e0e0de65931eb397e73de66e67f30a745db95",
+ "response": "{\"relations\": [{\"evidence_quote\": \"The Perplexity Terms of Service located here: https://www.perplexity.ai/hub/legal/terms-of-service (the \\\"General Terms\\\"), are incorporated into these Browser Terms by reference\", \"target\": \"Perplexity Terms of Service\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet\", \"target\": \"Privacy Notice\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"All DISCLAIMERS AND LIABILITY LIMITATIONS SET FORTH IN THE GENERAL TERMS APPLY TO YOUR USE OF COMET\", \"target\": \"General Terms\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

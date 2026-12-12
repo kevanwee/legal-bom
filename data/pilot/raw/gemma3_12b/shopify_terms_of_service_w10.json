@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "shopify_terms_of_service",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "b04e221af60b30d33e908954210f9ec5670e3ac0d2115a437777ca1d8af26100",
+ "response": "{\"relations\": [{\"evidence_quote\": \"as outlined in the Shop Merchant Guidelines (as may be amended from time to time)\", \"target\": \"Shop Merchant Guidelines\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Your Materials and your use of Shop must comply at all times with our Shop App Merchant Guidelines, these Terms of Service, the Additional Terms, all other applicable policies and guidelines, and applicable law.\", \"target\": \"Shop App Merchant Guidelines\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Your Materials and your use of Shop must comply at all times with our Shop App Merchant Guidelines, these Terms of Service, the Additional Terms, all other applicable policies and guidelines, and applicable law.\", \"target\": \"Additional Terms\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Your Materials and your use of Shop must comply at all times with our Shop App Merchant Guidelines, these Terms of Service, the Additional Terms, all other applicable policies and guidelines, and applicable law.\", \"target\": \"applicable law\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Information connected with a Shop User’s Shop Account is subject to the Consumer Terms of Service and Consumer Privacy Policy.\", \"target\": \"Consumer Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Information connected with a Shop User’s Shop Account is subject to the Consumer Terms of Service and Consumer Privacy Policy.\", \"target\": \"Consumer Privacy Policy\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"In addition to these Terms of Service, you also agree to be bound by the additional service-specific terms applicable to services you purchase from, or that are provided by, Third Party Providers.\", \"target\": \"additional service-specific terms\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Your use of Third Party Services is entirely at your own risk and discretion, and it is your responsibility to read the terms and conditions between you and the Third Party Providers.\", \"target\": \"terms and conditions\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"tax calculators should be used for reference only and not as a substitute for independent tax advice\", \"target\": \"independent tax advice\", \"type\": \"overrides\"}, {\"evidence_quote\": \"Your use of the Services is subject to your acceptance of the Google Maps and Earth Enterprise Universal Acceptable\", \"target\": \"Google Maps and Earth Enterprise Universal Acceptable\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 12,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "8e1082bbef0546a23d48882392ad1f2d2a5d67ab8a9285f909c52f4c74dbd1a7",
+ "response": "{\"relations\": [{\"evidence_quote\": \"JAMS shall administer the appeal consistent with its Optional Arbitration Appeal Procedures, which are incorporated into this agreement by reference.\", \"target\": \"JAMS Optional Arbitration Appeal Procedures\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"you consent to receiving such text messages in accordance with Section 11.1 below.\", \"target\": \"Section 11.1\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"you may opt out of receiving text messages from us at any time. If you do not choose to opt out, we may contact you as outlined in our Privacy Notice.\", \"target\": \"Privacy Notice\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"you are not required to provide this consent as a condition of purchasing any Offerings or Services.\", \"target\": \"applicable law\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"you shall and hereby do waive California Civil Code Section 1542\", \"target\": \"California Civil Code Section 1542\", \"type\": \"overrides\"}]}",
+ "done_reason": "stop"
+}

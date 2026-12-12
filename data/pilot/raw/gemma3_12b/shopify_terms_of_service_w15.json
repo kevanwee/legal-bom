@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "shopify_terms_of_service",
+ "window": 15,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "cb4154eeaf3b053699acfe97d16f22a9ecd38fa5a033fffbfbcd68423383e5fe",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the Terms of Service\", \"target\": \"Terms of Service\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

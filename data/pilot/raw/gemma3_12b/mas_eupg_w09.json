@@ -1,0 +1,16 @@
+{
+ "model": "gemma3:12b",
+ "component": "mas_eupg",
+ "window": 9,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "aab43fa8b97d15cb85c5ea3e1fe984166a233cbc90a980eea83db407ca61c498",
+ "response": "{\"relations\": [{\"evidence_quote\": \"all the information set out in paragraph 3.18 except limbs (e), (f) and (g)\", \"target\": \"paragraph 3.18\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"records of correspondences22\", \"target\": \"correspondences22\", \"type\": \"implied_by_law\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

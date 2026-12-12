@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "mas_eupg",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "072522b30e154f8eb7e95620ecc5f11c51a4eb6ba3b0ffe0a4329df7a1d3de6c",
+ "response": "{\"relations\": [{\"evidence_quote\": \"in the Terms and Conditions provided to an account holder for any new protected account issued\", \"target\": \"Terms and Conditions\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"duties of the account holder and account user as set out in Section 3\", \"target\": \"Section 3\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"duties of the responsible FI as set out in Section 4\", \"target\": \"Section 4\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"Subject to paragraph 4.11\", \"target\": \"paragraph 4.11\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"in accordance with paragraph 3.1\", \"target\": \"paragraph 3.1\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

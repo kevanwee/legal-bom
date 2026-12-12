@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "sg_cpfta_2003",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "399e5e55ac5749bee44538d0440793af9349ff547c0981851c8eae3bbc6bc09d",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Where an applicable agreement has been entered into in writing and a copy of the applicable agreement has not been given to the consumer, refusing to give the consumer a copy of the applicable agreement upon the consumer’s request.\", \"target\": \"applicable agreement\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

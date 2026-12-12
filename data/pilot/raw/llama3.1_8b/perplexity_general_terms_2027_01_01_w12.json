@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 12,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "8e1082bbef0546a23d48882392ad1f2d2a5d67ab8a9285f909c52f4c74dbd1a7",
+ "response": "{\"relations\": [{\"evidence_quote\": \"consistent with its Optional Arbitration Appeal Procedures, which are incorporated into this agreement by reference.\", \"target\": \"JAMS Optional Arbitration Appeal Procedures\", \"type\": \"incorporates\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_ucta_1977",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "da5521ea722f39bf42c1dbedb316c8f1116aefc956465c9e65b433f7d259bb28",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"U.K. 1977, c. 50 — Unfair Contract Terms Act 1977\",\n    \"target\": \"Unfair Contract Terms Act 1977\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Act 44 of 1996 — Supply of Goods (Amendment) Act 1996\",\n    \"target\": \"Supply of Goods (Amendment) Act 1996\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

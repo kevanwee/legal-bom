@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 6,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "5b35184ee5a050a3ebadfff14ac1661dbdcf211273c5de1772a043e7454b5bc8",
+ "response": "{\"relations\": [{\"evidence_quote\": \"in accordance with 17 USC 512(c) of the Digital Millennium Copyright Act (the “DMCA”),\", \"target\": \"DMCA\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"sections 512(g)(2) and (3) of the DMCA.\", \"target\": \"DMCA\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"sections 512(g)(2) and (3) of the DMCA.\", \"target\": \"DMCA\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

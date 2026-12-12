@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "mas_eupg",
+ "window": 9,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "aab43fa8b97d15cb85c5ea3e1fe984166a233cbc90a980eea83db407ca61c498",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"Where the wrong recipient has informed his responsible FI in accordance with Section 6 that he has received an erroneous transaction and wishes to return the sum sent in error\",\n    \"target\": \"Section 6\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"This section applies when the account holder does not agree with the investigation outcome of the relevant claim, set out in paragraphs 4.22 to 4.27, by the responsible FI (\\\"disputed investigation\\\")\",\n    \"target\": \"paragraphs 4.22 to 4.27\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"The responsible FI should have a dispute resolution process for handling any disputed investigation\",\n    \"target\": \"dispute resolution process\",\n    \"type\": \"incorporates\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

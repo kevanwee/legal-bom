@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "shopify_terms_of_service",
+ "window": 3,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "0d8cd115b4e7e7c5a6528d18cda738727949cd8228a05878e45c084b39539126",
+ "response": "{\"relations\": [{\"evidence_quote\": \"amendments to the Amazon Payments, Inc. Customer Agreement are effective as of the date of posting\", \"target\": \"Amazon Payments, Inc. Customer Agreement\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Your continued use of Amazon Pay on your Store after the amended Amazon Payments, Inc. Customer Agreement is posted constitutes your agreement to, and acceptance of, the amended Amazon Payments, Inc. Customer Agreement\", \"target\": \"Amazon Payments, Inc. Customer Agreement\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"subject to the API Terms\", \"target\": \"API Terms\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"governed by the API Terms\", \"target\": \"API Terms\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

@@ -1,0 +1,17 @@
+You are reading part of a legal document: {title} (document id: {source_id}).
+
+Find every passage in this text in which the text names another legal source (another contract, terms, policy, notice, rules, a statute, a regulation, guidelines, a code of practice, or a body of law) and creates a relation to it.
+
+For each such passage, give:
+- "evidence_quote": the exact words from the text that create the relation, copied verbatim, character for character. Do not paraphrase, shorten with ellipses or correct anything.
+- "target": the legal source named, as the text names it.
+- "type": exactly one of: "incorporates", "subject_to", "governed_by", "implied_by_law", "overrides".
+
+Answer with JSON only, in this form, and nothing else:
+{"relations": [{"evidence_quote": "...", "target": "...", "type": "..."}]}
+If there are none, answer {"relations": []}.
+
+TEXT:
+<<<
+{text}
+>>>

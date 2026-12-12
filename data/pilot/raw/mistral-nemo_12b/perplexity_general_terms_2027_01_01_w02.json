@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "a18587ecc7ce7751ac90c6a33e643a35cd4837a224ef0d4c7f5764fe0e931e5d",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"and our Acceptable Use Policy located at https://www.perplexity.ai/hub/legal/aup\",\n    \"target\": \"Acceptable Use Policy\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"Please visit our Privacy Notice located at https://www.perplexity.ai/hub/legal/privacy-notice\",\n    \"target\": \"Privacy Notice\",\n    \"type\": \"incorporates\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

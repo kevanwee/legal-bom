@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "mas_eupg",
+ "window": 8,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "bd48e7b6ea5f60fbc675454398d6e5ddb0ba3799b23d7963641904bad1b1c55e",
+ "response": "{\"relations\": [{\"evidence_quote\": \"an offence under the Penal Code\", \"target\": \"Penal Code\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

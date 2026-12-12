@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 9,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "ec793cd9d6e12ecde483816bc2a7ab7baf7195112221cb704789a75ad602bf3d",
+ "response": "{\"relations\": [\n{\"evidence_quote\": \"the JAMS Rules are incorporated by reference into this Section 9.\", \"target\": \"JAMS Rules\", \"type\": \"incorporates\"},\n{\"evidence_quote\": \"the JAMS Mass Arbitration Procedures and Guidelines will apply as provided in Section 9.8.\", \"target\": \"JAMS Mass Arbitration Procedures and Guidelines\", \"type\": \"incorporates\"},\n{\"evidence_quote\": \"Because your contract with the Company, these Terms, and this Arbitration Agreement concern interstate commerce, the substantive and procedural provisions of the Federal Arbitration Act (“FAA”) govern the interpretation and enforcement of this arbitration provision.\", \"target\": \"Federal Arbitration Act (FAA)\", \"type\": \"governed_by\"},\n{\"evidence_quote\": \"Disputes over the scope and enforceability of this Section 9, or whether a dispute can or must be arbitrated, including whether a third-party to this agreement can enforce this arbitration provision, shall be submitted to the arbitrator in the first instance.\", \"target\": \"applicable substantive law\", \"type\": \"governed_by\"},\n{\"evidence_quote\": \"The arbitrator will apply applicable substantive law consistent with the FAA and the applicable statute of limitations or condition precedent to suit.\", \"target\": \"applicable statute of limitations or condition precedent to suit\", \"type\": \"governed_by\"},\n{\"evidence_quote\": \"Questions of arbitrability shall be submitted to the arbitrator in the first instance.\", \"target\": \"applicable substantive law\", \"type\": \"governed_by\"},\n{\"evidence_quote\": \"Because your contract with the Company, these Terms, and this Arbitration Agreement concern interstate commerce, the substantive and procedural provisions of the Federal Arbitration Act (“FAA”) govern the interpretation and enforcement of this arbitration provision.\", \"target\": \"applicable law\", \"type\": \"governed_by\"},\n{\"evidence_quote\": \"To the fullest extent permitted by applicable law, you and the Company each agree that any proceeding to resolve any dispute, claim, or controversy will be brought and conducted only in the respective party’s individual capacity and not as part of any class (or purported class), consolidated, multiple-plaintiff, or representative action or proceeding (each a “Class Action”).\", \"target\": \"applicable law\", \"type\": \"subject_to\"},\n{\"evidence_quote\": \"For purposes of this section, the administration of a mass arbitration conducted pursuant to section 9.8 is not a Class Action.\", \"target\": \"applicable law\", \"type\": \"subject_to\"}\n]}",
+ "done_reason": "stop",
+ "error": null
+}

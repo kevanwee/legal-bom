@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_soga_1979",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "8ed513ab024f7f81a324d39cfe1c1fffc00746ff14f69519c24bb01aba39285f",
+ "response": "{\"relations\": [{\"evidence_quote\": \"The condition implied by subsection (2)\", \"target\": \"subsection (2)\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"Paragraph 5 of the Schedule\", \"target\": \"Schedule\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Paragraph 6 in relation to one made before 18 May 1973\", \"target\": \"18 May 1973\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

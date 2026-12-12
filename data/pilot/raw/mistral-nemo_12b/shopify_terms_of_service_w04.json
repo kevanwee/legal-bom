@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "shopify_terms_of_service",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "962a4d100db500f8cd10b009f26e2d3bc8af2cdfa68a9a8d0a44cb67689c17e8",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"The API Terms govern your access to and use of the Shopify API\",\n    \"target\": \"API Terms\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"You agree to use Shopify Checkout for any sales associated with your online store. \\\"Shopify Checkout\\\" means Shopify's checkout experience that allows Customers to enter their shipping information and payment details after adding item(s) to their cart and before placing an order, including checkouts that occur through the Shopify Checkout API.\",\n    \"target\": \"Shopify Checkout API\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"You are responsible for all applicable Taxes that arise from or as a result of your subscription to or purchase of Shopify's products and services.\",\n    \"target\": \"applicable Taxes\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"For the avoidance of doubt, all sums payable by you to Shopify under these Terms of Service will be paid free and clear of any deductions or withholdings whatsoever.\",\n    \"target\": \"applicable laws\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

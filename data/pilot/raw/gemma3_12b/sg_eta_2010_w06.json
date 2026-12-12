@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_eta_2010",
+ "window": 6,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "338fdf3d5f0775c736fa84ba121f4f78c57298e9036b0c48e9c78b3c9a530e70",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Where a rule of law requires the indorsement in any form of a transferable document or instrument, or provides for certain consequences if a transferable document or instrument is not indorsed, that requirement is met with respect to an electronic transferable record if the information required for the indorsement is included in the electronic transferable record in compliance with the requirements for writing and signature in sections 16F and 16G respectively.\", \"target\": \"sections 16F and 16G\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Where a rule of law requires the amendment of a transferable document or instrument, or provides for certain consequences if a transferable document or instrument is not amended, that requirement is met with respect to an electronic transferable record if a reliable method is used for the amendment of any information in the electronic transferable record so that the amended information is identified as such.\", \"target\": \"rule of law\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"For the purposes of sections 16G, 16H, 16I, 16J, 16L, 16M and 16N, the reliable method mentioned in each of these provisions must be —\", \"target\": \"sections 16G, 16H, 16I, 16J, 16L, 16M and 16N\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"in accordance with regulations made under section 16Q\", \"target\": \"section 16Q\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

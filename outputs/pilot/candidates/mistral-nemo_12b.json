@@ -1,0 +1,2586 @@
+[
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w00:0",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "These Guidelines provide general guidance, and are not intended to be comprehensive nor replace or override any legislative provisions. They should be read in conjunction with the provisions of the relevant legislation, the subsidiary legislation made under the relevant legislation, as well as written directions, notices, codes and other guidelines that MAS may issue from time to time pursuant to the relevant legislation and subsidiary legislation.",
+  "target": "legislative provisions",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w00:1",
+  "source": "mas_eupg",
+  "kind": "incorporates",
+  "snippet": "“digital payment token” has the same meaning given by section 2(1) of the Payment Services Act 2019;",
+  "target": "Payment Services Act 2019",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w00:2",
+  "source": "mas_eupg",
+  "kind": "incorporates",
+  "snippet": "“e-money” has the same meaning given by section 2(1) of the Payment Services Act 2019;",
+  "target": "Payment Services Act 2019",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w01:3",
+  "source": "mas_eupg",
+  "kind": "incorporates",
+  "snippet": "\"payment account\" has the same meaning given by section 2(1) of the Payment Services Act 2019;",
+  "target": "Payment Services Act 2019",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w01:4",
+  "source": "mas_eupg",
+  "kind": "incorporates",
+  "snippet": "\"specified e-money\" has the same meaning given by section 2(1) of the Payment Services Act 2019;",
+  "target": "Payment Services Act 2019",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w01:5",
+  "source": "mas_eupg",
+  "kind": "governed_by",
+  "snippet": "The expressions used in these Guidelines shall, except where expressly defined in these Guidelines, have the same meanings as in the applicable Acts in which the expressions are referred to or used.",
+  "target": "applicable Acts",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w01:6",
+  "source": "mas_eupg",
+  "kind": "implied_by_law",
+  "snippet": "unauthorised transaction\" 4 in relation to any protected account, means any payment transaction initiated by any person without the actual or imputed knowledge and implied or express consent of an account user of the protected account. This includes \"seemingly authorised transactions\" as defined in the Guidelines to the Shared Responsibility Framework.",
+  "target": "Guidelines to the Shared Responsibility Framework",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w02:7",
+  "source": "mas_eupg",
+  "kind": "governed_by",
+  "snippet": "in accordance with Section 4",
+  "target": "Section 4",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w02:8",
+  "source": "mas_eupg",
+  "kind": "incorporates",
+  "snippet": "Examples: Apple App Store, Google Play Store",
+  "target": "official sources",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w02:9",
+  "source": "mas_eupg",
+  "kind": "incorporates",
+  "snippet": "Examples: Chrome, Safari, Internet Explorer, Firefox",
+  "target": "latest version available",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w02:10",
+  "source": "mas_eupg",
+  "kind": "implied_by_law",
+  "snippet": "Examples: Windows operating system (OS), Macintosh OS, iOS, Android OS",
+  "target": "operating system provider",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w02:11",
+  "source": "mas_eupg",
+  "kind": "incorporates",
+  "snippet": "Examples: periodic updates, patches, version releases initiated by the antivirus software providers from time to time",
+  "target": "antivirus software providers",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w02:12",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "MAS Financial Institutions Directory (“FID”)",
+  "target": "MAS Financial Institutions Directory",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w03:13",
+  "source": "mas_eupg",
+  "kind": "governed_by",
+  "snippet": "as set out in paragraph 4.14",
+  "target": "paragraph 4.14",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w04:14",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "The account holder should cooperate with the Police and provide evidence...",
+  "target": "the Police",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w04:15",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "The account holder should furnish the police report to the responsible FI...",
+  "target": "the responsible FI",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w04:16",
+  "source": "mas_eupg",
+  "kind": "incorporates",
+  "snippet": "A responsible FI should inform every account holder of a protected account of the user protection duties...",
+  "target": "the Terms and Conditions",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w04:17",
+  "source": "mas_eupg",
+  "kind": "governed_by",
+  "snippet": "For the purpose of paragraph 4.2, user protection duties comprise...",
+  "target": "Section 3",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w04:18",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "The responsible FI should ensure its website address is listed on MAS’ FID...",
+  "target": "MAS’ FID",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w04:19",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "The responsible FI should provide notification alerts on a real-time basis...",
+  "target": "the account holder",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w04:20",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "A responsible FI should provide transaction notification alerts that fulfil the following criteria...",
+  "target": "paragraph 4.11",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w05:21",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "while the responsible FI should make available to account holders the option to receive transaction notification alerts for all outgoing payment transactions (of any amount) made from the account holder’s protected account, if the account holder instructs or has instructed the responsible FI otherwise, the responsible FI should provide notification alerts for outgoing transactions in accordance with the account holder’s instructions.",
+  "target": "account holder’s instructions",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w05:22",
+  "source": "mas_eupg",
+  "kind": "governed_by",
+  "snippet": "The responsible FI should explain how the liability of the account holder under Section 5 of the Guidelines may be affected by the account holder’s transaction notification preferences and how any relevant claim by an account holder (as defined in paragraph 4.22) will be resolved.",
+  "target": "Section 5 of the Guidelines",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w06:23",
+  "source": "mas_eupg",
+  "kind": "governed_by",
+  "snippet": "in accordance with Section 5",
+  "target": "Section 5",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w07:24",
+  "source": "mas_eupg",
+  "kind": "governed_by",
+  "snippet": "in accordance with paragraph 4.26",
+  "target": "paragraph 4.26",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w07:25",
+  "source": "mas_eupg",
+  "kind": "incorporates",
+  "snippet": "where relevant, paragraphs 4.2, 4.7, 4.9, 4.10, 4.13, 4.14, 4.19 and 4.21 shall apply",
+  "target": "paragraphs 4.2, 4.7, 4.9, 4.10, 4.13, 4.14, 4.19 and 4.21",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w08:26",
+  "source": "mas_eupg",
+  "kind": "governed_by",
+  "snippet": "Where the account holder has informed his responsible FI in accordance with this Section 6 that he or an account user has initiated an erroneous transaction, and the account holder’s FI has informed the wrong recipient’s FI of the erroneous transaction, the FIs of both the account holder and of the wrong recipient should make reasonable efforts to recover the sum sent in error. For the purposes of Section 6, \"FI\" in relation to any payment account means any bank, non-bank credit card issuer, finance company or relevant payment service provider that issued the payment account.",
+  "target": "Section 6",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w09:27",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "Where the wrong recipient has informed his responsible FI in accordance with Section 6 that he has received an erroneous transaction and wishes to return the sum sent in error",
+  "target": "Section 6",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w09:28",
+  "source": "mas_eupg",
+  "kind": "governed_by",
+  "snippet": "This section applies when the account holder does not agree with the investigation outcome of the relevant claim, set out in paragraphs 4.22 to 4.27, by the responsible FI (\"disputed investigation\")",
+  "target": "paragraphs 4.22 to 4.27",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w09:29",
+  "source": "mas_eupg",
+  "kind": "incorporates",
+  "snippet": "The responsible FI should have a dispute resolution process for handling any disputed investigation",
+  "target": "dispute resolution process",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w10:30",
+  "source": "mas_eupg",
+  "kind": "governed_by",
+  "snippet": "and the charges directly relating to the disputed transaction until the responsible FI completes its investigation of the disputed transaction.",
+  "target": "Section 5",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w10:31",
+  "source": "mas_eupg",
+  "kind": "governed_by",
+  "snippet": "in accordance with Section 5 and intends to commence dispute resolution with FIDReC.",
+  "target": "Section 5",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w10:32",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "the responsible FI exercises its rights to resolve the dispute under the rules of the card scheme.",
+  "target": "the rules of the card scheme",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w11:33",
+  "source": "mas_eupg",
+  "kind": "incorporates",
+  "snippet": "unauthorised transactions as set out in footnote 4",
+  "target": "footnote 4",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w11:34",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "ensure that the account holder’s credit records with licensed credit bureaus are not adversely affected due to the disputed transaction",
+  "target": "licensed credit bureaus",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:mas_eupg_w11:35",
+  "source": "mas_eupg",
+  "kind": "governed_by",
+  "snippet": "after the completion of mediation and/or adjudication by FIDReC or when the case is closed by FIDReC due to prolonged inactivity",
+  "target": "FIDReC",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_aup_2027_01_01_w00:36",
+  "source": "perplexity_aup_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "Please note that this Policy is incorporated into the terms and conditions or other agreement that you have entered into with Perplexity (or an authorized third-party distributor) that governs your use of the Services.",
+  "target": "terms and conditions or other agreement",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_aup_2027_01_01_w00:37",
+  "source": "perplexity_aup_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "You must not engage in any activity or practice that is prohibited or considered ‘high risk’ under the European Union’s AI Act (here)",
+  "target": "European Union’s AI Act",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_aup_2027_01_01_w01:38",
+  "source": "perplexity_aup_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "comply with those parties’ acceptable usage policies.",
+  "target": "those parties’ acceptable usage policies",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_comet_tos_w00:39",
+  "source": "perplexity_comet_tos",
+  "kind": "incorporates",
+  "snippet": "The Perplexity Terms of Service located here: https://www.perplexity.ai/hub/legal/terms-of-service (the “General Terms”), are incorporated into these Browser Terms by reference, except as modified by these Browser Terms.",
+  "target": "The Perplexity Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_comet_tos_w00:40",
+  "source": "perplexity_comet_tos",
+  "kind": "governed_by",
+  "snippet": "These Browser Terms do not cover use of the Perplexity websites ... which are governed by the applicable Terms and Conditions that you agree to when signing up for these products.",
+  "target": "applicable Terms and Conditions for Perplexity websites and Enterprise Pro",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_comet_tos_w00:41",
+  "source": "perplexity_comet_tos",
+  "kind": "describes",
+  "snippet": "Notwithstanding any reference to a separate privacy policy in the General Terms, the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet.",
+  "target": "Privacy Notice",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_comet_tos_w00:42",
+  "source": "perplexity_comet_tos",
+  "kind": "subject_to",
+  "snippet": "THE SOFTWARE IS LICENSED “AS IS,” “WITH ALL FAULTS,” AND “AS AVAILABLE.” YOU BEAR THE RISK OF USING IT. PERPLEXITY GIVES NO EXPRESS WARRANTIES, GUARANTEES, OR CONDITIONS. FOR CLARITY, ALL DISCLAIMERS AND LIABILITY LIMITATIONS SET FORTH IN THE GENERAL TERMS APPLY TO YOUR USE OF COMET, INCLUDING THE SOFTWARE.",
+  "target": "The General Terms",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w00:43",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "These Terms do not govern use of the Company’s APIs (which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service)",
+  "target": "Perplexity API Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w00:44",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "These Terms do not govern use of the Company’s APIs (which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service) or Perplexity Pro for Enterprise (which is governed by the Perplexity Pro for Enterprise Terms located here: (https://www.perplexity.ai/hub/legal/enterprise-terms-of-service).",
+  "target": "Perplexity Pro for Enterprise Terms",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w02:45",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "Our Privacy Policy describes how we handle the information you provide to us when you use the Services.",
+  "target": "Our Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w02:46",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "For an explanation of our privacy practices, please visit our Privacy Policy located at https://www.perplexity.ai/hub/legal/privacy-policy.",
+  "target": "Our Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w03:47",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "You acknowledge that Apple has no obligation whatsoever to furnish any maintenance and support services with respect to the App.",
+  "target": "Apple’s terms of use",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w03:48",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "You acknowledge that Apple is not responsible for addressing any claims of yours or any third party relating to the App or your possession and/or use of the App, including, but not limited to: (a) product liability claims, (b) any claim that the App fails to conform to any applicable legal or regulatory requirement, and (c) claims arising under consumer protection or similar legislation.",
+  "target": "Apple’s terms of use",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w03:49",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "implied_by_law",
+  "snippet": "You and the Company acknowledge that Apple, and Apple’s subsidiaries, are third-party beneficiaries of these Terms as they relate to your use of the App",
+  "target": "Apple’s terms of use",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w04:50",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "You must comply with applicable third-party terms of agreement when using the App.",
+  "target": "applicable third-party terms of agreement",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w04:51",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "The Company’s name, trademarks, logo and all related names, logos, product and service names, designs and slogans are trademarks of the Company or its affiliates or licensors.",
+  "target": "The Company’s trademarks",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w04:52",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "All Feedback becomes the sole and exclusive property of the Company, and the Company may use and disclose Feedback in any manner and for any purpose whatsoever without further notice or compensation to you and without retention by you of any proprietary or other right or claim.",
+  "target": "Feedback",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w04:53",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "You agree that these rights and licenses are royalty free, transferable, sub-licensable, worldwide and irrevocable (for so long as Your Content is stored with us), and include a right for us to make Your Content available to, and pass these rights along to, others with whom we have contractual relationships related to the provision of the Services, solely for the purpose of providing such Services, and to otherwise permit access to or disclose Your Content to third parties if we determine such access is necessary to comply with our legal obligations.",
+  "target": "Your Content",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w05:54",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "in accordance with 17 USC 512(c) of the Digital Millennium Copyright Act (the “DMCA”)",
+  "target": "Digital Millennium Copyright Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w05:55",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "sections 512(g)(2) and (3) of the DMCA",
+  "target": "Digital Millennium Copyright Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w06:56",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "THE LAWS OF CERTAIN JURISDICTIONS, INCLUDING THE STATE OF NEW JERSEY, DO NOT ALLOW LIMITATIONS ON IMPLIED WARRANTIES OR THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES AS SET FORTH IN SECTION 8.2 BELOW.",
+  "target": "THE LAWS OF CERTAIN JURISDICTIONS",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w07:57",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "incorporates",
+  "snippet": "administered by JAMS under its Comprehensive Arbitration Rules and Procedures (the “JAMS Rules”) then in effect",
+  "target": "JAMS Rules",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w07:58",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "governed by the JAMS Rules, except that if you demonstrate that any such costs and expenses owed by you under those rules would be prohibitively more expensive than a court proceeding",
+  "target": "JAMS Rules",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w07:59",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "the Federal Arbitration Act (“FAA”) governs the arbitrability of all disputes",
+  "target": "Federal Arbitration Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w08:60",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "FURTHER, YOU AND THE COMPANY AGREE THAT THE ARBITRATOR MAY NOT CONSOLIDATE PROCEEDINGS FOR MORE THAN ONE PERSON’S CLAIMS, AND IT MAY NOT OTHERWISE PRESIDE OVER ANY FORM OF A CLASS ACTION. FOR THE AVOIDANCE OF DOUBT, HOWEVER, YOU CAN SEEK PUBLIC INJUNCTIVE RELIEF TO THE EXTENT AUTHORIZED BY LAW AND CONSISTENT WITH THE EXCEPTIONS CLAUSE ABOVE.",
+  "target": "law",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w08:61",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "incorporates",
+  "snippet": "Additional terms and conditions from Merchants will apply to any purchases you make using ProShop, and you are responsible for reviewing and complying with such additional terms and conditions;",
+  "target": "additional terms and conditions from Merchants",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w09:62",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "You agree that the Company may contact you via telephone or text messages ... as outlined in our Privacy Policy.",
+  "target": "Privacy Policy",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w09:63",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "If you are a California resident, you may report complaints ... in accordance with Cal. Civ. Code § 1789.3.",
+  "target": "Cal. Civ. Code § 1789.3",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w09:64",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "You are responsible for ... complying at your sole expense with all applicable United States export laws and regulations.",
+  "target": "United States export laws and regulations",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w10:65",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "comply at your sole expense with all applicable United States export laws and regulations.",
+  "target": "United States export laws and regulations",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w10:66",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "These Terms are governed by the laws of the State of California, without regard to conflict of laws rules, and the proper venue for any disputes...",
+  "target": "laws of the State of California",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2026_01_23_w10:67",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "overrides",
+  "snippet": "You and the Company agree that the United Nations Convention on Contracts for the International Sale of Goods will not apply to the interpretation or construction of these Terms.",
+  "target": "United Nations Convention on Contracts for the International Sale of Goods",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w00:68",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "These Terms do not govern use of the Company’s APIs (which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service)",
+  "target": "Perplexity API Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w00:69",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "These Terms do not govern use of the Company’s APIs (which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service) or Perplexity Enterprise (which is governed by the Perplexity Enterprise Terms and Conditions located here: https://www.perplexity.ai/hub/legal/enterprise-terms-of-service).",
+  "target": "Perplexity Enterprise Terms and Conditions",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w00:70",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "The Perplexity Acceptable Use Policy forms part of these Terms.",
+  "target": "Perplexity Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w01:71",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "You agree to provide us with accurate, complete and updated information for your Account.",
+  "target": "these Terms",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w01:72",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "The Perplexity Refunds Policy forms part of these Terms.",
+  "target": "Perplexity Refunds Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w01:73",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "You acknowledge and agree that all information you provide with regard to a purchase of Offerings, including, without limitation, credit card, PayPal, or other payment information, is accurate, current and complete.",
+  "target": "these Terms",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w02:74",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "and our Acceptable Use Policy located at https://www.perplexity.ai/hub/legal/aup",
+  "target": "Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w02:75",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "Please visit our Privacy Notice located at https://www.perplexity.ai/hub/legal/privacy-notice",
+  "target": "Privacy Notice",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w03:76",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "Our Privacy Notice describes how we handle the information you provide to us when you use the Services. For an explanation of our privacy practices, please visit our Privacy Notice located at https://www.perplexity.ai/hub/legal/privacy-notice.",
+  "target": "Privacy Notice",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w03:77",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "We hereby permit you to use the Services for purposes that comply with these Terms and our Acceptable Use Policy located at https://www.perplexity.ai/hub/legal/aup.",
+  "target": "Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w03:78",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "In addition to our Acceptable Use Policy located at https://www.perplexity.ai/hub/legal/aup, you may not do any of the following...",
+  "target": "Acceptable Use Policy",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w03:79",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "If you are in a location subject to the EU Digital Services Act, Perplexity will apply these Terms (including the Acceptable Use Policy) in a diligent, objective and proportionate manner.",
+  "target": "EU Digital Services Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w04:80",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "Your use of the App must comply with the App Store’s applicable terms of use.",
+  "target": "App Store’s applicable terms of use",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w04:81",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "You must comply with applicable third-party terms of agreement when using the App.",
+  "target": "applicable third-party terms of agreement",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w05:82",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "The Services, including their “look and feel” (e.g., text, graphics, images, logos), proprietary content, information and other materials, are protected under copyright, trademark and other intellectual property laws.",
+  "target": "copyright, trademark and other intellectual property laws",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w05:83",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "The Company’s name, trademarks, logo and all related names, logos, product and service names, designs and slogans are trademarks of the Company or its affiliates or licensors.",
+  "target": "trademark laws",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w05:84",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "You agree that Your Content will not contain material subject to copyright or other proprietary rights, unless you have the necessary permission or are otherwise legally entitled to post the material and to grant us the license described above.",
+  "target": "copyright or other proprietary rights",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w05:85",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "If you believe that any text, graphics, photos, audio, videos o",
+  "target": "DMCA (Copyright) Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w06:86",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "in accordance with 17 USC 512(c) of the Digital Millennium Copyright Act (the “DMCA”)",
+  "target": "Digital Millennium Copyright Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w06:87",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "sections 512(g)(2) and (3) of the DMCA",
+  "target": "Digital Millennium Copyright Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w07:88",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "THE LAWS OF CERTAIN JURISDICTIONS, INCLUDING THE STATE OF NEW JERSEY, DO NOT ALLOW LIMITATIONS ON IMPLIED WARRANTIES OR THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES AS SET FORTH IN SECTION 8.2 BELOW.",
+  "target": "THE LAWS OF CERTAIN JURISDICTIONS",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w07:89",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "implied_by_law",
+  "snippet": "NOTWITHSTANDING ANYTHING ELSE IN THESE TERMS, NOTHING IN THESE TERMS EXCLUDES OR LIMITS LIABILITY FOR THE COMPANY ENTITIES’ FRAUD, GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, OR ANY LIABILITY OR CONSUMER RIGHTS THAT CANNOT LAWFULLY BE EXCLUDED OR LIMITED.",
+  "target": "LAW",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w08:90",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "pursuant to the procedure outlined in this Section 9",
+  "target": "Section 9",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w08:91",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "You and the Company agree that this informal dispute resolution procedure is a condition precedent which must be satisfied before initiating any legal action against the other party.",
+  "target": "the applicable statute of limitations",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w09:92",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "The JAMS Rules are incorporated by reference into this Section 9.",
+  "target": "JAMS Rules",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w09:93",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "Because your contract with the Company, these Terms, and this Arbitration Agreement concern interstate commerce, the substantive and procedural provisions of the Federal Arbitration Act (“FAA”) govern the interpretation and enforcement of this arbitration provision.",
+  "target": "Federal Arbitration Act (FAA)",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w10:94",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "governed by the JAMS Rules",
+  "target": "JAMS Rules",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w10:95",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "governed by the JAMS Mass Arbitration Procedures and Guidelines and the JAMS Mass Arbitration Procedures Fee Schedule",
+  "target": "JAMS Mass Arbitration Procedures and Guidelines and the JAMS Mass Arbitration Procedures Fee Schedule",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w10:96",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "overrides",
+  "snippet": "without regard for these Terms or the JAMS Consumer Minimum Standards that would otherwise limit a party’s share",
+  "target": "JAMS Consumer Minimum Standards",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w10:97",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "You and the Company agree that this Section 9.8 is their written agreement to apply the JAMS Mass Arbitration Procedures",
+  "target": "JAMS Mass Arbitration Procedures",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w11:98",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "under the JAMS Mass Arbitration Procedures Fee Schedule",
+  "target": "JAMS Mass Arbitration Procedures Fee Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w11:99",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "consistent with the JAMS Rules",
+  "target": "JAMS Rules",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w11:100",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "including any applicable JAMS consumer minimum standards",
+  "target": "JAMS consumer minimum standards",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w11:101",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "JAMS Mass Arbitration Procedures are incorporated into this agreement by reference",
+  "target": "JAMS Mass Arbitration Procedures",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w11:102",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "JAMS Optional Arbitration Appeal Procedures, which are incorporated into this agreement by reference",
+  "target": "JAMS Optional Arbitration Appeal Procedures",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w12:103",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "JAMS shall administer the appeal consistent with its Optional Arbitration Appeal Procedures, which are incorporated into this agreement by reference.",
+  "target": "JAMS Optional Arbitration Appeal Procedures",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w12:104",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "Additional terms and conditions from Merchants will apply to any purchases you make using Shop, and you are responsible for reviewing and complying with such additional terms and conditions.",
+  "target": "Merchants' terms and conditions",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w12:105",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "Agentic Actions related to Shop are subject to these Terms, including the Agentic Actions provisions in Section 1 and the disclaimers and limitations of liability in Section 8.",
+  "target": "these Terms",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w12:106",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "We do not endorse, warrant or guarantee any such products or services from Merchants. If you have a dispute with any Merchant, as applicable, we have no obligation or responsibility to become involved, though we may do so at our election in our sole discretion.",
+  "target": "Merchants' products or services",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w12:107",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "implied_by_law",
+  "snippet": "You agree that the Company may contact you via telephone or text messages ... as outlined in our Privacy Notice.",
+  "target": "our Privacy Notice",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w12:108",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "You understand that you are not required to provide this consent as a condition of purchasing any Offerings or Services.",
+  "target": "relevant laws and regulations",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w12:109",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "No amendment shall apply to a dispute for which an arbitration has been initiated prior to the change in Terms.",
+  "target": "applicable laws and regulations regarding arbitration",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w12:110",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "You agree that a breach of these Terms will cause irreparable injury to the Company for which monetary damages would not be an adequate remedy and the Company",
+  "target": "relevant laws and regulations regarding injunctive relief",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w13:111",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "in accordance with Cal. Civ. Code § 1789.3",
+  "target": "Cal. Civ. Code § 1789.3",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w13:112",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "You are responsible for and hereby agree to comply at your sole expense with all applicable United States, European Union, and United Kingdom export controls and sanctions laws and regulations including but not limited to, the Export Administration Regulations (“EAR”)",
+  "target": "Export Administration Regulations (“EAR”)",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w13:113",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "These Terms are governed by the laws of the State of California",
+  "target": "laws of the State of California",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:perplexity_general_terms_2027_01_01_w13:114",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "implied_by_law",
+  "snippet": "the United Nations Convention on Contracts for the International Sale of Goods will not apply to the interpretation or construction of these Terms",
+  "target": "United Nations Convention on Contracts for the International Sale of Goods",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w00:115",
+  "source": "sg_cpfta_2003",
+  "kind": "incorporates",
+  "snippet": "Act 27 of 2003",
+  "target": "Act 27 of 2003",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w00:116",
+  "source": "sg_cpfta_2003",
+  "kind": "subject_to",
+  "snippet": "Amended by Act 15 of 2008",
+  "target": "Act 15 of 2008",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w00:117",
+  "source": "sg_cpfta_2003",
+  "kind": "subject_to",
+  "snippet": "Amended by Act 5 of 2014",
+  "target": "Act 5 of 2014",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w00:118",
+  "source": "sg_cpfta_2003",
+  "kind": "subject_to",
+  "snippet": "Amended by Act 25 of 2016",
+  "target": "Act 25 of 2016",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w00:119",
+  "source": "sg_cpfta_2003",
+  "kind": "subject_to",
+  "snippet": "Amended by Act 10 of 2018",
+  "target": "Act 10 of 2018",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w00:120",
+  "source": "sg_cpfta_2003",
+  "kind": "subject_to",
+  "snippet": "Amended by Act 33 of 2018",
+  "target": "Act 33 of 2018",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w00:121",
+  "source": "sg_cpfta_2003",
+  "kind": "subject_to",
+  "snippet": "Amended by Act 40 of 2018",
+  "target": "Act 40 of 2018",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w00:122",
+  "source": "sg_cpfta_2003",
+  "kind": "subject_to",
+  "snippet": "Amended by Act 40 of 2019",
+  "target": "Act 40 of 2019",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w00:123",
+  "source": "sg_cpfta_2003",
+  "kind": "subject_to",
+  "snippet": "Amended by Act 31 of 2022",
+  "target": "Act 31 of 2022",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w00:124",
+  "source": "sg_cpfta_2003",
+  "kind": "governed_by",
+  "snippet": "Second Schedule",
+  "target": "Second Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w01:125",
+  "source": "sg_cpfta_2003",
+  "kind": "governed_by",
+  "snippet": "Consumer Protection (Fair Trading) Act 2003",
+  "target": "Act 27 of 2003",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w01:126",
+  "source": "sg_cpfta_2003",
+  "kind": "subject_to",
+  "snippet": "Amended by Act 7 of 2012",
+  "target": "Act 7 of 2012",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w01:127",
+  "source": "sg_cpfta_2003",
+  "kind": "subject_to",
+  "snippet": "Amended by Act 5 of 2025",
+  "target": "Act 5 of 2025",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w02:128",
+  "source": "sg_cpfta_2003",
+  "kind": "governed_by",
+  "snippet": "For the purpose of paragraph 25 of Part 1 —",
+  "target": "paragraph 25 of Part 1",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w03:129",
+  "source": "sg_cpfta_2003",
+  "kind": "governed_by",
+  "snippet": "for the purposes of paragraph 26 of Part 1",
+  "target": "paragraph 26 of Part 1",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w03:130",
+  "source": "sg_cpfta_2003",
+  "kind": "governed_by",
+  "snippet": "for the purposes of the definition of ‘unsolicited goods or services’ in paragraph 1(a)",
+  "target": "paragraph 1(a)",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w03:131",
+  "source": "sg_cpfta_2003",
+  "kind": "governed_by",
+  "snippet": "for the purposes of paragraph 1(b)",
+  "target": "paragraph 1(b)",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w03:132",
+  "source": "sg_cpfta_2003",
+  "kind": "governed_by",
+  "snippet": "for the purpose of paragraph 27 of Part 1",
+  "target": "paragraph 27 of Part 1",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_cpfta_2003_w03:133",
+  "source": "sg_cpfta_2003",
+  "kind": "implied_by_law",
+  "snippet": "treated as an instalment",
+  "target": "sub‑paragraph (1)(b)",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w00:134",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "to implement the United Nations Convention on the Use of Electronic Communications in International Contracts adopted by the General Assembly of the United Nations on 23 November 2005",
+  "target": "United Nations Convention on the Use of Electronic Communications in International Contracts",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w00:135",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "to adopt the UNCITRAL Model Law on Electronic Transferable Records adopted by the United Nations Commission on International Trade Law on 13 July 2017",
+  "target": "UNCITRAL Model Law on Electronic Transferable Records",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w01:136",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "“Controller” means the Controller appointed under section 27(1) and includes a Deputy Controller or an Assistant Controller appointed under section 27(3);",
+  "target": "section 27(1)",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w02:137",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Where a rule of law requires information to be written, in writing, to be presented in writing or provides for certain consequences if it is not",
+  "target": "rules of law",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w02:138",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Where a rule of law requires a signature, or provides for certain consequences if a document or a record is not signed",
+  "target": "rules of law",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w02:139",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Where a rule of law requires any document, record or information to be retained",
+  "target": "rules of law",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w02:140",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Nothing in Part 2 affects any rule of law or obligation requiring the agreement or consent of the parties as to the form of a communication or record",
+  "target": "rules of law",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w03:141",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "any rule of law which expressly provides for the retention of documents, records or information in the form of electronic records",
+  "target": "any rule of law",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w03:142",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "any rule of law requiring that any document, record or information be provided or retained in its original form",
+  "target": "any rule of law",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w03:143",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "any rule of law requiring that any document, record or information be provided or retained in its original form (or which provides for consequences if not)",
+  "target": "any rule of law",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w04:144",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "“bill of exchange” includes a bill of exchange within the meaning of the Bills of Exchange Act 1949, or under any other rule of law, or the law of a country or territory outside Singapore;",
+  "target": "Bills of Exchange Act 1949",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w04:145",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "“bill of lading” includes a bill of lading within the meaning of the Carriage of Goods by Sea Act 1972, the Bills of Lading Act 1992, or under any other rule of law, or the law of a country or territory outside Singapore;",
+  "target": "Carriage of Goods by Sea Act 1972, Bills of Lading Act 1992",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w04:146",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "“Model Law” means the UNCITRAL Model Law on Electronic Transferable Records adopted by the United Nations Commission on International Trade Law on 13 July 2017;",
+  "target": "UNCITRAL Model Law on Electronic Transferable Records",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w04:147",
+  "source": "sg_eta_2010",
+  "kind": "adopts",
+  "snippet": "16B.—(1) This Part adopts the Model Law in its application to an electronic transferable record in accordance with the provisions of this Part.",
+  "target": "UNCITRAL Model Law on Electronic Transferable Records",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w05:148",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "This Part adopts the Model Law in its application to an electronic transferable record in accordance with the provisions of this Part.",
+  "target": "Model Law",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w05:149",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Nothing in this Part affects the application to an electronic transferable record of any rule of law governing a transferable document or instrument.",
+  "target": "any rule of law governing a transferable document or instrument",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w05:150",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "Section 7 applies to an electronic transferable record as it applies to an electronic record within the meaning of section 2(1).",
+  "target": "Section 7",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w05:151",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Where a rule of law requires a signature of a person, ... that requirement is met ... if a reliable method is used ...",
+  "target": "a rule of law requiring a signature",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w05:152",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Where a rule of law requires the possession of a transferable document or instrument, ... that requirement is met ... if a reliable method is used ...",
+  "target": "a rule of law requiring possession",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w05:153",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Where a rule of law requires the transfer of possession of a transferable document or instrument, ... that requirement is met ... through the transfer of control ...",
+  "target": "a rule of law requiring transfer of possession",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w05:154",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Where a rule of law requires the indication of time or place ... that requirement is met if a reliable method is used ...",
+  "target": "a rule of law requiring indication of time or place",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w05:155",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Where a rule of law requires the indorsement in any form of a transferable document or instrument, ... that requirement is met ... if the information required for the indor ...",
+  "target": "a rule of law requiring indorsement",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w06:156",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "Where a rule of law requires the indorsement in any form of a transferable document or instrument, or provides for certain consequences if a transferable document or instrument is not indorsed, that requirement is met with respect to an electronic transferable record if the information required for the indorsement is included in the electronic transferable record in compliance with the requirements for writing and signature in sections 16F and 16G respectively.",
+  "target": "sections 16F and 16G",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w06:157",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "For the purposes of sections 16G, 16H, 16I, 16J, 16L, 16M and 16N, the reliable method mentioned in each of these provisions must be ...",
+  "target": "sections 16G, 16H, 16I, 16J, 16L, 16M and 16N",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w06:158",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "In any proceedings involving an electronic transferable record that is issued, transferred, controlled, presented and stored by means of an accredited electronic transferable records management system provided by a provider that is registered, licensed, accredited or recognised in accordance with regulations made under section 16Q, it is presumed, unless evidence to the contrary is adduced, that the methods used by the electronic transferable records management system to fulfil the requirements under this Part in relation to the electronic transferable record are as reliable as appropriate.",
+  "target": "regulations made under section 16Q",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w07:159",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "it is presumed, unless evidence to the contrary is adduced, that the methods used by the electronic transferable records management system to fulfil the requirements under this Part in relation to the electronic transferable record are as reliable as appropriate.",
+  "target": "this Part",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w07:160",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Nothing in this Part affects the application to an electronic transferable record of any rule of private international law governing a transferable document or instrument.",
+  "target": "any rule of private international law governing a transferable document or instrument",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w07:161",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "The Minister may make regulations for the carrying out of this Part",
+  "target": "this Part",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w07:162",
+  "source": "sg_eta_2010",
+  "kind": "implied_by_law",
+  "snippet": "Regulations made under this section may provide that a contravention of a specified provision shall be an offence",
+  "target": "this section",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w07:163",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "The Controller may, by written notice, direct a provider ... to ensure compliance with this Part",
+  "target": "this Part",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w07:164",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "The Controller or an authorised officer may investigate ... in relation to their compliance with this Part",
+  "target": "this Part",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w08:165",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "For the purposes of this section and section 18, whether a security procedure is commercially reasonable must be determined in accordance with section 17(2).",
+  "target": "section 17(2)",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w08:166",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "The provisions set out in the Third Schedule apply to the corresponding specified security procedures.",
+  "target": "Third Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w08:167",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "The Minister may make regulations for the carrying out of this Part and, without affecting such general power, may make regulations for all or any of the following purposes: ...",
+  "target": "this Part",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w09:168",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "The Controller may, by written notice, direct any designated person ... if they are necessary to ensure compliance with this Part",
+  "target": "this Part",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w09:169",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "The Controller or an authorised officer may investigate the activities ... in relation to their compliance with this Part",
+  "target": "this Part",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w10:170",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "subject to any specification made under subsection (2)",
+  "target": "subsection (2)",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w10:171",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "nothing in this Act by itself compels any public agency to accept or issue any document or information in the form of electronic records or to accept any payment in electronic form",
+  "target": "this Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w10:172",
+  "source": "sg_eta_2010",
+  "kind": "implied_by_law",
+  "snippet": "Nothing in this section affects any obligation founded on contract",
+  "target": "contract",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w10:173",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Nothing in this section affects ... the obligation of a network service provider as such under a licensing or other regulatory regime established under any written law",
+  "target": "any written law",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w10:174",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Nothing in this section affects ... any liability of a network service provider under the Copyright Act 2021 in respect of a rights infringement as defined by section 97 of that Act",
+  "target": "the Copyright Act 2021",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w10:175",
+  "source": "sg_eta_2010",
+  "kind": "overrides",
+  "snippet": "To avoid doubt, subsection (1) does not apply in relation to any liability under section 45E, 45F or 45N of the Broadcasting Act 1994",
+  "target": "section 45E, 45F or 45N of the Broadcasting Act 1994",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w11:176",
+  "source": "sg_eta_2010",
+  "kind": "implied_by_law",
+  "snippet": "in respect of a rights infringement as defined by section 97 of that Act.",
+  "target": "Copyright Act 2021",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w11:177",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "except the power of delegation conferred by this subsection",
+  "target": "this Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w11:178",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "for the purpose of the administration or enforcement of this Act",
+  "target": "this Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w11:179",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "in compliance with the requirement of any court or any written law",
+  "target": "any court or any written law",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w11:180",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "for the purposes of the execution of this Act",
+  "target": "this Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w11:181",
+  "source": "sg_eta_2010",
+  "kind": "implied_by_law",
+  "snippet": "in relation to any offence under this Act",
+  "target": "this Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w12:182",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "Regulations may provide for the application of any provision of this section, with such modifications as the Minister considers appropriate, to any body corporate or unincorporated association formed or recognised under the law of a territory outside Singapore.",
+  "target": "Regulations",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w12:183",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "The Minister may make regulations to prescribe anything which is required to be prescribed under this Act (except sections 16Q and 22) and generally for the carrying out of the provisions of this Act (except sections 16Q and 22).",
+  "target": "Regulations",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w12:184",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "The Controller may compound any offence under this Act that is prescribed as a compoundable offence by collecting from the person reasonably suspected of having committed the offence a sum not exceeding the lower of the following:",
+  "target": "this Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w12:185",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "The Minister may make regulations prescribing the offences that may be compounded.",
+  "target": "this Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w12:186",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "The Minister may, by order in the Gazette, exempt, subject to such terms and conditions as the Minister thinks fit, any person or class of persons from all or any of the provisions of this Act.",
+  "target": "this Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w12:187",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "Subject to subsection (2), this Act applies to all acts or transactions done in relation to an electronic record, including the generation, signing or communication of an electronic record, made on or after 1 July 2010.",
+  "target": "this Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w12:188",
+  "source": "sg_eta_2010",
+  "kind": "implied_by_law",
+  "snippet": "If, immediately before 1 July 2010 — (a) by virtue of section 8 of the repealed Electronic Transactions Act (Cap. 88, 1999 Revised Edition) (called in this section the repealed Act), an electronic signature was treated as having satisfied a rule of law requiring a signature, or providing certain consequences if a document is not signed;",
+  "target": "the repealed Electronic Transactions Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w12:189",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "No prosecution in respect of any offence under this Act may be instituted except by or with the consent of the Public Prosecutor.",
+  "target": "this Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w12:190",
+  "source": "sg_eta_2010",
+  "kind": "overrides",
+  "snippet": "Despite any provision to the contrary in the Criminal Procedure Code 2010, a District Court has jurisdiction to try any offence under this Act and has power to impose the full penalty or punishment in respect of the offence.",
+  "target": "the Criminal Procedure Code 2010",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w13:191",
+  "source": "sg_eta_2010",
+  "kind": "implied_by_law",
+  "snippet": "by virtue of section 9 of the repealed Act, an electronic record was treated as having satisfied a rule of law requiring certain documents, records or information to be retained;",
+  "target": "section 9 of the repealed Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w13:192",
+  "source": "sg_eta_2010",
+  "kind": "implied_by_law",
+  "snippet": "by virtue of section 15 of the repealed Act, an electronic record was treated as having been despatched or received,",
+  "target": "section 15 of the repealed Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w13:193",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "First column . Second column Provision Matter 1. Part 2 The creation or execution of a will Electronic Transactions Act 2010 2020 Ed.",
+  "target": "Electronic Transactions Act 2010",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w13:194",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "2. Part 2 The creation, performance or enforcement of an indenture, declaration of trust or power of attorney, with the exception of implied, constructive and resulting trusts and a lasting power of attorney defined under section 2(1) of the Mental Capacity Act 2008*",
+  "target": "section 2(1) of the Mental Capacity Act 2008",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w13:195",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "3. Part 2 Any contract for the sale or other disposition of immovable property, or any interest in such property",
+  "target": "Part 2",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w13:196",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "4. Part 2 The conveyance of immovable property or the transfer of any interest in immovable property.",
+  "target": "Part 2",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w13:197",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "SECOND SCHEDULE Sections 2(1), 20(2) and 21(1) SPECIFIED SECURITY PROCEDURES 1. Digital signatures, as defined in the Third Schedule.",
+  "target": "Third Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w13:198",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "THIRD SCHEDULE Sections 20(2) and 21(2) and (3), paragraph 1 of the Second Schedule and paragraph 1 of the Fourth Schedule DIGITAL SIGNATURES PART 1 GENERAL Interpretation",
+  "target": "Sections 20(2) and 21(2) and (3), paragraph 1 of the Second Schedule and paragraph 1 of the Fourth Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w14:199",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "In the application of this Act to certificates issued by the Controller and digital signatures verified by reference to those certificates, the Controller is deemed to be an accredited certification authority.",
+  "target": "Electronic Transactions Act 2010",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w15:200",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "complied with the requirements of this Act",
+  "target": "this Act",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w15:201",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "complied with all of the practices and procedures set forth in such certification practice statement",
+  "target": "certification practice statement",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w15:202",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "has confirmed that ... the certification authority has complied with all applicable requirements of this Act",
+  "target": "this Act",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w16:203",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "incorporated by reference in the certificate",
+  "target": "certification practice statement",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w16:204",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "this paragraph does not apply to a subscriber who generates the key pair using a system approved by the certification authority",
+  "target": "system approved by the certification authority",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w16:205",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "By accepting a certificate issued by himself, herself or a certification authority, the subscriber listed in the certificate certifies to all who reasonably rely on the information contained in the certificate",
+  "target": "Electronic Transactions Act 2010",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w17:206",
+  "source": "sg_eta_2010",
+  "kind": "implied_by_law",
+  "snippet": "This Legislative History is a service provided by the Law Revision Commission on a best-efforts basis. It is not part of the Act.",
+  "target": "Electronic Transactions Act 2010",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w17:207",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "Act 16 of 2010 — Electronic Transactions Act 2010",
+  "target": "Act 16 of 2010",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w17:208",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Act 26 of 2012 — Personal Data Protection Act 2012 (Amendments made by section 67(2) of the above Act)",
+  "target": "Act 26 of 2012",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w17:209",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "Act 5 of 2021 — Electronic Transactions (Amendment) Act 2021",
+  "target": "Act 5 of 2021",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w17:210",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Act 22 of 2021 — Copyright Act 2021 (Amendments made by section 507(2) of the above Act)",
+  "target": "Act 22 of 2021",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_eta_2010_w17:211",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Act 38 of 2022 — Online Safety (Miscellaneous Amendments) Act 2022 (Amendments made by the above Act)",
+  "target": "Act 38 of 2022",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_soga_1979_w00:212",
+  "source": "sg_soga_1979",
+  "kind": "subject_to",
+  "snippet": "Except as provided by this section and section 15 and subject to any other enactment,",
+  "target": "this section and section 15",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_soga_1979_w01:213",
+  "source": "sg_soga_1979",
+  "kind": "governed_by",
+  "snippet": "Paragraph 5 of the Schedule applies in relation to a contract made on or after 18 May 1973 and before 19 May 1985, and paragraph 6 in relation to one made before 18 May 1973.",
+  "target": "Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w00:214",
+  "source": "sg_ucta_1977",
+  "kind": "incorporates",
+  "snippet": "This revised edition incorporates all amendments up to and including 1 December 2021 and comes into operation on 31 December 2021.",
+  "target": "Amendments up to 1 December 2021",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w00:215",
+  "source": "sg_ucta_1977",
+  "kind": "subject_to",
+  "snippet": "This Part is subject to Part 3; and in relation to contracts, the operation of sections 2 to 4 and 7 is subject to the exceptions made by the First Schedule.",
+  "target": "Part 3 of the Act and the First Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w00:216",
+  "source": "sg_ucta_1977",
+  "kind": "implied_by_law",
+  "snippet": "In relation to any breach of duty or obligation, it is immaterial for any purpose of this Part whether the breach was inadvertent or intentional, or whether liability for it arises directly or vicariously.",
+  "target": "the principles of tort law",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w00:217",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "As against that party, the other cannot by reference to any contract term — ... except in so far as (in any of the cases mentioned in this subsection) the contract term satisfies the requirement of reasonableness.",
+  "target": "the requirement of reasonableness",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w00:218",
+  "source": "sg_ucta_1977",
+  "kind": "implied_by_law",
+  "snippet": "This section applies whether the liability in question — ... is to the person dealing as consumer or to someone else.",
+  "target": "the principles of agency and vicarious liability",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w00:219",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "For these purposes — goods are to be regarded as ‘in consumer use’ when a person is using them, or has them in his possession for use, otherwise than exclusively for the purposes of a business; and anything in writing is a guarantee if it contains or purports to contain some promise or assurance ...",
+  "target": "the definitions of 'consumer use' and 'guarantee'",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w01:220",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "section 12 of the Sale of Goods Act 1979",
+  "target": "section 12 of the Sale of Goods Act 1979",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w01:221",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "section 6 of the Hire-Purchase Act 1969",
+  "target": "section 6 of the Hire-Purchase Act 1969",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w01:222",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "section 13, 14 or 15 of the Sale of Goods Act 1979",
+  "target": "section 13, 14 or 15 of the Sale of Goods Act 1979",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w01:223",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "section 6A, 6B or 6C of the Hire-Purchase Act 1969",
+  "target": "section 6A, 6B or 6C of the Hire-Purchase Act 1969",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w01:224",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "section 2 of the Supply of Goods Act 1982",
+  "target": "section 2 of the Supply of Goods Act 1982",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w01:225",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "Misrepresentation Act 1967",
+  "target": "Misrepresentation Act 1967",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w01:226",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "Second Schedule",
+  "target": "Second Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w02:227",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "the Sale of Goods Act 1979",
+  "target": "Sale of Goods Act 1979",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w02:228",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "the Hire-Purchase Act 1969",
+  "target": "Hire-Purchase Act 1969",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w02:229",
+  "source": "sg_ucta_1977",
+  "kind": "subject_to",
+  "snippet": "sections 2 to 7",
+  "target": "sections 2 to 7",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w02:230",
+  "source": "sg_ucta_1977",
+  "kind": "overrides",
+  "snippet": "this Act",
+  "target": "Unfair Contract Terms Act 1977",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w03:231",
+  "source": "sg_ucta_1977",
+  "kind": "incorporates",
+  "snippet": "by reference to a term of the contract so prescribed.",
+  "target": "a term of the contract",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w03:232",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "by reference to a term of the contract so prescribed.",
+  "target": "a term of the contract",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w03:233",
+  "source": "sg_ucta_1977",
+  "kind": "implied_by_law",
+  "snippet": "any contractual provision which ... is authorised or required by the express terms or necessary implication of an enactment",
+  "target": "an enactment",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w03:234",
+  "source": "sg_ucta_1977",
+  "kind": "subject_to",
+  "snippet": "being made with a view to compliance with an international agreement to which Singapore is a party",
+  "target": "an international agreement",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w03:235",
+  "source": "sg_ucta_1977",
+  "kind": "overrides",
+  "snippet": "a contract to which the competent authority is itself a party",
+  "target": "a contract",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w03:236",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "any legislation (including subsidiary legislation) of Singapore and any instrument having effect by virtue of such legislation",
+  "target": "legislation of Singapore",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w03:237",
+  "source": "sg_ucta_1977",
+  "kind": "subject_to",
+  "snippet": "this Act applies in relation to a contract made or liability for loss or damage suffered before 12 November 1993 except in so far as it was applicable by virtue of section 5 of the Civil Law Act 1909 in force before that date",
+  "target": "section 5 of the Civil Law Act 1909",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w03:238",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "This Legislative History is a service provided by the Law Revision Commission on a best-efforts basis. It is not part of the Act.",
+  "target": "the Law Revision Commission",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w04:239",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "U.K. 1977, c. 50 — Unfair Contract Terms Act 1977",
+  "target": "Unfair Contract Terms Act 1977",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:sg_ucta_1977_w04:240",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "Act 44 of 1996 — Supply of Goods (Amendment) Act 1996",
+  "target": "Supply of Goods (Amendment) Act 1996",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_storefront_agent_policy_w00:241",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "incorporates",
+  "snippet": "Terms of Service: https://www.shopify.com/legal/terms",
+  "target": "Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_storefront_agent_policy_w01:242",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "incorporates",
+  "snippet": "For integration details, see [Shopify's agent documentation](https://shopify.dev/docs/agents).",
+  "target": "Shopify's agent documentation",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_storefront_agent_policy_w01:243",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "incorporates",
+  "snippet": "For integration details, see [Storefront WebMCP](https://shopify.dev/docs/api/web-mcp) and [Checkout WebMCP](https://shopify.dev/docs/agents/carts-and-checkout/checkout-webmcp).",
+  "target": "Storefront WebMCP, Checkout WebMCP",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_storefront_agent_policy_w01:244",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "governed_by",
+  "snippet": "This store is built on [Shopify](https://www.shopify.com), the commerce platform powering millions of stores worldwide.",
+  "target": "Shopify",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_storefront_agent_policy_w01:245",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "governed_by",
+  "snippet": "Start your own store: https://www.shopify.com/start",
+  "target": "Shopify",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_storefront_agent_policy_w01:246",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "governed_by",
+  "snippet": "Build and test against sample data: https://mock.shop (free mock Storefront GraphQL API, no store or auth needed)",
+  "target": "Shopify",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_storefront_agent_policy_w01:247",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "governed_by",
+  "snippet": "Shopify developer platform: https://shopify.dev",
+  "target": "Shopify developer platform",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_storefront_agent_policy_w01:248",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "governed_by",
+  "snippet": "Shop developer platform: https://shop.dev",
+  "target": "Shop developer platform",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w00:249",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "including Shopify's Acceptable Use Policy ('AUP') and Privacy Policy",
+  "target": "Shopify's Acceptable Use Policy ('AUP')",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w00:250",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "and, if applicable, the Supplementary Terms of Service for E.U. Merchants ('EU Terms')",
+  "target": "Supplementary Terms of Service for E.U. Merchants ('EU Terms')",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w00:251",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "the Shopify API License and Terms of Use ('API Terms')",
+  "target": "Shopify API License and Terms of Use ('API Terms')",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w00:252",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "and the Shopify Data Processing Addendum ('DPA')",
+  "target": "Shopify Data Processing Addendum ('DPA')",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w01:253",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "You are responsible for activating and deactivating these accounts and complying with their terms, which may be with various third parties, including but not limited to PayPal, Apple Pay, Google Payment and Shop Pay.",
+  "target": "terms of various third parties",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w01:254",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "By using Shop Pay on your Shopify Store, you agree to be bound by the Shop Pay Merchant Terms of Service, as they may be amended by Shopify from time to time.",
+  "target": "Shop Pay Merchant Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w01:255",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "If you do not agree to any changes to the Shop Pay Merchant Terms of Service, it is your responsibility to remove Shop Pay by managing your accelerated checkouts in your Shopify administrative console.",
+  "target": "Shop Pay Merchant Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w02:256",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "By using Apple Pay on your Store, you are agreeing to be bound by the Apple Pay Platform Web Merchant Terms and Conditions, as they may be amended by Apple from time to time.",
+  "target": "Apple Pay Platform Web Merchant Terms and Conditions",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w02:257",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "If Apple amends the Apple Pay Platform Web Merchant Terms and Conditions... Your continued use of Apple Pay on your Store after the amended Apple Pay Platform Web Merchant Terms are posted constitutes your agreement to, and acceptance of, the amended Apple Pay Platform Web Merchant Terms.",
+  "target": "Apple Pay Platform Web Merchant Terms and Conditions",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w02:258",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "By using Google Pay on your Store, you are agreeing to be bound by the Google Pay API Terms of Service, as they may be amended by Google from time to time.",
+  "target": "Google Pay API Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w02:259",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "If Google amends the Google Pay API Terms of Service... Your continued use of Google Pay on your Store after the amended Google Pay API Terms of Service are posted constitutes your agreement to, and acceptance of, the amended Google Pay API Terms of Service.",
+  "target": "Google Pay API Terms of Service",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w02:260",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "By using Meta Pay on your Store, you are agreeing to be bound by the Meta Pay Merchant Terms and Conditions, as they may be amended by Meta from time to time.",
+  "target": "Meta Pay Merchant Terms and Conditions",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w02:261",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "If Meta amends the Meta Pay Merchant Terms and Conditions... Your continued use of Meta Pay on your Store after the amended Meta Pay Merchant Terms and Conditions are posted constitutes your agreement to, and acceptance of, the amended Meta Pay Merchant Terms and Conditions.",
+  "target": "Meta Pay Merchant Terms and Conditions",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w02:262",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "By using Amazon Pay on your Store, you are agreeing to be bound by the Amazon Payments, Inc. Customer Agreement, as it may be amended by Amazon from time to time.",
+  "target": "Amazon Payments, Inc. Customer Agreement",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w02:263",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "If Amazon amends the Amazon Payments, Inc. Customer Agreement... Your continued use of Amazon Pay on your Store after the amended Amazon Payments, Inc. Customer Agreement is posted constitutes your agreement to, and acceptance of, the amended Amazon Payments, Inc. Customer Agreement.",
+  "target": "Amazon Payments, Inc. Customer Agreement",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w03:264",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "subject to the Amazon Payments, Inc. Customer Agreement",
+  "target": "Amazon Payments, Inc. Customer Agreement",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w03:265",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "subject to the API Terms",
+  "target": "API Terms",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w03:266",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "comply with all applicable laws, rules, regulations, and rights of third parties",
+  "target": "all applicable laws, rules, regulations, and rights of third parties",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w04:267",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "The API Terms govern your access to and use of the Shopify API",
+  "target": "API Terms",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w04:268",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "You agree to use Shopify Checkout for any sales associated with your online store. \"Shopify Checkout\" means Shopify's checkout experience that allows Customers to enter their shipping information and payment details after adding item(s) to their cart and before placing an order, including checkouts that occur through the Shopify Checkout API.",
+  "target": "Shopify Checkout API",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w04:269",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "You are responsible for all applicable Taxes that arise from or as a result of your subscription to or purchase of Shopify's products and services.",
+  "target": "applicable Taxes",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w04:270",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "For the avoidance of doubt, all sums payable by you to Shopify under these Terms of Service will be paid free and clear of any deductions or withholdings whatsoever.",
+  "target": "applicable laws",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w05:271",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Your access to and use of any tax-related tools that Shopify offers to you ('Shopify Tax') is subject to the Shopify Tax Terms of Service.",
+  "target": "Shopify Tax Terms of Service",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w05:272",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "You expressly understand and agree that, to the extent permitted by applicable laws, Shopify and its suppliers will not be liable for any ... damages arising out of or relating to the use of or inability to use the Service or these Terms of Service (however arising, including negligence).",
+  "target": "applicable laws",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w05:273",
+  "source": "shopify_terms_of_service",
+  "kind": "implied_by_law",
+  "snippet": "You agree to indemnify and hold us and (as applicable) our parent, subsidiaries, affiliates, Shopify partners, officers, directors, agents, employees, and suppliers harmless from any claim or demand ... made by any third party due to or arising out of ... your violation of any law ...",
+  "target": "any law",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w06:274",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "documents it incorporates by reference",
+  "target": "the documents it incorporates by reference",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w06:275",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "Shopify does not warrant that the Services will be uninterrupted, timely, secure, or error-free.",
+  "target": "Shopify does not warrant",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w06:276",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "Shopify is not responsible for any of your tax obligations or liabilities related to the use of Shopify's Services.",
+  "target": "Shopify is not responsible",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w06:277",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "Shopify does not warrant that the quality of any products, services, information, or other materials purchased or obtained by you through the Services will meet your expectations, or that any errors in the Services will be corrected.",
+  "target": "Shopify does not warrant",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w06:278",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "You irrevocably waive any and all moral rights you may have in the Materials in favour of Shopify and agree that this waiver may be invoked by anyone who obtains rights in the materials through Shopify, including anyone to whom Shopify may transfer or grant (including by way of license or sublicense) any rights in the Materials.",
+  "target": "You irrevocably waive",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w06:279",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "You agree that Shopify can, at any time, review and delete any or all of the Materials submitted to the Services, although Shopify is not obligated to do so.",
+  "target": "You agree that Shopify can",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w06:280",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "You agree that you may not use any trademarks, logos, or service marks of Shopify, whether registered or unregistered, including but not limited to the word mark SHOPIFY, the word mark SHOP, the word mark SHOP PAY, and the \"S\" and shopping bag design mark (\"Shopify Trademarks\") unless you are authorized to do so by Shopify in writing.",
+  "target": "You agree that you may not use",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w06:281",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "You agree not to purchase, register, or use search engine or other pay-per-click keywords (such as Google Ads), trademarks, email addresses, social media names, or domain names (including without limitation top-level domains, sub-domains, and page URLs) that use or include Shopify or Shopify Trademarks or that use or include any terms that may be considered confusing with the Shopify Trademarks.",
+  "target": "You agree not to purchase",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w06:282",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "You acknowledge and agree that the Terms of Service do not give you any right to implement Shopify patents.",
+  "target": "You acknowledge and agree",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w07:283",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "subject to these Terms or, in some cases, may be subject to additional and separate fees, terms, and policies (the \"Additional Service Terms\")",
+  "target": "Additional Service Terms",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w07:284",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "You agree, represent, and warrant that if you receive Enhanced Services from Shopify, you will comply with all requirements that apply to your customer Personal Data under Applicable Data Protection Law and as set forth in Appendix E of our Data Processing Addendum",
+  "target": "Applicable Data Protection Law",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w07:285",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "and as set forth in Appendix E of our Data Processing Addendum",
+  "target": "Data Processing Addendum",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w07:286",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "You agree to use the POS Services in accordance with all procedures that may be provided by Shopify from time to time",
+  "target": "procedures",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w08:287",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "The payment gateway used for your POS Services must be the same as that used for your Online Services, if applicable.",
+  "target": "Shopify's Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w08:288",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Your use of Shopify Shipping is subject to the Shopify Shipping Terms of Service.",
+  "target": "Shopify Shipping Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w08:289",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "You will only use the SMS Services in compliance with these Terms of Service and the laws of the jurisdiction from which you send messages and in which your messages are received. The SMS Services use third party providers, and your use is subject to Twilio's Acceptable Use Policy, which may be amended from time to time.",
+  "target": "Twilio's Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w08:290",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Purchase of the POS Equipment is subject to the POS Equipment Agreement, POS Equipment Agreement and Return Policy, applicable to your country.",
+  "target": "POS Equipment Agreement and Return Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w08:291",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Shopify may modify the Theme where it contains, in our sole discretion, an element that violates the Shopify AUP or other provisions of the Terms of Service, even if you received the Theme in that condition.",
+  "target": "Shopify Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w08:292",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "By using the Email Services, you agree that Shopify may use certain tools to ensure the content of the emails sent through the service is safe and compliant with our policies.",
+  "target": "Shopify's Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w09:293",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "Shopify's Acceptable Use Policy",
+  "target": "Shopify's Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w09:294",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "Shopify's Privacy Policy",
+  "target": "Shopify's Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w09:295",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Twilio's Acceptable Use Policy",
+  "target": "Twilio's Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w09:296",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "Shopify's Consumer Terms of Service",
+  "target": "Shopify's Consumer Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w09:297",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "Shopify's Consumer Privacy Policy",
+  "target": "Shopify's Consumer Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w09:298",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Shop Merchant Guidelines",
+  "target": "Shop Merchant Guidelines",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w10:299",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "as outlined in the Shop Merchant Guidelines",
+  "target": "Shop Merchant Guidelines",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w10:300",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "comply with our Shop App Merchant Guidelines",
+  "target": "Shop App Merchant Guidelines",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w10:301",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "These Terms of Service",
+  "target": "These Terms of Service",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w10:302",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Additional Terms",
+  "target": "Additional Terms",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w10:303",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Consumer Terms of Service",
+  "target": "Consumer Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w10:304",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Consumer Privacy Policy",
+  "target": "Consumer Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w10:305",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Google Maps and Earth Enterprise Universal Acceptable",
+  "target": "Google Maps and Earth Enterprise Universal Acceptable",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w11:306",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Your use of the Services is subject to your acceptance of the Google Maps and Earth Enterprise Universal Acceptable Use Policy, Google Maps and Google Earth Additional Terms of Service and Google Privacy Policy as it may be amended by Google from time to time.",
+  "target": "Google Maps and Earth Enterprise Universal Acceptable Use Policy, Google Maps and Google Earth Additional Terms of Service and Google Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w11:307",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Such Beta Services and all associated conversations and materials relating thereto will be considered Shopify Confidential Information and subject to the confidentiality provisions in this agreement.",
+  "target": "confidentiality provisions in this agreement",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w11:308",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "In addition to the terms applicable to your use of the Services generally (including these Terms of Service, Shopify's Acceptable Use Policy, and Privacy Policy), the following terms apply to your access to and use of the Shopify Pixel Manager",
+  "target": "these Terms of Service, Shopify's Acceptable Use Policy, and Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w12:309",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "If you use Shopify Audiences, your use is subject to the Shopify Audiences Terms and Conditions.",
+  "target": "Shopify Audiences Terms and Conditions",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w12:310",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "If you use Shopify Agentic Storefronts, your use is subject to the Agentic Storefronts Supplemental Terms of Service.",
+  "target": "Agentic Storefronts Supplemental Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w12:311",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Shopify's use and collection of Your Customer Personal Data is subject to these Terms, our Data Processing Addendum, and our Consumer Privacy Policy.",
+  "target": "Data Processing Addendum",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w12:312",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "Shopify's collection, use, disclosure and processing of your personal information is governed by our Merchant Privacy Policy.",
+  "target": "Merchant Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w12:313",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "Shopify complies with applicable Payment Card Industry Data Security Standards (\"PCI DSS\") in its provision of the Services to you.",
+  "target": "Payment Card Industry Data Security Standards (PCI DSS)",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w13:314",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "Industry Data Security Standards ('PCI DSS')",
+  "target": "PCI DSS",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w13:315",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "Canadian Retail Payment Activities Act ('Regulated Payment Services')",
+  "target": "Canadian Retail Payment Activities Act",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w13:316",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "These Terms of Service",
+  "target": "These Terms of Service",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w13:317",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "the Services or these Terms of Service",
+  "target": "the Services or these Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w13:318",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "the Canadian Retail Payment Activities Act ('Regulated Payment Services')",
+  "target": "the Canadian Retail Payment Activities Act",
+  "fabricated": true
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w14:319",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "The Terms of Service, including the documents it incorporates by reference, constitute the entire agreement between you and Shopify",
+  "target": "The documents it incorporates by reference",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w14:320",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "The Terms of Service will be governed by and interpreted in accordance with the laws of the Province of Ontario and the laws of Canada applicable therein",
+  "target": "The laws of the Province of Ontario and the laws of Canada applicable therein",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w14:321",
+  "source": "shopify_terms_of_service",
+  "kind": "overrides",
+  "snippet": "The United Nations Convention on Contracts for the International Sale of Goods will not apply to these Terms of Service",
+  "target": "The United Nations Convention on Contracts for the International Sale of Goods",
+  "fabricated": false
+ },
+ {
+  "id": "mistral-nemo:12b:shopify_terms_of_service_w15:322",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "and Sections 1 (Account Terms), 5 (Payment of Fees and Taxes), 6 (Confidentiality), ... 16 (General Conditions) will survive the termination or expiration of these Terms of Service.",
+  "target": "Sections 1 (Account Terms), 5 (Payment of Fees and Taxes), 6 (Confidentiality), ... 16 (General Conditions)",
+  "fabricated": true
+ }
+]

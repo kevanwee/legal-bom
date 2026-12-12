@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "30452e9b7064729fa8137121972303ea3d1fd1f211440f6c89a700037896b8f0",
+ "response": "{\n\"relations\": [\n  {\n  \"evidence_quote\": \"These Terms do not govern use of the Company’s APIs (which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service) or Perplexity Enterprise (which is governed by the Perplexity Enterprise Terms and Conditions located here: https://www.perplexity.ai/hub/legal/enterprise-terms-of-service).\",\n  \"target\": \"Perplexity API Terms of Service\",\n  \"type\": \"subject_to\"\n  },\n  {\n  \"evidence_quote\": \"These Terms do not govern use of the Company’s APIs (which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service) or Perplexity Enterprise (which is governed by the Perplexity Enterprise Terms and Conditions located here: https://www.perplexity.ai/hub/legal/enterprise-terms-of-service).\",\n  \"target\": \"Perplexity Enterprise Terms and Conditions\",\n  \"type\": \"subject_to\"\n  },\n  {\n  \"evidence_quote\": \"The Perplexity Acceptable Use Policy forms part of these Terms.\",\n  \"target\": \"Perplexity Acceptable Use Policy\",\n  \"type\": \"incorporates\"\n  }\n ]\n}",
+ "done_reason": "stop",
+ "error": null
+}

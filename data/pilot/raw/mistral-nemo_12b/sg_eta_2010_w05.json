@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 5,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "6b9954085d37561f1a574778e6b8aac8b0eeff4b6462900abf2d41869d7dc72b",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"This Part adopts the Model Law in its application to an electronic transferable record in accordance with the provisions of this Part.\",\n    \"target\": \"Model Law\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"Nothing in this Part affects the application to an electronic transferable record of any rule of law governing a transferable document or instrument.\",\n    \"target\": \"any rule of law governing a transferable document or instrument\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Section 7 applies to an electronic transferable record as it applies to an electronic record within the meaning of section 2(1).\",\n    \"target\": \"Section 7\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Where a rule of law requires a signature of a person, ... that requirement is met ... if a reliable method is used ...\",\n    \"target\": \"a rule of law requiring a signature\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Where a rule of law requires the possession of a transferable document or instrument, ... that requirement is met ... if a reliable method is used ...\",\n    \"target\": \"a rule of law requiring possession\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Where a rule of law requires the transfer of possession of a transferable document or instrument, ... that requirement is met ... through the transfer of control ...\",\n    \"target\": \"a rule of law requiring transfer of possession\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Where a rule of law requires the indication of time or place ... that requirement is met if a reliable method is used ...\",\n    \"target\": \"a rule of law requiring indication of time or place\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Where a rule of law requires the indorsement in any form of a transferable document or instrument, ... that requirement is met ... if the information required for the indor ...\",\n    \"target\": \"a rule of law requiring indorsement\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

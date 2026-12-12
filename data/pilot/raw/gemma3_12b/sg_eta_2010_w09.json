@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_eta_2010",
+ "window": 9,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "62d5beda798a965240c192adef350c849764e7bc96e6b199ffc3b7187a24d00f",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Regulations made under this section may provide that a contravention of a specified provision shall be an offence and may provide penalties for a fine not exceeding $50,000 or imprisonment for a term not exceeding 12 months or both.\", \"target\": \"this Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"whether the specified security procedure providers satisfy certain requirements applicable to specified security procedure providers registered, accredited or licensed under this Act\", \"target\": \"this Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"whether the specified security procedures, processes or records satisfy certain requirements applicable to specified security procedures, processes or records (as the case may be) under this Act\", \"target\": \"this Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"that the processes or records have been guaranteed by a specified security procedure provider registered, accredited or licensed under this Act\", \"target\": \"this Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"(i) the specified security procedure providers have been registered, accredited or licensed under a particular registration, licensing or accreditation scheme (as the case may be) established outside Singapore\", \"target\": \"this Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"that the specified security procedure providers, specified security procedures, processes or records have been recognised under a particular bilateral or multilateral agreement with Singapore.\", \"target\": \"this Act\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

@@ -401,5 +401,54 @@ class RealScenario(unittest.TestCase):
         self.assertIn("becomes affected on 1 Jan 2027", r["issue"])
 
 
+class Pilot(unittest.TestCase):
+    def test_fabricated_quote_check(self):
+        import pilot
+        src = "The Perplexity Acceptable Use Policy forms part of\n  these Terms. Other text."
+        self.assertTrue(pilot.is_verbatim("Acceptable Use Policy forms part of these Terms.", src))  # whitespace only
+        self.assertTrue(pilot.is_verbatim("\u201cforms part of\u201d", 'x "forms part of" y'))      # curly vs straight
+        self.assertFalse(pilot.is_verbatim("acceptable use policy forms part of these terms.", src))  # case changed
+        self.assertFalse(pilot.is_verbatim("The Policy ... these Terms.", src))                       # ellipsis
+        self.assertFalse(pilot.is_verbatim("", src))
+        rels, stripped, err = pilot.parse('<think>x</think>{"relations": [{"evidence_quote": 1, "type": "governed_by"}]}')
+        self.assertEqual((rels, stripped, err), ([{"evidence_quote": "1", "target": "", "type": "governed_by"}], True, None))
+        self.assertEqual(pilot.parse("not json")[2][:5], "json:")
+
+    def test_h_loader(self):
+        """Amendment 2 sheets: express edges = Y rows with a component-id target; by-law = Y pairs."""
+        import csv, pilot, tempfile, os
+        scn = {"components": [{"id": "a", "title": "Doc A", "capture": "x.json"}, {"id": "b", "title": "Policy B"},
+                              {"id": "law", "title": "Some Act 1999"}], "dependencies": []}
+        with tempfile.TemporaryDirectory() as d:
+            lab, bl = os.path.join(d, "label.csv"), os.path.join(d, "bylaw.csv")
+            def write(path, header, rows):
+                with open(path, "w", newline="", encoding="utf-8-sig") as f:
+                    w = csv.writer(f)
+                    w.writerow(header)
+                    w.writerows(rows)
+            passage = "Policy B forms part of these Terms and applies to every purchase you make."
+            write(lab, ["n", "document", "passage", "dependency_Y_N", "target", "type", "note"],
+                  [[1, "a", passage, "", "", "", ""], [2, "a", "Other text naming the Foo Rules.", "", "", "", ""]])
+            write(bl, ["contract", "law", "applies_Y_N", "note"], [["a", "law", "", ""]])
+            self.assertIsNone(pilot.load_h(lab, bl, scn))                                     # nothing coded: "H pending"
+            write(lab, ["n", "document", "passage", "dependency_Y_N", "target", "type", "note"],
+                  [[1, "a", passage, "Y", "b", "incorporates", ""], [2, "a", "Other text naming the Foo Rules.", "Y", "other",
+                   "incorporates", ""], [3, "a", "x", "N", "b", "", ""]])
+            write(bl, ["contract", "law", "applies_Y_N", "note"], [["a", "law", "Y", ""], ["b", "law", "N", ""]])
+            h = pilot.load_h(lab, bl, scn)
+        self.assertEqual(h["express"]["dependencies"], [{"id": "h1", "from": "a", "to": "b", "relation": "incorporates",
+                                                         "evidence": passage, "confirmed": True}])   # "other" target dropped
+        self.assertEqual(h["by_law"], [("a", "law")])
+        cands = [{"id": "c1", "source": "a", "kind": "incorporates", "snippet": passage, "target": "Policy B"},
+                 {"id": "c2", "source": "a", "kind": "implied_by_law", "snippet": "z", "target": "Some Act  1999"}]
+        s = pilot.score_h(cands, h, scn)
+        self.assertEqual((s["express"]["matched"], s["express"]["recall"]), (1, 1.0))
+        self.assertEqual((s["by_law"]["found"], s["by_law"]["size"]), (1, 1))
+        b2 = {"components": scn["components"], "dependencies": [
+            {"id": "d1", "from": "a", "to": "b", "relation": "incorporates", "evidence": f'"{passage}"', "confirmed": True},
+            {"id": "d2", "from": "a", "to": "law", "relation": "implied_by_law", "evidence": '"x"', "confirmed": True}]}
+        a = pilot.agreement(h, b2)
+        self.assertEqual((a["express"]["b2_edges_also_in_h"], a["express"]["kappa_on_type"], a["by_law"]["both"]), (1, 1.0, 1))
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

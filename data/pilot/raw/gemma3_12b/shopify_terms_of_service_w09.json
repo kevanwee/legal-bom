@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "shopify_terms_of_service",
+ "window": 9,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "fdbb3a64bcb640252956d4783cd67a1904ebf197148d9476b5d6209eeaacb04a",
+ "response": "{\"relations\": [{\"evidence_quote\": \"including Shopify's Acceptable Use Policy, and Privacy Policy\", \"target\": \"Shopify's Acceptable Use Policy\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"including Shopify's Acceptable Use Policy, and Privacy Policy\", \"target\": \"Privacy Policy\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"collectively, \\\"Threats\\\")\", \"target\": \"these Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Your use of the Email Services must comply with all applicable laws.\", \"target\": \"laws\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Your use of the Email Services must comply with Shopify's Privacy Policy.\", \"target\": \"Shopify's Privacy Policy\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Your use of the Email Services must follow all applicable guidelines established by Shopify.\", \"target\": \"guidelines\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Your use of the Email Services is subject to Twilio's Acceptable Use Policy.\", \"target\": \"Twilio's Acceptable Use Policy\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"all terms applicable to the Services apply\", \"target\": \"the Services\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"subject to these Terms of Service and all applicable guidelines and policies\", \"target\": \"Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"as outlined in the Shop Merchant Guidelines (as may be amended from time to time)\", \"target\": \"Shop Merchant Guidelines\", \"type\": \"incorporates\"}]}",
+ "done_reason": "stop"
+}

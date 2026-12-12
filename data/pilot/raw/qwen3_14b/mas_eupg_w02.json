@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "mas_eupg",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "ab524c1dfe20138b23cf29eb07e7e4a775f2c5f78db56418e16e79b3051135b7",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the MAS Financial Institutions Directory (“FID”)10\", \"target\": \"MAS Financial Institutions Directory\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"the responsible FI’s mobile application or the back of cards, e.g. credit card, debit card or charge card (“official sources”) to obtain the website addresses and phone numbers (“contact details”) of the responsible FI.\", \"target\": \"official sources\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

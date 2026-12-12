@@ -1,0 +1,16 @@
+{
+ "model": "gemma3:12b",
+ "component": "mas_eupg",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "3e40761f34bc9ccdbd92954bda04a424f511163932abfbf5b3df61b2c462c77d",
+ "response": "{\"relations\": [{\"evidence_quote\": \"in accordance with paragraph 7.7\", \"target\": \"paragraph 7.7\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"based on the relevant considerations under Section 5\", \"target\": \"Section 5\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"including the availability of dispute resolution by FIDReC\", \"target\": \"FIDReC\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"Paragraphs 7.5 and 7.6 does not apply if the disputed investigation relates to a transaction performed on a credit card, charge card or debit card issued by the responsible FI, and the responsible FI exercises its rights to resolve the dispute under the rules of the card scheme.\", \"target\": \"rules of the card scheme\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"in accordance with Section 5\", \"target\": \"Section 5\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

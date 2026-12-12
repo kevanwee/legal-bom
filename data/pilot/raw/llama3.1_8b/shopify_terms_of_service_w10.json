@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "shopify_terms_of_service",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "b04e221af60b30d33e908954210f9ec5670e3ac0d2115a437777ca1d8af26100",
+ "response": "{\n\"relations\": [\n  {\"evidence_quote\": \"the Shop Merchant Guidelines (as may be amended from time to time)\", \"target\": \"Shop Merchant Guidelines\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"Section 7 (Limitation of Liability and Indemnification) and Section 8 (Intellectual Property) apply to the use of your Materials on Shop and your responsibility for your Materials and purchases made through your Shopify Store.\", \"target\": \"Section 7 (Limitation of Liability and Indemnification) and Section 8 (Intellectual Property)\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"all other applicable policies and guidelines, and applicable law.\", \"target\": \"applicable law\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"the Consumer Terms of Service and Consumer Privacy Policy.\", \"target\": \"Consumer Terms of Service and Consumer Privacy Policy\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"the Google Maps and Earth Enterprise Universal Acceptable Use Policy.\", \"target\": \"Google Maps and Earth Enterprise Universal Acceptable Use Policy\", \"type\": \"subject_to\"}\n]\n}",
+ "done_reason": "stop",
+ "error": null
+}

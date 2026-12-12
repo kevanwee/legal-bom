@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_eta_2010",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "0c1febf604903d56b9d74e81c84527c93218f0841ae6ecc4698458a8d1877c1e",
+ "response": "{\"relations\": [{\"evidence_quote\": \"to implement the United Nations Convention on the Use of Electronic Communications in International Contracts adopted by the General Assembly of the United Nations on 23 November 2005 and to make the law of Singapore on electronic transactions, whether or not involving parties whose places of business are in different States, consistent with the provisions of that Convention\", \"target\": \"United Nations Convention on the Use of Electronic Communications in International Contracts\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"to adopt the UNCITRAL Model Law on Electronic Transferable Records adopted by the United Nations Commission on International Trade Law on 13 July 2017 in its application to an electronic transferable record, whether the electronic transferable record is issued or used in Singapore or outside Singapore.\", \"target\": \"UNCITRAL Model Law on Electronic Transferable Records\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"The provisions of this Act specified in the first column of the First Schedule do not apply to any rule of law requiring writing or signatures in any of the matters specified in the second column of that Schedule.\", \"target\": \"rule of law requiring writing or signatures\", \"type\": \"overrides\"}, {\"evidence_quote\": \"Nothing in Part 2 affects any rule of law or obligation requiring the agreement or consent of the parties as to the form of a communication or record, and (unless otherwise agreed or provided by a rule of law) such agreement or consent may be inferred from the conduct of the parties.\", \"target\": \"rule of law or obligation requiring the agreement or consent of the parties\", \"type\": \"overrides\"}, {\"evidence_quote\": \"Where a rule of law requires information to be written, in writing, to be presented in writing or provides for certain consequences if it is not, an electronic record satisfies that rule of law if the information contained in the electronic record is accessible so as to be usable for subsequent reference.\", \"target\": \"rule of law\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Where a rule of law requires a signature, or provides for certain consequences if a document or a record is not signed, that requirement is satisfied in relation to an electronic record if —\", \"target\": \"rule of law\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Where a rule of law requires any document, record or information to be retained, or provides for certain consequences if it is not, that requirement is satisfied by retaining the document, record or information in the form of an electronic record if the following conditions are satisfied:\", \"target\": \"rule of law\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

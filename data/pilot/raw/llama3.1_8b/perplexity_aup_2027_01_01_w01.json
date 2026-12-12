@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_aup_2027_01_01",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "df49e9e1a9f5e29001917476a904f448d1a4f5fb33e5d9db2a2d2a789dddf750",
+ "response": "{\"relations\": [{\"evidence_quote\": \"those parties’ acceptable usage policies\", \"target\": \"third parties’ acceptable usage policies\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

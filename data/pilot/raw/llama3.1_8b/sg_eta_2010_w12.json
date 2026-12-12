@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "sg_eta_2010",
+ "window": 12,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "ca88d77f9966fa51026e80f306a093b74ce1475875d90f4ad14c1e25a4179c40",
+ "response": "{\"relations\": [\n{\"evidence_quote\": \"the Criminal Procedure Code 2010\", \"target\": \"Criminal Procedure Code 2010\", \"type\": \"subject_to\"},\n{\"evidence_quote\": \"the law of a territory outside Singapore\", \"target\": \"law of a territory outside Singapore\", \"type\": \"governed_by\"},\n{\"evidence_quote\": \"sections 16Q and 22\", \"target\": \"sections 16Q and 22\", \"type\": \"overrides\"},\n{\"evidence_quote\": \"the repealed Electronic Transactions Act (Cap. 88, 1999 Revised Edition)\", \"target\": \"Electronic Transactions Act (Cap. 88, 1999 Revised Edition)\", \"type\": \"governed_by\"},\n{\"evidence_quote\": \"the repealed Act\", \"target\": \"repealed Act\", \"type\": \"governed_by\"},\n{\"evidence_quote\": \"sections 16Q and 22\", \"target\": \"sections 16Q and 22\", \"type\": \"overrides\"},\n{\"evidence_quote\": \"the law of a territory outside Singapore\", \"target\": \"law of a territory outside Singapore\", \"type\": \"governed_by\"}\n]}",
+ "done_reason": "stop",
+ "error": null
+}

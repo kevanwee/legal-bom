@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 3,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "c8f4ffc8e4747f3b0f211b873e39fa2740cf23f9fb9ec5bb9e20a0b633c0f16f",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Your use of the App must comply with the App Store’s applicable terms of use.\", \"target\": \"App Store’s terms of use\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"To the maximum extent permitted by applicable law, Apple will have no other warranty obligation whatsoever with respect to the App, and any other claims, losses, liabilities, damages, costs or expenses attributable to any failure to conform to any warranty will be solely governed by these Terms.\", \"target\": \"applicable law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"You and the Company acknowledge that Apple is not responsible for addressing any claims of yours or any third party relating to the App or your possession and/or use of the App, including, but not limited to: (a) product liability claims, (b) any claim that the App fails to conform to any applicable legal or regulatory requirement, and (c) claims arising under consumer protection or similar legislation.\", \"target\": \"applicable legal or regulatory requirement\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"You and the Company acknowledge that, in the event of any third-party claim that the App or your possession and use of that App infringes that third party’s intellectual property rights, the Company, not Apple, will be solely responsible for the investigation, defense, settlement and discharge of any such intellectual property infringement claim to the extent required by these Terms.\", \"target\": \"these Terms\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"You and the Company acknowledge and agree that Apple, and Apple’s subsidiaries, are third-party beneficiaries of these Terms as they relate to your use of the App\", \"target\": \"these Terms\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"You must comply with applicable third-party terms of agreement when using the App.\", \"target\": \"applicable third-party terms of agreement\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "mas_eupg",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "ab524c1dfe20138b23cf29eb07e7e4a775f2c5f78db56418e16e79b3051135b7",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"in accordance with Section 4\",\n    \"target\": \"Section 4\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Examples: Apple App Store, Google Play Store\",\n    \"target\": \"official sources\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"Examples: Chrome, Safari, Internet Explorer, Firefox\",\n    \"target\": \"latest version available\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"Examples: Windows operating system (OS), Macintosh OS, iOS, Android OS\",\n    \"target\": \"operating system provider\",\n    \"type\": \"implied_by_law\"\n  },\n  {\n    \"evidence_quote\": \"Examples: periodic updates, patches, version releases initiated by the antivirus software providers from time to time\",\n    \"target\": \"antivirus software providers\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"MAS Financial Institutions Directory (“FID”)\",\n    \"target\": \"MAS Financial Institutions Directory\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

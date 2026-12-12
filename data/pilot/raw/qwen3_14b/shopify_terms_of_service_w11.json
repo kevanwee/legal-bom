@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "shopify_terms_of_service",
+ "window": 11,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "84d95d212a3bf5e716e8293792c70f517426b2eccf58ec47dcbbe9b3ae61b99f",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Your use of the Services is subject to your acceptance of the Google Maps and Earth Enterprise Universal Acceptable Use Policy, Google Maps and Google Earth Additional Terms of Service and Google Privacy Policy as it may be amended by Google from time to time.\", \"target\": \"Google Maps and Earth Enterprise Universal Acceptable Use Policy\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Your use of the Services is subject to your acceptance of the Google Maps and Earth Enterprise Universal Acceptable Use Policy, Google Maps and Google Earth Additional Terms of Service and Google Privacy Policy as it may be amended by Google from time to time.\", \"target\": \"Google Maps and Google Earth Additional Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Your use of the Services is subject to your acceptance of the Google Maps and Earth Enterprise Universal Acceptable Use Policy, Google Maps and Google Earth Additional Terms of Service and Google Privacy Policy as it may be amended by Google from time to time.\", \"target\": \"Google Privacy Policy\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"In addition to the terms applicable to your use of the Services generally (including these Terms of Service, Shopify's Acceptable Use Policy, and Privacy Policy), the following terms apply to your access to and use of the Shopify Pixel Manager\", \"target\": \"these Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"In addition to the terms applicable to your use of the Services generally (including these Terms of Service, Shopify's Acceptable Use Policy, and Privacy Policy), the following terms apply to your access to and use of the Shopify Pixel Manager\", \"target\": \"Shopify's Acceptable Use Policy\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"In addition to the terms applicable to your use of the Services generally (including these Terms of Service, Shopify's Acceptable Use Policy, and Privacy Policy), the following terms apply to your access to and use of the Shopify Pixel Manager\", \"target\": \"Privacy Policy\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

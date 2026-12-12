@@ -35,6 +35,10 @@ This is research code and data, not legal advice.
 | `outputs/lbom-summary*.md`, `outputs/lbom-graph*.mmd` | Markdown table and Mermaid graph of each bill |
 | `outputs/figures/` | F1 (SBOM to LBOM mapping), F2 (how a bill is built), F3 (the worked example) |
 | `outputs/tables/` | T1 (components) and T2 (advisories) |
+| `PILOT_PLAN.md` | Preregistration of the local-model pilot, with its amendments and deviations |
+| `code/pilot.py`, `code/pilot_prompt.txt`, `code/pilot_labelsheet.py` | The pilot: model runs and scoring, the one fixed prompt, the label-sheet builder |
+| `data/pilot/` | Reference set H (`label_sheet.csv`, `by_law_sheet.csv`), the frozen first cut (`*_claude.csv`), the model pulls (`pull_log.txt`), and the cached raw model outputs (`raw/`) |
+| `outputs/pilot/` | Pilot results (`results.json`, `results.md`) and each model's parsed candidates |
 
 The full texts of the captured documents are **not** included, because they are third-party
 material. `captures/MANIFEST.csv` and the `refetch` command let anyone download them again from
@@ -172,6 +176,85 @@ dependencies, "B2".
   - The CPFTA capture joins s 4 (as at 31 Dec 2021) and the Second Schedule (as at 2025) into one
     hash.
   - The law is stated as at 10 December 2026.
+
+## Local-Model Pilot
+
+The pilot asks whether locally run language models, from model families independent of the
+assistant that compiled B2, find dependencies that the regex discovery missed. It was
+preregistered in `PILOT_PLAN.md` before any model output was seen, and it is reported whatever
+it shows.
+
+**Models.** All four run locally through Ollama. No hosted API is called.
+
+| Model tag | Digest |
+|---|---|
+| qwen3:14b | `bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8` |
+| gemma3:12b | `b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3` |
+| llama3.1:8b | `46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e` |
+| mistral-nemo:12b | `e7e06d107c6c86ed0cf45445f1790720b5092149c4c95f4d965844e9afbfdc89` |
+
+**Settings.**
+- One prompt (`code/pilot_prompt.txt`) is sent over 6,000-character windows that overlap by 600,
+  giving 87 windows per model.
+- Generation runs at temperature 0 and seed 42, with JSON output, a context of 8,192 tokens and
+  at most 2,048 output tokens. qwen3 runs with thinking off.
+- **Fabricated quote:** a quote that does not occur verbatim in the source text. The test is
+  case-sensitive, after whitespace and quote marks are normalised.
+- **Scoring:** the same 50-character match rule as above.
+
+**How to rerun.** You need Ollama with the four tags above; check the digests with `ollama list`.
+Both commands also need the captured texts, from `refetch` above (the fabricated-quote check reads
+them).
+
+```sh
+python -I code/pilot.py run    # queries any model not yet cached in data/pilot/raw/, then scores
+python -I code/pilot.py        # scores from the cached outputs (Ollama not needed)
+```
+
+The cached outputs are included, so scoring alone reproduces the table below. Do not run
+`code/pilot_labelsheet.py` here. It was a one-time builder: it reads the superseded component
+sheet, which is not included, and it would overwrite the coded label sheets.
+
+**The reference sets.**
+- **B2** is the 19 dependencies described above.
+- **H** comes from a label sheet that a script cut with no language model: 380 passages from the
+  11 captured texts that pass a broad name filter (`code/pilot_labelsheet.py`).
+  - An AI research assistant (Anthropic's Claude), working blind to B2 and to all candidates,
+    drafted the labels. The frozen copies are `data/pilot/*_claude.csv`.
+  - The author then reviewed the labels for correctness.
+  - H is therefore human-reviewed, not independent human coding.
+  - H has 33 express edges. It also has 23 implied-by-law edges, listed separately in
+    `by_law_sheet.csv`.
+
+**Results** (from `outputs/pilot/results.md`):
+
+| Method | Candidates | Fabricated quotes | Recall vs B2 (19) | Precision lower bound vs B2 | Recall vs H (33 express) | Precision lower bound vs H |
+|---|---|---|---|---|---|---|
+| regex baseline | 420 | 0 | 11/19 (57.9%) | 22/420 (5.2%) | 23/33 (69.7%) | 43/420 (10.2%) |
+| qwen3:14b | 219 | 12 | 11/19 (57.9%) | 11/219 (5.0%) | 21/33 (63.6%) | 23/219 (10.5%) |
+| gemma3:12b | 418 | 32 | 12/19 (63.2%) | 13/418 (3.1%) | 25/33 (75.8%) | 36/418 (8.6%) |
+| llama3.1:8b | 286 | 33 | 11/19 (57.9%) | 10/286 (3.5%) | 23/33 (69.7%) | 23/286 (8.0%) |
+| mistral-nemo:12b | 323 | 72 | 11/19 (57.9%) | 10/323 (3.1%) | 20/33 (60.6%) | 25/323 (7.7%) |
+
+- **Overlap across the four models, against B2:** the union finds 13 of the 19 and the
+  intersection 10.
+- **Matches that rest only on fabricated quotes:** 2 B2 edges for qwen3, and 1 each for llama3.1
+  and mistral-nemo.
+- **Implied-by-law edges:** no method found any of H's 23. They have no evidencing text, so no
+  text-based discovery can be expected to find them.
+- **Agreement between H and B2:**
+  - Express edges: 10 of B2's 14 are also in H, with Cohen's kappa on type of 0.552 over those 10.
+  - Implied-by-law edges: 4 pairs appear in both (B2 has 5, H has 23).
+
+**Limits of the pilot.**
+- H is drawn only from passages that passed a regex name filter, which favours the regex
+  baseline.
+- Both reference sets began as Claude's work: B2 entirely, and H as a first cut that the author
+  reviewed.
+- The counts are small (19 and 33 edges), so the differences between methods are within a few
+  edges.
+- llama3.1 lost 18 of its 87 windows, and mistral-nemo 1, to output cut off at the 2,048-token
+  limit. Those windows count as returning no candidates.
 
 ## AI Assistance
 

@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "mas_eupg",
+ "window": 5,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "3d83254f44060a2f4a04b2287d5f9e2681001b32ab812298a4b4f293f2008200",
+ "response": "{\"relations\": [{\"evidence_quote\": \"paragraph 3.1\", \"target\": \"paragraph 3.1\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"paragraph 5.3\", \"target\": \"paragraph 5.3\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Section 5 of the Guidelines\", \"target\": \"Section 5 of the Guidelines\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"paragraph 4.22\", \"target\": \"paragraph 4.22\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "perplexity_comet_tos",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "6b8cc69ec69848ab659a1328e75e0e0de65931eb397e73de66e67f30a745db95",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"The Perplexity Terms of Service located here: https://www.perplexity.ai/hub/legal/terms-of-service (the “General Terms”), are incorporated into these Browser Terms by reference, except as modified by these Browser Terms.\",\n    \"target\": \"The Perplexity Terms of Service\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"These Browser Terms do not cover use of the Perplexity websites ... which are governed by the applicable Terms and Conditions that you agree to when signing up for these products.\",\n    \"target\": \"applicable Terms and Conditions for Perplexity websites and Enterprise Pro\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Notwithstanding any reference to a separate privacy policy in the General Terms, the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet.\",\n    \"target\": \"Privacy Notice\",\n    \"type\": \"describes\"\n  },\n  {\n    \"evidence_quote\": \"THE SOFTWARE IS LICENSED “AS IS,” “WITH ALL FAULTS,” AND “AS AVAILABLE.” YOU BEAR THE RISK OF USING IT. PERPLEXITY GIVES NO EXPRESS WARRANTIES, GUARANTEES, OR CONDITIONS. FOR CLARITY, ALL DISCLAIMERS AND LIABILITY LIMITATIONS SET FORTH IN THE GENERAL TERMS APPLY TO YOUR USE OF COMET, INCLUDING THE SOFTWARE.\",\n    \"target\": \"The General Terms\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

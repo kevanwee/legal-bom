@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 15,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "fba0ecfa9dff0138f1f6cbb80052b6fc3a7fab83f7e830450b8a141314ab3ccb",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"complied with the requirements of this Act\",\n    \"target\": \"this Act\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"complied with all of the practices and procedures set forth in such certification practice statement\",\n    \"target\": \"certification practice statement\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"has confirmed that ... the certification authority has complied with all applicable requirements of this Act\",\n    \"target\": \"this Act\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "sg_soga_1979",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "e05f9c0703314b6ed13a2d078319a96d52aa0741de5e485b73b5d81f7830596b",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Except as provided by this section and section 15 and subject to any other enactment,\", \"target\": \"enactment\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"For the purposes of this Act,\", \"target\": \"this Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"For the purposes of this Act,\", \"target\": \"this Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"The condition implied by subsection (2) does not extend to any matter making the quality of goods unsatisfactory —\", \"target\": \"subsection (2)\", \"type\": \"implied_by_law\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

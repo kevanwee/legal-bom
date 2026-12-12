@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "d5ef2540262dc0ec3e0d7d3347723151893aa26ad3e1b228f67a64af4ffc3047",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Our Privacy Policy describes how we handle the information you provide to us when you use the Services. For an explanation of our privacy practices, please visit our Privacy Policy located at https://www.perplexity.ai/hub/legal/privacy-policy.\", \"target\": \"Privacy Policy\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

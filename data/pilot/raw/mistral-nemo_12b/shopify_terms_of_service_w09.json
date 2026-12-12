@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "shopify_terms_of_service",
+ "window": 9,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "fdbb3a64bcb640252956d4783cd67a1904ebf197148d9476b5d6209eeaacb04a",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"Shopify's Acceptable Use Policy\",\n    \"target\": \"Shopify's Acceptable Use Policy\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"Shopify's Privacy Policy\",\n    \"target\": \"Shopify's Privacy Policy\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"Twilio's Acceptable Use Policy\",\n    \"target\": \"Twilio's Acceptable Use Policy\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Shopify's Consumer Terms of Service\",\n    \"target\": \"Shopify's Consumer Terms of Service\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Shopify's Consumer Privacy Policy\",\n    \"target\": \"Shopify's Consumer Privacy Policy\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Shop Merchant Guidelines\",\n    \"target\": \"Shop Merchant Guidelines\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

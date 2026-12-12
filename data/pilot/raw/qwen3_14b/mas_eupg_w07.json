@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "mas_eupg",
+ "window": 7,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "9dea291201ff1f9549033bc7ad938e4bb45843a713c9f1a4753fabdc38abd311",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the Financial Industry Disputes Resolution Centre Ltd (“FIDReC”) where the responsible FI is a FIDReC member.\", \"target\": \"Financial Industry Disputes Resolution Centre Ltd\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"paragraphs 4.2, 4.7, 4.9, 4.10, 4.13, 4.14, 4.19 and 4.21 shall apply\", \"target\": \"paragraphs 4.2, 4.7, 4.9, 4.10, 4.13, 4.14, 4.19 and 4.21\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Please refer to footnote 4 for examples of authorised transactions.\", \"target\": \"footnote 4\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "sg_eta_2010",
+ "window": 9,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "62d5beda798a965240c192adef350c849764e7bc96e6b199ffc3b7187a24d00f",
+ "response": "{\"relations\": []}",
+ "done_reason": "stop"
+}

@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "mas_eupg",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "072522b30e154f8eb7e95620ecc5f11c51a4eb6ba3b0ffe0a4329df7a1d3de6c",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Section 3\", \"target\": \"Section 3\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Section 4\", \"target\": \"Section 4\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"paragraph 4.22\", \"target\": \"paragraph 4.22\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"paragraphs 4.2 to 4.6, 4.10 to 4.12, and 4.14 to 4.16\", \"target\": \"paragraphs 4.2 to 4.6, 4.10 to 4.12, and 4.14 to 4.16\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"paragraph 3.1\", \"target\": \"paragraph 3.1\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"MAS’ FID\", \"target\": \"MAS’ FID\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"other official sources\", \"target\": \"other official sources\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"paragraph 4.11\", \"target\": \"paragraph 4.11\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

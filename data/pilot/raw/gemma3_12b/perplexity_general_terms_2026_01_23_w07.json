@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 7,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "da751d7c00a8474af8c32af739bf32bc85bd15295d112d76115adc0e1282e86f",
+ "response": "{\"relations\": [{\"evidence_quote\": \"those rules are deemed to be incorporated by reference into this section, and as of the date of these Terms\", \"target\": \"JAMS Comprehensive Arbitration Rules and Procedures\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"governs the arbitrability of all disputes\", \"target\": \"Federal Arbitration Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"consistent with the FAA and the applicable statute of limitations or condition precedent to suit\", \"target\": \"applicable statute of limitations or condition precedent to suit\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"consistent with the jurisdictional and dollar limits that may apply\", \"target\": \"small claims court\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"as measured by the standards set forth in Federal Rule of Civil Procedure 11(b)\", \"target\": \"Federal Rule of Civil Procedure 11(b)\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"consistent with the exceptions clause above\", \"target\": \"Exceptions\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 6,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "338fdf3d5f0775c736fa84ba121f4f78c57298e9036b0c48e9c78b3c9a530e70",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"Where a rule of law requires the indorsement in any form of a transferable document or instrument, or provides for certain consequences if a transferable document or instrument is not indorsed, that requirement is met with respect to an electronic transferable record if the information required for the indorsement is included in the electronic transferable record in compliance with the requirements for writing and signature in sections 16F and 16G respectively.\",\n    \"target\": \"sections 16F and 16G\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"For the purposes of sections 16G, 16H, 16I, 16J, 16L, 16M and 16N, the reliable method mentioned in each of these provisions must be ...\",\n    \"target\": \"sections 16G, 16H, 16I, 16J, 16L, 16M and 16N\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"In any proceedings involving an electronic transferable record that is issued, transferred, controlled, presented and stored by means of an accredited electronic transferable records management system provided by a provider that is registered, licensed, accredited or recognised in accordance with regulations made under section 16Q, it is presumed, unless evidence to the contrary is adduced, that the methods used by the electronic transferable records management system to fulfil the requirements under this Part in relation to the electronic transferable record are as reliable as appropriate.\",\n    \"target\": \"regulations made under section 16Q\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

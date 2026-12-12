@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 17,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "a6442ce7b59a4ad48be1c48b3c61cbae6622a2484ffac8d6ba3efe02fae3a0ae",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"This Legislative History is a service provided by the Law Revision Commission on a best-efforts basis. It is not part of the Act.\",\n    \"target\": \"Electronic Transactions Act 2010\",\n    \"type\": \"implied_by_law\"\n  },\n  {\n    \"evidence_quote\": \"Act 16 of 2010 — Electronic Transactions Act 2010\",\n    \"target\": \"Act 16 of 2010\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Act 26 of 2012 — Personal Data Protection Act 2012 (Amendments made by section 67(2) of the above Act)\",\n    \"target\": \"Act 26 of 2012\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Act 5 of 2021 — Electronic Transactions (Amendment) Act 2021\",\n    \"target\": \"Act 5 of 2021\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Act 22 of 2021 — Copyright Act 2021 (Amendments made by section 507(2) of the above Act)\",\n    \"target\": \"Act 22 of 2021\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Act 38 of 2022 — Online Safety (Miscellaneous Amendments) Act 2022 (Amendments made by the above Act)\",\n    \"target\": \"Act 38 of 2022\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

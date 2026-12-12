@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "sg_eta_2010",
+ "window": 5,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "6b9954085d37561f1a574778e6b8aac8b0eeff4b6462900abf2d41869d7dc72b",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the Explanatory Note to the UNCITRAL Model Law on Electronic Transferable Records\", \"target\": \"Explanatory Note to the UNCITRAL Model Law on Electronic Transferable Records\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"the general principles on which the Model Law is based\", \"target\": \"Model Law\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"This Part adopts the Model Law\", \"target\": \"Model Law\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"any rule of law governing a transferable document or instrument\", \"target\": \"rule of law governing a transferable document or instrument\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"section 7 applies to an electronic transferable record as it applies to an electronic record within the meaning of section 2(1)\", \"target\": \"section 7\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"a rule of law requires a signature of a person\", \"target\": \"rule of law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"a rule of law requires a transferable document or instrument\", \"target\": \"rule of law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"a rule of law requires the possession of a transferable document or instrument\", \"target\": \"rule of law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"a rule of law requires the indication of time or place with respect to a transferable document or instrument\", \"target\": \"rule of law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"a rule of law requires the indorsement in any form of a transferable document or instrument\", \"target\": \"rule of law\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

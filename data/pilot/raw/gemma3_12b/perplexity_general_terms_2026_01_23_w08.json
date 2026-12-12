@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 8,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "2b99d2fa1fa25f2aeea5bb47cfdbf1782ba70bf65eb9e0656781a93ef4cef7d1",
+ "response": "{\"relations\": [{\"evidence_quote\": \"consistent with the exceptions clause above\", \"target\": \"exceptions clause\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Additional terms and conditions from Merchants will apply to any purchases you make using ProShop, and you are responsible for reviewing and complying with such additional terms and conditions\", \"target\": \"terms and conditions\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"in accordance with Section 10.1 above\", \"target\": \"Section 10.1\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"to the maximum extent permitted by applicable law\", \"target\": \"applicable law\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"If you are a California resident, you shall and hereby do waive California Civil Code Section 1542\", \"target\": \"California Civil Code Section 1542\", \"type\": \"overrides\"}]}",
+ "done_reason": "stop"
+}

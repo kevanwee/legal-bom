@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "6bb7c8c3ea00ae2a9b18684faead3b95b89d18f761677bec7e72d17b017df884",
+ "response": "{\"relations\": [{\"evidence_quote\": \"governed by the JAMS Rules (and, in a Mass Arbitration, by the JAMS Mass Arbitration Procedures and Guidelines and the JAMS Mass Arbitration Procedures Fee Schedule, allocated consistent with the JAMS Rules)\", \"target\": \"JAMS Rules\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"governed by the JAMS Rules (and, in a Mass Arbitration, by the JAMS Mass Arbitration Procedures and Guidelines and the JAMS Mass Arbitration Procedures Fee Schedule, allocated consistent with the JAMS Rules)\", \"target\": \"JAMS Mass Arbitration Procedures and Guidelines\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"governed by the JAMS Rules (and, in a Mass Arbitration, by the JAMS Mass Arbitration Procedures and Guidelines and the JAMS Mass Arbitration Procedures Fee Schedule, allocated consistent with the JAMS Rules)\", \"target\": \"JAMS Mass Arbitration Procedures Fee Schedule\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"payment of all fees will be governed by the JAMS Comprehensive Arbitration Rules and Procedures\", \"target\": \"JAMS Comprehensive Arbitration Rules and Procedures\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

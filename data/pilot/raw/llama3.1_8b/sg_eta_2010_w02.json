@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "sg_eta_2010",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "0c1febf604903d56b9d74e81c84527c93218f0841ae6ecc4698458a8d1877c1e",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the United Nations Convention on the Use of Electronic Communications in International Contracts adopted by the General Assembly of the United Nations on 23 November 2005\", \"target\": \"United Nations Convention on the Use of Electronic Communications in International Contracts\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the UNCITRAL Model Law on Electronic Transferable Records adopted by the United Nations Commission on International Trade Law on 13 July 2017\", \"target\": \"UNCITRAL Model Law on Electronic Transferable Records\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"any rule of law requiring writing or signatures in any of the matters specified in the second column of that Schedule\", \"target\": \"rule of law\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"any rule of law or obligation requiring the agreement or consent of the parties as to the form of a communication or record\", \"target\": \"rule of law or obligation\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"all or any of those provisions\", \"target\": \"those provisions\", \"type\": \"overrides\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

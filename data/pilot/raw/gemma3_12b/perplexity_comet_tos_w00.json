@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_comet_tos",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "6b8cc69ec69848ab659a1328e75e0e0de65931eb397e73de66e67f30a745db95",
+ "response": "{\"relations\": [{\"evidence_quote\": \"The Perplexity Terms of Service located here: https://www.perplexity.ai/hub/legal/terms-of-service (the “General Terms”), are incorporated into these Browser Terms by reference, except as modified by these Browser Terms.\", \"target\": \"Perplexity Terms of Service\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"These Browser Terms also do not cover the use of the Perplexity API or Enterprise Pro, which are governed by the applicable Terms and Conditions that you agree to when signing up for these products.\", \"target\": \"Terms and Conditions\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"However, it is your sole responsibility to review these Browser Terms from time to time to view any such changes. The update Browser Terms will be effective as of the time of posting, or such later date as may be specified in the updated Browser Terms.\", \"target\": \"Browser Terms\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"You may not...attempt to derive the source code of, decrypt, modify or create derivative works of the Software (except as and only to the extent any foregoing restriction is prohibited by applicable law or by licensing terms governing use of open-source components that may be included in the Software).\", \"target\": \"licensing terms\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"These Browser Terms will govern any Software updates unless such update is accompanied by a separate license.\", \"target\": \"separate license\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"These Browser Terms do not apply to any such third party software to the extent they are inconsistent with the relevant third party licenses.\", \"target\": \"third party licenses\", \"type\": \"overrides\"}, {\"evidence_quote\": \"Notwithstanding any reference to a separate privacy policy in the General Terms, the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet.\", \"target\": \"Privacy Notice\", \"type\": \"overrides\"}, {\"evidence_quote\": \"FOR CLARITY, ALL DISCLAIMERS AND LIABILITY LIMITATIONS SET FORTH IN THE GENERAL TERMS APPLY TO YOUR USE OF COMET, INCLUDING THE SOFTWARE.\", \"target\": \"General Terms\", \"type\": \"incorporates\"}]}",
+ "done_reason": "stop"
+}

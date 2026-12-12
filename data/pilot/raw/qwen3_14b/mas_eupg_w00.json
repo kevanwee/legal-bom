@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "mas_eupg",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "dd77336656f850ba47039f29413bfb73d4355dbfaeaf8ff6ea665a1637456684",
+ "response": "{\"relations\": [{\"evidence_quote\": \"These Guidelines provide general guidance, and are not intended to be comprehensive nor replace or override any legislative provisions. They should be read in conjunction with the provisions of the relevant legislation, the subsidiary legislation made under the relevant legislation, as well as written directions, notices, codes and other guidelines that MAS may issue from time to time pursuant to the relevant legislation and subsidiary legislation.\", \"target\": \"relevant legislation, the subsidiary legislation made under the relevant legislation, as well as written directions, notices, codes and other guidelines that MAS may issue from time to time pursuant to the relevant legislation and subsidiary legislation\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

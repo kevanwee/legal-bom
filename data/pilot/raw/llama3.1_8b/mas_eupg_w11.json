@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "mas_eupg",
+ "window": 11,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "a37320ade0b690dbc14b476fd6cd978c6b620d2962ad76b0f01727f7f3aaba45",
+ "response": "{\"relations\": [{\"evidence_quote\": \"set out in footnote 4\", \"target\": \"footnote 4\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"set out in paragraph 8.2\", \"target\": \"paragraph 8.2\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"set out in paragraph 8.4\", \"target\": \"paragraph 8.4\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"governed by FIDReC\", \"target\": \"FIDReC\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

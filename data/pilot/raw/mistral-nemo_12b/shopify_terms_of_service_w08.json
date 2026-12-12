@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "shopify_terms_of_service",
+ "window": 8,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "6f08530c97992e50ad3c5f8ba56d79a6b375c9cc805ec6f17b04a5615f4bf89c",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"The payment gateway used for your POS Services must be the same as that used for your Online Services, if applicable.\",\n    \"target\": \"Shopify's Acceptable Use Policy\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Your use of Shopify Shipping is subject to the Shopify Shipping Terms of Service.\",\n    \"target\": \"Shopify Shipping Terms of Service\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"You will only use the SMS Services in compliance with these Terms of Service and the laws of the jurisdiction from which you send messages and in which your messages are received. The SMS Services use third party providers, and your use is subject to Twilio's Acceptable Use Policy, which may be amended from time to time.\",\n    \"target\": \"Twilio's Acceptable Use Policy\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Purchase of the POS Equipment is subject to the POS Equipment Agreement, POS Equipment Agreement and Return Policy, applicable to your country.\",\n    \"target\": \"POS Equipment Agreement and Return Policy\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Shopify may modify the Theme where it contains, in our sole discretion, an element that violates the Shopify AUP or other provisions of the Terms of Service, even if you received the Theme in that condition.\",\n    \"target\": \"Shopify Acceptable Use Policy\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"By using the Email Services, you agree that Shopify may use certain tools to ensure the content of the emails sent through the service is safe and compliant with our policies.\",\n    \"target\": \"Shopify's Acceptable Use Policy\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

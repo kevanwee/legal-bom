@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_eta_2010",
+ "window": 12,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "ca88d77f9966fa51026e80f306a093b74ce1475875d90f4ad14c1e25a4179c40",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Despite any provision to the contrary in the Criminal Procedure Code 2010\", \"target\": \"Criminal Procedure Code 2010\", \"type\": \"overrides\"}, {\"evidence_quote\": \"by virtue of section 8 of the repealed Electronic Transactions Act (Cap. 88, 1999 Revised Edition) (called in this section the repealed Act)\", \"target\": \"Electronic Transactions Act (Cap. 88, 1999 Revised Edition)\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"by virtue of section 9 of the repealed Act\", \"target\": \"Electronic Transactions Act (Cap. 88, 1999 Revised Edition)\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"by virtue of section 15 of the repealed Act\", \"target\": \"Electronic Transactions Act (Cap. 88, 1999 Revised Edition)\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

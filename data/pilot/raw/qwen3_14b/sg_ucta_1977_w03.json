@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "sg_ucta_1977",
+ "window": 3,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "a7540e151070a98f73562ff08a2be6fb36c873a596260b4282f387fe3778d708",
+ "response": "{\"relations\": [{\"evidence_quote\": \"any contractual provision which — (a) is authorised or required by the express terms or necessary implication of an enactment; or (b) being made with a view to compliance with an international agreement to which Singapore is a party, does not operate more restrictively than is contemplated by the agreement.\", \"target\": \"an international agreement to which Singapore is a party\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"a contract term is to be taken for the purposes of Part 1 as satisfying the requirement of reasonableness if it is incorporated or approved by, or incorporated pursuant to a decision or ruling of, a competent authority acting in the exercise of any statutory jurisdiction or function\", \"target\": \"a competent authority\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"Nothing in this Act applies in relation to a contract made or liability for loss or damage suffered before 12 November 1993 except in so far as it was applicable by virtue of section 5 of the Civil Law Act 1909 in force before that date.\", \"target\": \"section 5 of the Civil Law Act 1909\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"sections 2 to 4 and 7 do not extend to any such contract except in favour of a person dealing as consumer.\", \"target\": \"sections 2 to 4 and 7\", \"type\": \"overrides\"}, {\"evidence_quote\": \"sections 2(2), 3 and 4 do not, except in favour of a person dealing as consumer, extend to the contract as it operates for and in relation to the carriage of the goods by that means.\", \"target\": \"sections 2(2), 3 and 4\", \"type\": \"overrides\"}, {\"evidence_quote\": \"Subsections (1) and (2) of section 2 do not extend to a contract of employment, except in favour of the employee.\", \"target\": \"Subsections (1) and (2) of section 2\", \"type\": \"overrides\"}, {\"evidence_quote\": \"Note: This Act (subject to the exceptions and amendments in the First Schedule to the Application of English Law Act 1993) was declared by the Application of English Law Act 1993 to apply or continue to apply in Singapore on 12 November 1993.\", \"target\": \"the First Schedule to the Application of English Law Act 1993\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 12,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "8e1082bbef0546a23d48882392ad1f2d2a5d67ab8a9285f909c52f4c74dbd1a7",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"JAMS shall administer the appeal consistent with its Optional Arbitration Appeal Procedures, which are incorporated into this agreement by reference.\",\n    \"target\": \"JAMS Optional Arbitration Appeal Procedures\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"Additional terms and conditions from Merchants will apply to any purchases you make using Shop, and you are responsible for reviewing and complying with such additional terms and conditions.\",\n    \"target\": \"Merchants' terms and conditions\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Agentic Actions related to Shop are subject to these Terms, including the Agentic Actions provisions in Section 1 and the disclaimers and limitations of liability in Section 8.\",\n    \"target\": \"these Terms\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"We do not endorse, warrant or guarantee any such products or services from Merchants. If you have a dispute with any Merchant, as applicable, we have no obligation or responsibility to become involved, though we may do so at our election in our sole discretion.\",\n    \"target\": \"Merchants' products or services\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"You agree that the Company may contact you via telephone or text messages ... as outlined in our Privacy Notice.\",\n    \"target\": \"our Privacy Notice\",\n    \"type\": \"implied_by_law\"\n  },\n  {\n    \"evidence_quote\": \"You understand that you are not required to provide this consent as a condition of purchasing any Offerings or Services.\",\n    \"target\": \"relevant laws and regulations\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"No amendment shall apply to a dispute for which an arbitration has been initiated prior to the change in Terms.\",\n    \"target\": \"applicable laws and regulations regarding arbitration\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"You agree that a breach of these Terms will cause irreparable injury to the Company for which monetary damages would not be an adequate remedy and the Company\",\n    \"target\": \"relevant laws and regulations regarding injunctive relief\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

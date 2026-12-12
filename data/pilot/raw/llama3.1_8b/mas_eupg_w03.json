@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "mas_eupg",
+ "window": 3,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "665f6eca9a8de0033eba1ddbf075c93017848330e57a1194d560c11fa2174e5f",
+ "response": "{\"relations\": [{\"evidence_quote\": \"such as Terms and Conditions, product description, steps to execute a transaction and fact sheet for investment products.\", \"target\": \"Terms and Conditions\", \"type\": \"implied_by_law\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

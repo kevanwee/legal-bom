@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "shopify_terms_of_service",
+ "window": 8,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "6f08530c97992e50ad3c5f8ba56d79a6b375c9cc805ec6f17b04a5615f4bf89c",
+ "response": "{\n\"relations\": [\n  {\"evidence_quote\": \"the law generally prohibits third parties from monitoring transmission\", \"target\": \"the law\", \"type\": \"implied_by_law\"},\n  {\"evidence_quote\": \"subject to the POS Equipment Agreement, POS Equipment Agreement and Return Policy, applicable to your country\", \"target\": \"POS Equipment Agreement, POS Equipment Agreement and Return Policy\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"subject to the Shopify Shipping Terms of Service\", \"target\": \"Shopify Shipping Terms of Service\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"comply with our terms, the acceptable use policies of the SMS providers, and the law\", \"target\": \"our terms, the acceptable use policies of the SMS providers, and the law\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"comply with these Terms of Service and the laws of the jurisdiction from which you send messages and in which your messages are received\", \"target\": \"these Terms of Service and the laws of the jurisdiction\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"subject to Twilio's Acceptable Use Policy, which may be amended from time to time\", \"target\": \"Twilio's Acceptable Use Policy\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"subject to the applicable fee\", \"target\": \"the applicable fee\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"other provisions of the Terms of Service\", \"target\": \"the Terms of Service\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"Shopify's Acceptable Use Policy, and Privacy Policy\", \"target\": \"Shopify's Acceptable Use Policy, and Privacy Policy\", \"type\": \"subject_to\"}\n]\n}",
+ "done_reason": "stop",
+ "error": null
+}

@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 9,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "f9873c3fe54defdb9a513aed0f063f61ddbef420c038f5d1e8a27cefbf39d1dd",
+ "response": "{\"relations\": [{\"evidence_quote\": \"California Civil Code Section 1542\", \"target\": \"California Civil Code Section 1542\", \"type\": \"overrides\"}, {\"evidence_quote\": \"Cal. Civ. Code § 1789.3\", \"target\": \"Cal. Civ. Code § 1789.3\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"the U.S. Treasury Department’s list of Specially Designated Nationals or the U.S. Department of Commerce Denied Person’s List or Entity List\", \"target\": \"the U.S. Treasury Department’s list of Specially Designated Nationals or the U.S. Department of Commerce Denied Person’s List or Entity List\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "mas_eupg",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "072522b30e154f8eb7e95620ecc5f11c51a4eb6ba3b0ffe0a4329df7a1d3de6c",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"The account holder should cooperate with the Police and provide evidence...\",\n    \"target\": \"the Police\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"The account holder should furnish the police report to the responsible FI...\",\n    \"target\": \"the responsible FI\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"A responsible FI should inform every account holder of a protected account of the user protection duties...\",\n    \"target\": \"the Terms and Conditions\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"For the purpose of paragraph 4.2, user protection duties comprise...\",\n    \"target\": \"Section 3\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"The responsible FI should ensure its website address is listed on MAS’ FID...\",\n    \"target\": \"MAS’ FID\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"The responsible FI should provide notification alerts on a real-time basis...\",\n    \"target\": \"the account holder\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"A responsible FI should provide transaction notification alerts that fulfil the following criteria...\",\n    \"target\": \"paragraph 4.11\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

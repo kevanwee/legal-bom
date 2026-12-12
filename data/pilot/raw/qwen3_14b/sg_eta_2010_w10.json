@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "sg_eta_2010",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "f4df2a3406feb52f023e821087609b88643d6141ca32123d2eb60d681633dee8",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the Personal Data Protection Act 2012\", \"target\": \"Personal Data Protection Act 2012\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"the Copyright Act 2021\", \"target\": \"Copyright Act 2021\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"section 97 of that Act\", \"target\": \"Copyright Act 2021\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"section 45E, 45F or 45N of the Broadcasting Act 1994\", \"target\": \"Broadcasting Act 1994\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

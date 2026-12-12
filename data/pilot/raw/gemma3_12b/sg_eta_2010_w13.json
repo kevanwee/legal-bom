@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_eta_2010",
+ "window": 13,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "e86a05f9e74d287abd98c37ab6b6e512694c5ff9a7808fecdd2ac78883378ddc",
+ "response": "{\"relations\": [{\"evidence_quote\": \"by virtue of section 9 of the repealed Act, an electronic record was treated as having satisfied a rule of law requiring certain documents, records or information to be retained\", \"target\": \"repealed Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"by virtue of section 15 of the repealed Act, an electronic record was treated as having been despatched or received\", \"target\": \"repealed Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"defined under section 2(1) of the Mental Capacity Act 2008\", \"target\": \"Mental Capacity Act 2008\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"pursuant to any regulations made under section 22\", \"target\": \"section 22\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"pursuant to regulations made under section 22(3)\", \"target\": \"section 22(3)\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"pursuant to regulations made under section 22(3)\", \"target\": \"section 22(3)\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

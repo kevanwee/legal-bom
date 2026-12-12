@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "shopify_terms_of_service",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "b04e221af60b30d33e908954210f9ec5670e3ac0d2115a437777ca1d8af26100",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"as outlined in the Shop Merchant Guidelines\",\n    \"target\": \"Shop Merchant Guidelines\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"comply with our Shop App Merchant Guidelines\",\n    \"target\": \"Shop App Merchant Guidelines\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"These Terms of Service\",\n    \"target\": \"These Terms of Service\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Additional Terms\",\n    \"target\": \"Additional Terms\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Consumer Terms of Service\",\n    \"target\": \"Consumer Terms of Service\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Consumer Privacy Policy\",\n    \"target\": \"Consumer Privacy Policy\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Google Maps and Earth Enterprise Universal Acceptable\",\n    \"target\": \"Google Maps and Earth Enterprise Universal Acceptable\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

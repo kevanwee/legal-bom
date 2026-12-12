@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "c6668264bdc7773b9fb30897bb3e3301d3ffad52ec294ab3dbf0183cbb41683d",
+ "response": "{\"relations\": [{\"evidence_quote\": \"comply at your sole expense with all applicable United States export laws and regulations\", \"target\": \"United States export laws and regulations\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"These Terms and the licenses granted hereunder may be assigned by the Company but may not be assigned by you without the prior express written consent of the Company\", \"target\": \"these Terms\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"These Terms are governed by the laws of the State of California\", \"target\": \"the laws of the State of California\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the proper venue for any disputes arising out of or relating to any of the same will be the arbitration venue set forth in Section 9\", \"target\": \"Section 9\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"You and the Company agree that the United Nations Convention on Contracts for the International Sale of Goods will not apply to the interpretation or construction of these Terms\", \"target\": \"the United Nations Convention on Contracts for the International Sale of Goods\", \"type\": \"overrides\"}]}",
+ "done_reason": "stop"
+}

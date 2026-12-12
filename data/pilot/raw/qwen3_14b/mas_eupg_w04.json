@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "mas_eupg",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "072522b30e154f8eb7e95620ecc5f11c51a4eb6ba3b0ffe0a4329df7a1d3de6c",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Terms and Conditions provided to an account holder for any new protected account issued.\", \"target\": \"Terms and Conditions\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"duties of the account holder and account user as set out in Section 3\", \"target\": \"Section 3\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"duties of the responsible FI as set out in Section 4, excluding this paragraph.\", \"target\": \"Section 4\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"MAS’ FID\", \"target\": \"MAS’ FID\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

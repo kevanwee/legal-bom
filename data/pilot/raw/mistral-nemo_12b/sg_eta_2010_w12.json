@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 12,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "ca88d77f9966fa51026e80f306a093b74ce1475875d90f4ad14c1e25a4179c40",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"Regulations may provide for the application of any provision of this section, with such modifications as the Minister considers appropriate, to any body corporate or unincorporated association formed or recognised under the law of a territory outside Singapore.\",\n    \"target\": \"Regulations\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"The Minister may make regulations to prescribe anything which is required to be prescribed under this Act (except sections 16Q and 22) and generally for the carrying out of the provisions of this Act (except sections 16Q and 22).\",\n    \"target\": \"Regulations\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"The Controller may compound any offence under this Act that is prescribed as a compoundable offence by collecting from the person reasonably suspected of having committed the offence a sum not exceeding the lower of the following:\",\n    \"target\": \"this Act\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"The Minister may make regulations prescribing the offences that may be compounded.\",\n    \"target\": \"this Act\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"The Minister may, by order in the Gazette, exempt, subject to such terms and conditions as the Minister thinks fit, any person or class of persons from all or any of the provisions of this Act.\",\n    \"target\": \"this Act\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Subject to subsection (2), this Act applies to all acts or transactions done in relation to an electronic record, including the generation, signing or communication of an electronic record, made on or after 1 July 2010.\",\n    \"target\": \"this Act\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"If, immediately before 1 July 2010 — (a) by virtue of section 8 of the repealed Electronic Transactions Act (Cap. 88, 1999 Revised Edition) (called in this section the repealed Act), an electronic signature was treated as having satisfied a rule of law requiring a signature, or providing certain consequences if a document is not signed;\",\n    \"target\": \"the repealed Electronic Transactions Act\",\n    \"type\": \"implied_by_law\"\n  },\n  {\n    \"evidence_quote\": \"No prosecution in respect of any offence under this Act may be instituted except by or with the consent of the Public Prosecutor.\",\n    \"target\": \"this Act\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Despite any provision to the contrary in the Criminal Procedure Code 2010, a District Court has jurisdiction to try any offence under this Act and has power to impose the full penalty or punishment in respect of the offence.\",\n    \"target\": \"the Criminal Procedure Code 2010\",\n    \"type\": \"overrides\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

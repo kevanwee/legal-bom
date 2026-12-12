@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_eta_2010",
+ "window": 16,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "1a2c6f22dc2cb710b1ebfce32447fa6d6b43d46072fb2b8aef57e6153ecfcc4a",
+ "response": "{\"relations\": [{\"evidence_quote\": \"incorporated by reference in the certificate\", \"target\": \"certification practice statement\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"incorporated by reference in the certificate\", \"target\": \"certification practice statement\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"incorporated by reference in the certificate\", \"target\": \"certificate\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

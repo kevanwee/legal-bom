@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_ucta_1977",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "0bc409fff15b4c02d167c5c0256acb53972ea5cbb2de7c6fe54a0a51cd2494c2",
+ "response": "{\"relations\": [{\"evidence_quote\": \"This revised edition incorporates all amendments up to and including 1 December 2021 and comes into operation on 31 December 2021.\", \"target\": \"The Revised Edition of the Laws Act 1983\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"This Part is subject to Part 3\", \"target\": \"Part 3\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"the operation of sections 2 to 4 and 7 is subject to the exceptions made by the First Schedule.\", \"target\": \"First Schedule\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"sections 2 to 7 apply (except where the contrary is stated in section 6(4))\", \"target\": \"section 6(4)\", \"type\": \"overrides\"}, {\"evidence_quote\": \"This section applies as between contracting parties where one of them deals as consumer or on the other’s written standard terms of business.\", \"target\": \"written standard terms of business\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"cannot by reference to any contract term exclude or restrict his liability for death or personal injury resulting from negligence.\", \"target\": \"negligence\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"a person’s agreement to or awareness of it is not of itself to be taken as indicating his voluntary acceptance of any risk.\", \"target\": \"risk\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"the contract term satisfies the requirement of reasonableness.\", \"target\": \"reasonableness\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"A person dealing as consumer cannot by reference to any contract term be made to indemnify another person (whether a party to the contract or not) in respect of liability that may be incurred by the other for negligence or breach of contract, except in so far as the contract term satisfies the requirement of reasonableness.\", \"target\": \"negligence\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"This section does not apply as between the parties to a \", \"target\": \"guarantee\", \"type\": \"overrides\"}]}",
+ "done_reason": "stop"
+}

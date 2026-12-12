@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 7,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "da751d7c00a8474af8c32af739bf32bc85bd15295d112d76115adc0e1282e86f",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"administered by JAMS under its Comprehensive Arbitration Rules and Procedures (the “JAMS Rules”) then in effect\",\n    \"target\": \"JAMS Rules\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"governed by the JAMS Rules, except that if you demonstrate that any such costs and expenses owed by you under those rules would be prohibitively more expensive than a court proceeding\",\n    \"target\": \"JAMS Rules\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"the Federal Arbitration Act (“FAA”) governs the arbitrability of all disputes\",\n    \"target\": \"Federal Arbitration Act\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

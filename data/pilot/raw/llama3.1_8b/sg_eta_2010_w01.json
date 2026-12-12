@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "sg_eta_2010",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "94d4af8eae1b59a0655cfa1ca45cddafbb945f08e47db0d9d704971358ab8401",
+ "response": "{\"relations\": [{\"evidence_quote\": \"section 16A\", \"target\": \"electronic transferable record\", \"type\": \"has the meaning given by\"}, {\"evidence_quote\": \"section 17(1)\", \"target\": \"secure electronic record\", \"type\": \"by virtue of\"}, {\"evidence_quote\": \"section 18\", \"target\": \"secure electronic signature\", \"type\": \"by virtue of\"}, {\"evidence_quote\": \"the Second Schedule\", \"target\": \"specified security procedure\", \"type\": \"which is specified in\"}, {\"evidence_quote\": \"section 27(1)\", \"target\": \"Controller\", \"type\": \"appointed under\"}, {\"evidence_quote\": \"section 27(3)\", \"target\": \"Deputy Controller or an Assistant Controller\", \"type\": \"appointed under\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

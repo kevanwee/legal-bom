@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_eta_2010",
+ "window": 15,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "fba0ecfa9dff0138f1f6cbb80052b6fc3a7fab83f7e830450b8a141314ab3ccb",
+ "response": "{\"relations\": [{\"evidence_quote\": \"unless the accredited certification authority or recognised certification authority waives the application of this paragraph\", \"target\": \"this Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"complied with the requirements of this Act\", \"target\": \"this Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"complied with all of the practices and procedures set forth in such certification practice statement\", \"target\": \"certification practice statement\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"act in accordance with procedures governing such an occurrence specified in its certification practice statement\", \"target\": \"certification practice statement\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"certification practice statement incorporated by reference in the certificate, or of which the relying person has notice\", \"target\": \"certification practice statement\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"the certification authority has complied with all applicable requirements of this Act\", \"target\": \"this Act\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

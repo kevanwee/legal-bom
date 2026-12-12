@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 13,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "e86a05f9e74d287abd98c37ab6b6e512694c5ff9a7808fecdd2ac78883378ddc",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"by virtue of section 9 of the repealed Act, an electronic record was treated as having satisfied a rule of law requiring certain documents, records or information to be retained;\",\n    \"target\": \"section 9 of the repealed Act\",\n    \"type\": \"implied_by_law\"\n  },\n  {\n    \"evidence_quote\": \"by virtue of section 15 of the repealed Act, an electronic record was treated as having been despatched or received,\",\n    \"target\": \"section 15 of the repealed Act\",\n    \"type\": \"implied_by_law\"\n  },\n  {\n    \"evidence_quote\": \"First column . Second column Provision Matter 1. Part 2 The creation or execution of a will Electronic Transactions Act 2010 2020 Ed.\",\n    \"target\": \"Electronic Transactions Act 2010\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"2. Part 2 The creation, performance or enforcement of an indenture, declaration of trust or power of attorney, with the exception of implied, constructive and resulting trusts and a lasting power of attorney defined under section 2(1) of the Mental Capacity Act 2008*\",\n    \"target\": \"section 2(1) of the Mental Capacity Act 2008\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"3. Part 2 Any contract for the sale or other disposition of immovable property, or any interest in such property\",\n    \"target\": \"Part 2\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"4. Part 2 The conveyance of immovable property or the transfer of any interest in immovable property.\",\n    \"target\": \"Part 2\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"SECOND SCHEDULE Sections 2(1), 20(2) and 21(1) SPECIFIED SECURITY PROCEDURES 1. Digital signatures, as defined in the Third Schedule.\",\n    \"target\": \"Third Schedule\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"THIRD SCHEDULE Sections 20(2) and 21(2) and (3), paragraph 1 of the Second Schedule and paragraph 1 of the Fourth Schedule DIGITAL SIGNATURES PART 1 GENERAL Interpretation\",\n    \"target\": \"Sections 20(2) and 21(2) and (3), paragraph 1 of the Second Schedule and paragraph 1 of the Fourth Schedule\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

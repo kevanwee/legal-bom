@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "shopify_terms_of_service",
+ "window": 6,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "1a9ab4c7f464cd1ffcc91b0f67045b1a5d6367b68170789e6f976b3273d6e2a7",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"documents it incorporates by reference\",\n    \"target\": \"the documents it incorporates by reference\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"Shopify does not warrant that the Services will be uninterrupted, timely, secure, or error-free.\",\n    \"target\": \"Shopify does not warrant\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Shopify is not responsible for any of your tax obligations or liabilities related to the use of Shopify's Services.\",\n    \"target\": \"Shopify is not responsible\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Shopify does not warrant that the quality of any products, services, information, or other materials purchased or obtained by you through the Services will meet your expectations, or that any errors in the Services will be corrected.\",\n    \"target\": \"Shopify does not warrant\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"You irrevocably waive any and all moral rights you may have in the Materials in favour of Shopify and agree that this waiver may be invoked by anyone who obtains rights in the materials through Shopify, including anyone to whom Shopify may transfer or grant (including by way of license or sublicense) any rights in the Materials.\",\n    \"target\": \"You irrevocably waive\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"You agree that Shopify can, at any time, review and delete any or all of the Materials submitted to the Services, although Shopify is not obligated to do so.\",\n    \"target\": \"You agree that Shopify can\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"You agree that you may not use any trademarks, logos, or service marks of Shopify, whether registered or unregistered, including but not limited to the word mark SHOPIFY, the word mark SHOP, the word mark SHOP PAY, and the \\\"S\\\" and shopping bag design mark (\\\"Shopify Trademarks\\\") unless you are authorized to do so by Shopify in writing.\",\n    \"target\": \"You agree that you may not use\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"You agree not to purchase, register, or use search engine or other pay-per-click keywords (such as Google Ads), trademarks, email addresses, social media names, or domain names (including without limitation top-level domains, sub-domains, and page URLs) that use or include Shopify or Shopify Trademarks or that use or include any terms that may be considered confusing with the Shopify Trademarks.\",\n    \"target\": \"You agree not to purchase\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"You acknowledge and agree that the Terms of Service do not give you any right to implement Shopify patents.\",\n    \"target\": \"You acknowledge and agree\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

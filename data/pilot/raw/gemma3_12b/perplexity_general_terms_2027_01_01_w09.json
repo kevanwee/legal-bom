@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 9,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "ec793cd9d6e12ecde483816bc2a7ab7baf7195112221cb704789a75ad602bf3d",
+ "response": "{\"relations\": [{\"evidence_quote\": \"The JAMS Rules are incorporated by reference into this Section 9\", \"target\": \"JAMS Comprehensive Arbitration Rules and Procedures and, where applicable, the JAMS Policy on Consumer Arbitrations Pursuant to Pre-Dispute Clauses Minimum Standards of Procedural Fairness\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"Because your contract with the Company, these Terms, and this Arbitration Agreement concern interstate commerce, the substantive and procedural provisions of the Federal Arbitration Act (“FAA”) govern the interpretation and enforcement of this arbitration provision.\", \"target\": \"Federal Arbitration Act (“FAA”)\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"consistent with the standards set forth in Federal Rules of Civil Procedure 11(b)\", \"target\": \"Federal Rules of Civil Procedure 11(b)\", \"type\": \"implied_by_law\"}]}",
+ "done_reason": "stop"
+}

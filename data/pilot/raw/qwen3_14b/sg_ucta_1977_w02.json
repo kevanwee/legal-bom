@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "sg_ucta_1977",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "a6ff90cd05ee172cddb62fc46e6473953ffdab040b0895905d39a951bcfadc16",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the Sale of Goods Act 1979\", \"target\": \"the Sale of Goods Act 1979\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the Hire-Purchase Act 1969\", \"target\": \"the Hire-Purchase Act 1969\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gemma3:12b",
+ "component": "mas_eupg",
+ "window": 8,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "bd48e7b6ea5f60fbc675454398d6e5ddb0ba3799b23d7963641904bad1b1c55e",
+ "response": "{\"relations\": [{\"evidence_quote\": \"where the account agreement specifies a lower amount for the account holder’s liability in the same situations described in this Section, the responsible FI should fulfil its obligation to all account holders under the account agreement.\", \"target\": \"account agreement\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"For the purposes of Section 6, “FI” in relation to any payment account means any bank, non-bank credit card issuer, finance company or relevant payment service provider that issued the payment account.\", \"target\": \"Section 6\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"inform the sender of the decision and advise the sender on the next steps, which may include filing a police report.\", \"target\": \"Penal Code\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

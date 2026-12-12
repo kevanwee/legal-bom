@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "shopify_terms_of_service",
+ "window": 12,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "bf3b73f446bb5b3a484aa85c1f840a560bf8386d516ae73f41f51f80f24406d3",
+ "response": "{\"relations\": [{\"evidence_quote\": \"If you use Shopify Audiences, your use is subject to the Shopify Audiences Terms and Conditions.\", \"target\": \"Shopify Audiences Terms and Conditions\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"If you use Checkout Extensions, you're responsible for your own compliance, which could include getting all necessary consents from your customers and website visitors. Shopify can disable extensions at any time, particularly if the extension is identified as contravening these Terms of Service.\", \"target\": \"Terms of Service\", \"type\": \"overrides\"}, {\"evidence_quote\": \"Shopify respects the valid intellectual property rights of others and we expect Merchants to do the same. Posting content that constitutes an infringement of others' legal rights violates our Acceptable Use Policy\", \"target\": \"Acceptable Use Policy\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"Shopify's use and collection of your personal information is governed by our Merchant Privacy Policy.\", \"target\": \"Merchant Privacy Policy\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Shopify's use and collection of customer personal information is further governed by these Terms, our Data Processing Addendum, and our Consumer Privacy Policy.\", \"target\": \"Data Processing Addendum\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Shopify's use and collection of customer personal information is further governed by these Terms, our Data Processing Addendum, and our Consumer Privacy Policy.\", \"target\": \"Consumer Privacy Policy\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Shopify complies with PCI DSS\", \"target\": \"PCI DSS\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"You can review Shopify's current PCI DSS Attestation of Compliance here.\", \"target\": \"PCI DSS Attestation of Compliance\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Where the Services involve Shopify storing, processing or transmitting \\\"Account Data\\\" (as defined under PCI DSS) on your behalf, Shopify acknowledges that it is responsible for securing such Account Data in accordance with the applicable PCI DSS requirements.\", \"target\": \"PCI DSS\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"If you store, process or transmit Account Data, you must also ensure that you are at all times compliant with PCI DSS\", \"target\": \"PCI DSS\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"If you use Shopify Agentic Storefronts, your use is subject to the Agentic Storefronts Supplemental Terms of Service.\", \"target\": \"Agentic Storefronts Supplemental Terms of Service\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

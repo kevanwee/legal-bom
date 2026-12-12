@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "mas_eupg",
+ "window": 6,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "5ff470d0fa179b1bb135e98e6ca04d1e8af4371907a8ccd1e8b4d662dd1a9796",
+ "response": "{\"relations\": []}",
+ "done_reason": "stop"
+}

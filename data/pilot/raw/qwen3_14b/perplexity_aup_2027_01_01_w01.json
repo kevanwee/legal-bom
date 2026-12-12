@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "perplexity_aup_2027_01_01",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "df49e9e1a9f5e29001917476a904f448d1a4f5fb33e5d9db2a2d2a789dddf750",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Subject to the terms of your agreement with Perplexity or authorized third-party distributor (as applicable)\", \"target\": \"your agreement with Perplexity or authorized third-party distributor\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

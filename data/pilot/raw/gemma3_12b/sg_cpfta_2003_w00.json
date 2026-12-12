@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_cpfta_2003",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "c8b2c05105d6a96f3f85acec47efaa0306b032ac49c16922e8777c583c2811fa",
+ "response": "{\"relations\": [{\"evidence_quote\": \"FOURTH SCHEDULE Modifications to provisions of Limitation Act 1959\", \"target\": \"Limitation Act 1959\", \"type\": \"overrides\"}, {\"evidence_quote\": \"to do anything specified in the Second Schedule.\", \"target\": \"Second Schedule\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 7,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "da751d7c00a8474af8c32af739bf32bc85bd15295d112d76115adc0e1282e86f",
+ "response": "{\"relations\": [{\"evidence_quote\": \"administered by JAMS under its Comprehensive Arbitration Rules and Procedures (the “JAMS Rules”) then in effect (those rules are deemed to be incorporated by reference into this section, and as of the date of these Terms)\", \"target\": \"JAMS Rules\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"the Federal Arbitration Act (“FAA”) governs the arbitrability of all disputes\", \"target\": \"Federal Arbitration Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Fees and costs may be awarded as provided pursuant to applicable law\", \"target\": \"applicable law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"as measured by the standards set forth in Federal Rule of Civil Procedure 11(b)\", \"target\": \"Federal Rule of Civil Procedure 11(b)\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

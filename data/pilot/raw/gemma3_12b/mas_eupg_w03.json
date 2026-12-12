@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "mas_eupg",
+ "window": 3,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "665f6eca9a8de0033eba1ddbf075c93017848330e57a1194d560c11fa2174e5f",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Such links are only to provide information and could be part of regulatory requirements, such as Terms and Conditions, product description, steps to execute a transaction and fact sheet for investment products.\", \"target\": \"Terms and Conditions\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"by reporting the unauthorised transaction to the responsible FI in any communications channel for such purpose as set out in the account agreement;\", \"target\": \"account agreement\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

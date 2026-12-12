@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "f4df2a3406feb52f023e821087609b88643d6141ca32123d2eb60d681633dee8",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"subject to any specification made under subsection (2)\",\n    \"target\": \"subsection (2)\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"nothing in this Act by itself compels any public agency to accept or issue any document or information in the form of electronic records or to accept any payment in electronic form\",\n    \"target\": \"this Act\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Nothing in this section affects any obligation founded on contract\",\n    \"target\": \"contract\",\n    \"type\": \"implied_by_law\"\n  },\n  {\n    \"evidence_quote\": \"Nothing in this section affects ... the obligation of a network service provider as such under a licensing or other regulatory regime established under any written law\",\n    \"target\": \"any written law\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Nothing in this section affects ... any liability of a network service provider under the Copyright Act 2021 in respect of a rights infringement as defined by section 97 of that Act\",\n    \"target\": \"the Copyright Act 2021\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"To avoid doubt, subsection (1) does not apply in relation to any liability under section 45E, 45F or 45N of the Broadcasting Act 1994\",\n    \"target\": \"section 45E, 45F or 45N of the Broadcasting Act 1994\",\n    \"type\": \"overrides\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

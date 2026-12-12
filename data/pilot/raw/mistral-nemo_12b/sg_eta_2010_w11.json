@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 11,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "6ecfe5a25e8adb6df786b1eb06aff3731c530410836ed16aa95f51bacce7e47d",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"in respect of a rights infringement as defined by section 97 of that Act.\",\n    \"target\": \"Copyright Act 2021\",\n    \"type\": \"implied_by_law\"\n  },\n  {\n    \"evidence_quote\": \"except the power of delegation conferred by this subsection\",\n    \"target\": \"this Act\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"for the purpose of the administration or enforcement of this Act\",\n    \"target\": \"this Act\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"in compliance with the requirement of any court or any written law\",\n    \"target\": \"any court or any written law\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"for the purposes of the execution of this Act\",\n    \"target\": \"this Act\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"in relation to any offence under this Act\",\n    \"target\": \"this Act\",\n    \"type\": \"implied_by_law\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

@@ -1,0 +1,514 @@
+{
+ "plan": "llm-pilot-plan.md",
+ "window": 6000,
+ "overlap": 600,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "qwen3_thinking": "think=false sent; any <think> block stripped and counted",
+ "models": {
+  "qwen3:14b": "bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+  "gemma3:12b": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+  "llama3.1:8b": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+  "mistral-nemo:12b": "e7e06d107c6c86ed0cf45445f1790720b5092149c4c95f4d965844e9afbfdc89"
+ },
+ "rows": [
+  {
+   "method": "regex baseline",
+   "digest": null,
+   "fabricated": 0,
+   "parse_errors": [],
+   "b2": {
+    "found_only_via_fabricated_quotes": [],
+    "matched_candidates_fabricated": 0,
+    "candidates": 420,
+    "reference_size": 19,
+    "matched": 11,
+    "recall": 0.579,
+    "matched_candidates": 22,
+    "precision_lower_bound": 0.052,
+    "found": [
+     "dep_comet_general_disclaimers",
+     "dep_comet_incorporates_general",
+     "dep_comet_incorporates_privacy_notice",
+     "dep_comet_overrides_general_privacy",
+     "dep_general2026_governed_by_california",
+     "dep_general2026_incorporates_jams",
+     "dep_general2027_governed_by_california",
+     "dep_general2027_incorporates_aup",
+     "dep_general2027_incorporates_jams",
+     "dep_general2027_incorporates_refunds",
+     "dep_ucta_overrides_california_choice"
+    ]
+   },
+   "h": {
+    "express": {
+     "found_only_via_fabricated_quotes": [],
+     "matched_candidates_fabricated": 0,
+     "candidates": 420,
+     "reference_size": 33,
+     "matched": 23,
+     "recall": 0.697,
+     "matched_candidates": 43,
+     "precision_lower_bound": 0.102,
+     "found": [
+      "h104",
+      "h105",
+      "h114",
+      "h19",
+      "h214",
+      "h220",
+      "h296",
+      "h297",
+      "h32",
+      "h36",
+      "h38",
+      "h46",
+      "h5",
+      "h54",
+      "h57",
+      "h61",
+      "h62",
+      "h77",
+      "h78",
+      "h79",
+      "h86",
+      "h87",
+      "h90"
+     ]
+    },
+    "by_law": {
+     "size": 23,
+     "found": 0,
+     "pairs_found": []
+    }
+   }
+  },
+  {
+   "method": "qwen3:14b",
+   "digest": "bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+   "windows": 87,
+   "fabricated": 12,
+   "think_blocks_stripped": 0,
+   "parse_errors": [],
+   "b2": {
+    "found_only_via_fabricated_quotes": [
+     "dep_comet_general_disclaimers",
+     "dep_general2027_incorporates_jams"
+    ],
+    "matched_candidates_fabricated": 2,
+    "candidates": 219,
+    "reference_size": 19,
+    "matched": 11,
+    "recall": 0.579,
+    "matched_candidates": 11,
+    "precision_lower_bound": 0.05,
+    "found": [
+     "dep_aup_incorporated_claim",
+     "dep_comet_general_disclaimers",
+     "dep_comet_incorporates_general",
+     "dep_comet_incorporates_privacy_notice",
+     "dep_comet_overrides_general_privacy",
+     "dep_general2026_governed_by_california",
+     "dep_general2026_incorporates_jams",
+     "dep_general2027_governed_by_california",
+     "dep_general2027_incorporates_aup",
+     "dep_general2027_incorporates_jams",
+     "dep_general2027_incorporates_refunds"
+    ]
+   },
+   "h": {
+    "express": {
+     "found_only_via_fabricated_quotes": [
+      "h78"
+     ],
+     "matched_candidates_fabricated": 1,
+     "candidates": 219,
+     "reference_size": 33,
+     "matched": 21,
+     "recall": 0.636,
+     "matched_candidates": 23,
+     "precision_lower_bound": 0.105,
+     "found": [
+      "h104",
+      "h105",
+      "h114",
+      "h19",
+      "h214",
+      "h220",
+      "h231",
+      "h296",
+      "h297",
+      "h32",
+      "h38",
+      "h46",
+      "h5",
+      "h54",
+      "h56",
+      "h57",
+      "h61",
+      "h62",
+      "h78",
+      "h86",
+      "h87"
+     ]
+    },
+    "by_law": {
+     "size": 23,
+     "found": 0,
+     "pairs_found": []
+    }
+   }
+  },
+  {
+   "method": "gemma3:12b",
+   "digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+   "windows": 87,
+   "fabricated": 32,
+   "think_blocks_stripped": 0,
+   "parse_errors": [],
+   "b2": {
+    "found_only_via_fabricated_quotes": [],
+    "matched_candidates_fabricated": 0,
+    "candidates": 418,
+    "reference_size": 19,
+    "matched": 12,
+    "recall": 0.632,
+    "matched_candidates": 13,
+    "precision_lower_bound": 0.031,
+    "found": [
+     "dep_aup_incorporated_claim",
+     "dep_comet_general_disclaimers",
+     "dep_comet_incorporates_general",
+     "dep_comet_incorporates_privacy_notice",
+     "dep_comet_overrides_general_privacy",
+     "dep_general2026_governed_by_california",
+     "dep_general2026_incorporates_jams",
+     "dep_general2027_governed_by_california",
+     "dep_general2027_incorporates_aup",
+     "dep_general2027_incorporates_jams",
+     "dep_general2027_incorporates_refunds",
+     "dep_payment_abs_code"
+    ]
+   },
+   "h": {
+    "express": {
+     "found_only_via_fabricated_quotes": [],
+     "matched_candidates_fabricated": 0,
+     "candidates": 418,
+     "reference_size": 33,
+     "matched": 25,
+     "recall": 0.758,
+     "matched_candidates": 36,
+     "precision_lower_bound": 0.086,
+     "found": [
+      "h100",
+      "h104",
+      "h105",
+      "h114",
+      "h19",
+      "h214",
+      "h220",
+      "h231",
+      "h296",
+      "h297",
+      "h32",
+      "h361",
+      "h38",
+      "h46",
+      "h5",
+      "h54",
+      "h56",
+      "h57",
+      "h61",
+      "h62",
+      "h78",
+      "h86",
+      "h90",
+      "h91",
+      "h99"
+     ]
+    },
+    "by_law": {
+     "size": 23,
+     "found": 0,
+     "pairs_found": []
+    }
+   }
+  },
+  {
+   "method": "llama3.1:8b",
+   "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+   "windows": 87,
+   "fabricated": 33,
+   "think_blocks_stripped": 0,
+   "parse_errors": [
+    "perplexity_general_terms_2026_01_23_w06.json: json: Unterminated string starting at",
+    "perplexity_general_terms_2026_01_23_w07.json: json: Unterminated string starting at",
+    "perplexity_general_terms_2027_01_01_w07.json: json: Unterminated string starting at",
+    "sg_cpfta_2003_w00.json: json: Unterminated string starting at",
+    "sg_cpfta_2003_w01.json: json: Unterminated string starting at",
+    "sg_cpfta_2003_w03.json: json: Expecting value",
+    "sg_eta_2010_w03.json: json: Unterminated string starting at",
+    "sg_eta_2010_w06.json: json: Unterminated string starting at",
+    "sg_eta_2010_w07.json: json: Unterminated string starting at",
+    "sg_eta_2010_w08.json: json: Unterminated string starting at",
+    "sg_eta_2010_w09.json: json: Unterminated string starting at",
+    "sg_eta_2010_w10.json: json: Unterminated string starting at",
+    "sg_eta_2010_w17.json: json: Unterminated string starting at",
+    "sg_ucta_1977_w02.json: json: Unterminated string starting at",
+    "sg_ucta_1977_w03.json: json: Unterminated string starting at",
+    "shopify_terms_of_service_w06.json: json: Unterminated string starting at",
+    "shopify_terms_of_service_w07.json: json: Expecting property name enclosed in double quotes",
+    "shopify_terms_of_service_w13.json: json: Expecting value"
+   ],
+   "b2": {
+    "found_only_via_fabricated_quotes": [
+     "dep_general2027_incorporates_jams"
+    ],
+    "matched_candidates_fabricated": 1,
+    "candidates": 286,
+    "reference_size": 19,
+    "matched": 11,
+    "recall": 0.579,
+    "matched_candidates": 10,
+    "precision_lower_bound": 0.035,
+    "found": [
+     "dep_aup_incorporated_claim",
+     "dep_comet_general_disclaimers",
+     "dep_comet_incorporates_general",
+     "dep_comet_incorporates_privacy_notice",
+     "dep_comet_overrides_general_privacy",
+     "dep_general2026_governed_by_california",
+     "dep_general2026_incorporates_jams",
+     "dep_general2027_governed_by_california",
+     "dep_general2027_incorporates_aup",
+     "dep_general2027_incorporates_jams",
+     "dep_general2027_incorporates_refunds"
+    ]
+   },
+   "h": {
+    "express": {
+     "found_only_via_fabricated_quotes": [
+      "h78"
+     ],
+     "matched_candidates_fabricated": 1,
+     "candidates": 286,
+     "reference_size": 33,
+     "matched": 23,
+     "recall": 0.697,
+     "matched_candidates": 23,
+     "precision_lower_bound": 0.08,
+     "found": [
+      "h100",
+      "h104",
+      "h114",
+      "h19",
+      "h214",
+      "h231",
+      "h296",
+      "h297",
+      "h32",
+      "h38",
+      "h46",
+      "h5",
+      "h54",
+      "h56",
+      "h57",
+      "h6",
+      "h61",
+      "h62",
+      "h78",
+      "h79",
+      "h86",
+      "h87",
+      "h90"
+     ]
+    },
+    "by_law": {
+     "size": 23,
+     "found": 0,
+     "pairs_found": []
+    }
+   }
+  },
+  {
+   "method": "mistral-nemo:12b",
+   "digest": "e7e06d107c6c86ed0cf45445f1790720b5092149c4c95f4d965844e9afbfdc89",
+   "windows": 87,
+   "fabricated": 72,
+   "think_blocks_stripped": 0,
+   "parse_errors": [
+    "perplexity_general_terms_2026_01_23_w01.json: json: Expecting ',' delimiter"
+   ],
+   "b2": {
+    "found_only_via_fabricated_quotes": [
+     "dep_general2026_governed_by_california"
+    ],
+    "matched_candidates_fabricated": 1,
+    "candidates": 323,
+    "reference_size": 19,
+    "matched": 11,
+    "recall": 0.579,
+    "matched_candidates": 10,
+    "precision_lower_bound": 0.031,
+    "found": [
+     "dep_aup_incorporated_claim",
+     "dep_comet_general_disclaimers",
+     "dep_comet_incorporates_general",
+     "dep_comet_incorporates_privacy_notice",
+     "dep_comet_overrides_general_privacy",
+     "dep_general2026_governed_by_california",
+     "dep_general2027_governed_by_california",
+     "dep_general2027_incorporates_aup",
+     "dep_general2027_incorporates_jams",
+     "dep_general2027_incorporates_refunds",
+     "dep_ucta_overrides_california_choice"
+    ]
+   },
+   "h": {
+    "express": {
+     "found_only_via_fabricated_quotes": [
+      "h46",
+      "h62"
+     ],
+     "matched_candidates_fabricated": 2,
+     "candidates": 323,
+     "reference_size": 33,
+     "matched": 20,
+     "recall": 0.606,
+     "matched_candidates": 25,
+     "precision_lower_bound": 0.077,
+     "found": [
+      "h100",
+      "h104",
+      "h114",
+      "h19",
+      "h214",
+      "h231",
+      "h296",
+      "h297",
+      "h32",
+      "h36",
+      "h46",
+      "h5",
+      "h54",
+      "h57",
+      "h61",
+      "h62",
+      "h78",
+      "h86",
+      "h87",
+      "h90"
+     ]
+    },
+    "by_law": {
+     "size": 23,
+     "found": 0,
+     "pairs_found": []
+    }
+   }
+  }
+ ],
+ "overlap_across_models": {
+  "b2": {
+   "union": [
+    "dep_aup_incorporated_claim",
+    "dep_comet_general_disclaimers",
+    "dep_comet_incorporates_general",
+    "dep_comet_incorporates_privacy_notice",
+    "dep_comet_overrides_general_privacy",
+    "dep_general2026_governed_by_california",
+    "dep_general2026_incorporates_jams",
+    "dep_general2027_governed_by_california",
+    "dep_general2027_incorporates_aup",
+    "dep_general2027_incorporates_jams",
+    "dep_general2027_incorporates_refunds",
+    "dep_payment_abs_code",
+    "dep_ucta_overrides_california_choice"
+   ],
+   "intersection": [
+    "dep_aup_incorporated_claim",
+    "dep_comet_general_disclaimers",
+    "dep_comet_incorporates_general",
+    "dep_comet_incorporates_privacy_notice",
+    "dep_comet_overrides_general_privacy",
+    "dep_general2026_governed_by_california",
+    "dep_general2027_governed_by_california",
+    "dep_general2027_incorporates_aup",
+    "dep_general2027_incorporates_jams",
+    "dep_general2027_incorporates_refunds"
+   ]
+  },
+  "h": {
+   "union": [
+    "h100",
+    "h104",
+    "h105",
+    "h114",
+    "h19",
+    "h214",
+    "h220",
+    "h231",
+    "h296",
+    "h297",
+    "h32",
+    "h36",
+    "h361",
+    "h38",
+    "h46",
+    "h5",
+    "h54",
+    "h56",
+    "h57",
+    "h6",
+    "h61",
+    "h62",
+    "h78",
+    "h79",
+    "h86",
+    "h87",
+    "h90",
+    "h91",
+    "h99"
+   ],
+   "intersection": [
+    "h104",
+    "h114",
+    "h19",
+    "h214",
+    "h231",
+    "h296",
+    "h297",
+    "h32",
+    "h46",
+    "h5",
+    "h54",
+    "h57",
+    "h61",
+    "h62",
+    "h78",
+    "h86"
+   ]
+  }
+ },
+ "h_status": "scored",
+ "agreement_h_b2": {
+  "express": {
+   "b2_size": 14,
+   "h_size": 33,
+   "b2_edges_also_in_h": 10,
+   "h_rows_matching_b2": 9,
+   "kappa_on_type": 0.552,
+   "pairs": 10
+  },
+  "by_law": {
+   "b2_size": 5,
+   "h_size": 23,
+   "both": 4
+  }
+ }
+}

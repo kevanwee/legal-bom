@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 13,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "b0e835f925f14932f7c4178ad0f767d0a2ee0a6be9d1a9460ba330206e95ed18",
+ "response": "{\"relations\": [{\"evidence_quote\": \"in accordance with Cal. Civ. Code § 1789.3\", \"target\": \"Cal. Civ. Code § 1789.3\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"without first obtaining such license or approval\", \"target\": \"United States export control or sanctions laws and regulations\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"including but not limited to, the Export Administration Regulations (“EAR”)\", \"target\": \"Export Administration Regulations (“EAR”)\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"including Part 744 of the EAR\", \"target\": \"Part 744 of the EAR\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"These Terms are governed by the laws of the State of California\", \"target\": \"laws of the State of California\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the arbitration venue set forth in Section 9\", \"target\": \"Section 9\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"You and the Company agree that the United Nations Convention on Contracts for the International Sale of Goods will not apply to the interpretation or construction of these Terms\", \"target\": \"United Nations Convention on Contracts for the International Sale of Goods\", \"type\": \"overrides\"}]}",
+ "done_reason": "stop"
+}

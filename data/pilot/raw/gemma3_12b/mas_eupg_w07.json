@@ -1,0 +1,16 @@
+{
+ "model": "gemma3:12b",
+ "component": "mas_eupg",
+ "window": 7,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "9dea291201ff1f9549033bc7ad938e4bb45843a713c9f1a4753fabdc38abd311",
+ "response": "{\"relations\": [{\"evidence_quote\": \"in accordance with paragraph 3.1\", \"target\": \"paragraph 3.1\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"in accordance with Section 5\", \"target\": \"Section 5\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"where the responsible FI is a FIDReC member\", \"target\": \"FIDReC\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"in accordance with paragraph 4.26\", \"target\": \"paragraph 4.26\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"in accordance with Section 3\", \"target\": \"Section 3\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"capped at any applicable transaction limit or daily payment limit that the account holder and responsible FI have agreed to\", \"target\": \"transaction limit or daily payment limit\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Please refer to footnote 4 for examples of authorised transactions.\", \"target\": \"footnote 4\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"is liable for all authorised transactions up to any applicable transaction limit or daily payment limit that the account holder and responsible FI have agreed to\", \"target\": \"transaction limit or daily payment limit\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

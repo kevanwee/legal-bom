@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "shopify_terms_of_service",
+ "window": 5,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "bdc2b9445fd8c4d32fadd38efa011e91109f58f2047fdbe902b0fa4e0541bbd1",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"Your access to and use of any tax-related tools that Shopify offers to you ('Shopify Tax') is subject to the Shopify Tax Terms of Service.\",\n    \"target\": \"Shopify Tax Terms of Service\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"You expressly understand and agree that, to the extent permitted by applicable laws, Shopify and its suppliers will not be liable for any ... damages arising out of or relating to the use of or inability to use the Service or these Terms of Service (however arising, including negligence).\",\n    \"target\": \"applicable laws\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"You agree to indemnify and hold us and (as applicable) our parent, subsidiaries, affiliates, Shopify partners, officers, directors, agents, employees, and suppliers harmless from any claim or demand ... made by any third party due to or arising out of ... your violation of any law ...\",\n    \"target\": \"any law\",\n    \"type\": \"implied_by_law\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

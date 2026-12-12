@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "shopify_terms_of_service",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "b413dae6d97443054c395c3ff57c79b31770aae67c4e7e72a6fa95f1bf1615fa",
+ "response": "{\"relations\": [{\"evidence_quote\": \"By using Apple Pay on your Store, you are agreeing to be bound by the Apple Pay Platform Web Merchant Terms and Conditions, as they may be amended by Apple from time to time.\", \"target\": \"Apple Pay Platform Web Merchant Terms and Conditions\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"By using Google Pay on your Store, you are agreeing to be bound by the Google Pay API Terms of Service, as they may be amended by Google from time to time.\", \"target\": \"Google Pay API Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"By using Meta Pay on your Store, you are agreeing to be bound by the Meta Pay Merchant Terms and Conditions, as they may be amended by Meta from time to time.\", \"target\": \"Meta Pay Merchant Terms and Conditions\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"By using Amazon Pay on your Store, you are agreeing to be bound by the Amazon Payments, Inc. Customer Agreement, as it may be amended by Amazon from time to time.\", \"target\": \"Amazon Payments, Inc. Customer Agreement\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"For the avoidance of doubt, Apple Pay is a Third Party Service, as defined in Section 9.9 of these Terms of Service.\", \"target\": \"Section 9.9 of these Terms of Service\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"For the avoidance of doubt, Google Pay is a Third Party Service, as defined in Section 9.9 of these Terms of Service.\", \"target\": \"Section 9.9 of these Terms of Service\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"For the avoidance of doubt, Meta Pay is a Third Party Service, as defined in Section 9.9 of these Terms of Service.\", \"target\": \"Section 9.9 of these Terms of Service\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"For the avoidance of doubt, Amazon Pay is a Third Party Service, as defined in Section 9.9 of these Terms of Service.\", \"target\": \"Section 9.9 of these Terms of Service\", \"type\": \"implied_by_law\"}]}",
+ "done_reason": "stop"
+}

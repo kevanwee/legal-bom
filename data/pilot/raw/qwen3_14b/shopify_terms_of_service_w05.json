@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "shopify_terms_of_service",
+ "window": 5,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "bdc2b9445fd8c4d32fadd38efa011e91109f58f2047fdbe902b0fa4e0541bbd1",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Your access to and use of any tax-related tools that Shopify offers to you (\\\"Shopify Tax\\\") is subject to the Shopify Tax Terms of Service.\", \"target\": \"Shopify Tax Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"you breach of these Terms of Service or the documents it incorporates by reference (including the AUP);\", \"target\": \"AUP\", \"type\": \"incorporates\"}]}",
+ "done_reason": "stop"
+}

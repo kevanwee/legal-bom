@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "shopify_terms_of_service",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "962a4d100db500f8cd10b009f26e2d3bc8af2cdfa68a9a8d0a44cb67689c17e8",
+ "response": "{\"relations\": [{\"evidence_quote\": \"The API Terms govern your access to and use of the Shopify API (as defined therein).\", \"target\": \"API Terms\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"You represent and warrant that you will comply with all applicable laws, rules, regulations, and rights of third parties in your use of any of the Service and your performance of obligations under the Terms of Service.\", \"target\": \"Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"All Fees are exclusive of applicable federal, provincial, state, local or other governmental sales, goods and services (including Goods and Sales Tax under the Goods and Services Tax Act, Chapter 117A of Singapore)\", \"target\": \"Goods and Services Tax Act, Chapter 117A of Singapore\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

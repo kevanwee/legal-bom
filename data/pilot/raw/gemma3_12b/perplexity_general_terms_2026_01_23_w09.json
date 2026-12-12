@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 9,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "f9873c3fe54defdb9a513aed0f063f61ddbef420c038f5d1e8a27cefbf39d1dd",
+ "response": "{\"relations\": [{\"evidence_quote\": \"to the maximum extent permitted by applicable law\", \"target\": \"applicable law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"California Civil Code Section 1542\", \"target\": \"California Civil Code Section 1542\", \"type\": \"overrides\"}, {\"evidence_quote\": \"our Privacy Policy\", \"target\": \"Privacy Policy\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Cal. Civ. Code § 1789.3\", \"target\": \"Cal. Civ. Code § 1789.3\", \"type\": \"overrides\"}, {\"evidence_quote\": \"United States export laws and regulations\", \"target\": \"United States export laws and regulations\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

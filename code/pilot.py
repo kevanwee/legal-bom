@@ -1,0 +1,294 @@
+"""Local-model discovery pilot (preregistered in llm-pilot-plan.md, 12 December 2026).
+
+    python -I papers/legal-bom/code/pilot.py run      # query each local model (cached), then score
+    python -I papers/legal-bom/code/pilot.py          # score only, from the cache
+
+Ollama local HTTP API only (localhost). Model output is untrusted: it is parsed as JSON, never
+executed. Every setting below was fixed before the first run and must not change after it.
+"""
+import csv, hashlib, json, re, sys, urllib.error, urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # explicit: this folder only, for lbom
+import lbom
+
+HOME = lbom.HOME
+PILOT = HOME / "data" / "pilot"
+OUT = HOME / "outputs" / "pilot"
+API = "http://localhost:11434"
+MODELS = ["qwen3:14b", "gemma3:12b", "llama3.1:8b", "mistral-nemo:12b"]
+# Fixed before the first run (plan: "Input and prompt").
+WINDOW, OVERLAP = 6000, 600          # characters
+OPTIONS = {"temperature": 0, "seed": 42, "num_ctx": 8192, "num_predict": 2048}
+THINK_OFF = {"qwen3:14b"}            # sent "think": false; any <think> block left is stripped and counted
+PROMPT = (Path(__file__).resolve().parent / "pilot_prompt.txt").read_text(encoding="utf-8")
+
+
+def windows(text):
+    """Fixed windows of WINDOW characters, each overlapping the previous one by OVERLAP."""
+    out, i = [], 0
+    while True:
+        out.append(text[i:i + WINDOW])
+        if i + WINDOW >= len(text):
+            return out
+        i += WINDOW - OVERLAP
+
+
+def _post(path, body):
+    req = urllib.request.Request(API + path, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=1800) as r:
+        return json.loads(r.read())
+
+
+def model_info():
+    """Tag and digest of each model from the local Ollama (the data behind `ollama list`). Without a
+    running Ollama, scoring from the cache uses the digests recorded with the cached run."""
+    try:
+        with urllib.request.urlopen(API + "/api/tags", timeout=30) as r:
+            tags = {m["name"]: m["digest"] for m in json.loads(r.read())["models"]}
+    except OSError:
+        return json.loads((OUT / "results.json").read_text(encoding="utf-8"))["models"]
+    return {m: tags.get(m) for m in MODELS}
+
+
+def _safe(model):
+    return model.replace(":", "_").replace("/", "_")
+
+
+def run(model, cfg, scn):
+    """Query one model on every window of every captured component; cache each raw response."""
+    titles = {c["id"]: c["title"] for c in scn["components"]}
+    d = PILOT / "raw" / _safe(model)
+    d.mkdir(parents=True, exist_ok=True)
+    for cid, rel in cfg["captures"].items():
+        text = json.loads((HOME / rel).read_text(encoding="utf-8"))["text"]
+        for n, w in enumerate(windows(text)):
+            f = d / f"{cid}_w{n:02d}.json"
+            if f.exists():
+                continue
+            prompt = PROMPT.replace("{title}", titles[cid]).replace("{source_id}", cid).replace("{text}", w)
+            body = {"model": model, "prompt": prompt, "stream": False, "format": "json", "options": OPTIONS}
+            if model in THINK_OFF:
+                body["think"] = False
+            r, err = {}, None
+            for _ in range(2):  # a server error is retried once with the identical request, then recorded
+                try:
+                    r, err = _post("/api/generate", body), None
+                    break
+                except urllib.error.HTTPError as e:
+                    err = f"HTTP {e.code}"
+            f.write_text(json.dumps({"model": model, "component": cid, "window": n, "options": OPTIONS,
+                                     "think": body.get("think"), "prompt_sha256": hashlib.sha256(prompt.encode()).hexdigest(),
+                                     "response": r.get("response", ""), "done_reason": r.get("done_reason"), "error": err},
+                                    ensure_ascii=False, indent=1), encoding="utf-8")
+            print(f"{model} {cid} w{n}", flush=True)
+
+
+# ------------------------------------------------------------------ parsing and checks
+
+def _ws(s):
+    s = s.replace("“", '"').replace("”", '"').replace("‘", "'").replace("’", "'")
+    return " ".join(s.split())
+
+
+def is_verbatim(quote, source_text):
+    """A quote is verbatim if, after collapsing whitespace and straightening quote marks, it occurs in
+    the source text exactly (case-sensitive). Anything else, including an empty quote, is fabricated."""
+    q = _ws(quote or "")
+    return bool(q) and q in _ws(source_text)
+
+
+def parse(response):
+    """(relations, think_stripped, error). Untrusted text: JSON only, every field coerced to str."""
+    stripped = "<think>" in response
+    response = re.sub(r"<think>.*?</think>", "", response, flags=re.S).strip()
+    try:
+        data = json.loads(response)
+    except json.JSONDecodeError as e:
+        return [], stripped, f"json: {e.msg}"
+    rels = data.get("relations") if isinstance(data, dict) else None
+    if not isinstance(rels, list):
+        return [], stripped, "no relations list"
+    return [{k: str(r.get(k, "")) for k in ("evidence_quote", "target", "type")} for r in rels if isinstance(r, dict)], stripped, None
+
+
+def candidates(model, cfg):
+    """Parsed candidates of one model, exact duplicates from overlapping windows removed
+    (same component, same normalised quote, same type)."""
+    texts = {cid: json.loads((HOME / rel).read_text(encoding="utf-8"))["text"] for cid, rel in cfg["captures"].items()}
+    out, seen, errors, think = [], set(), [], 0
+    for f in sorted((PILOT / "raw" / _safe(model)).glob("*.json")):
+        raw = json.loads(f.read_text(encoding="utf-8"))
+        rels, stripped, err = parse(raw["response"]) if not raw.get("error") else ([], False, raw["error"])
+        think += stripped
+        if err:
+            errors.append(f"{f.name}: {err}")
+        for r in rels:
+            key = (raw["component"], _ws(r["evidence_quote"]), r["type"])
+            if key in seen:
+                continue
+            seen.add(key)
+            out.append({"id": f"{model}:{f.stem}:{len(out)}", "source": raw["component"], "kind": r["type"],
+                        "snippet": r["evidence_quote"], "target": r["target"],
+                        "fabricated": not is_verbatim(r["evidence_quote"], texts[raw["component"]])})
+    return out, errors, think
+
+
+# ------------------------------------------------------------------ reference sets
+
+def b2_reference(scn):
+    """B2 as preregistered: the 19 confirmed dependencies, annotation excluded."""
+    return dict(scn, dependencies=[d for d in scn["dependencies"] if d["confirmed"] and not d.get("annotation")])
+
+
+def load_h(label_csv, by_law_csv, scn):
+    """H as coded under Amendment 2, or None while neither sheet has a Y. Express edges: label-sheet
+    rows marked Y whose target is a component id (source = document, evidence = passage). By-law
+    edges: by-law-sheet rows marked Y, from the contract to the law (no evidencing text)."""
+    ids = {c["id"] for c in scn["components"]}
+    with Path(label_csv).open(encoding="utf-8-sig") as f:
+        express = [{"id": f"h{n}", "from": r["document"], "to": r["target"].strip(), "relation": r["type"].strip(),
+                    "evidence": r["passage"], "confirmed": True}
+                   for n, r in enumerate(csv.DictReader(f), 1)
+                   if r["dependency_Y_N"].strip().upper() == "Y" and r["target"].strip() in ids]
+    with Path(by_law_csv).open(encoding="utf-8-sig") as f:
+        by_law = sorted({(r["contract"], r["law"]) for r in csv.DictReader(f) if r["applies_Y_N"].strip().upper() == "Y"})
+    if not express and not by_law:
+        return None
+    return {"express": dict(scn, dependencies=express), "by_law": by_law}
+
+
+def score_by_law(cands, pairs, scn):
+    """By-law edges have no evidencing text, so they are scored as (source, target) pairs: a candidate
+    counts if its source is the contract and its target, normalised, is the law's component id or
+    title. No text-based discovery is expected to find these."""
+    names = {c["id"]: {c["id"].lower(), _ws(c["title"]).lower()} for c in scn["components"]}
+    found = sorted({(a, b) for a, b in pairs for c in cands
+                    if c["source"] == a and _ws(c.get("target") or "").lower() in names.get(b, set())})
+    return {"size": len(pairs), "found": len(found), "pairs_found": [list(p) for p in found]}
+
+
+def score_h(cands, h, scn):
+    return {"express": score(cands, h["express"]) if h["express"]["dependencies"] else None,
+            "by_law": score_by_law(cands, h["by_law"], scn)}
+
+
+def score(cands, ref):
+    m = lbom.match_b2(cands, ref)
+    fab = {c["id"] for c in cands if c.get("fabricated")}
+    return {"found_only_via_fabricated_quotes": sorted(x["id"] for x in m["found"] if set(x["candidates"]) <= fab),
+            "matched_candidates_fabricated": len({i for x in m["found"] for i in x["candidates"]} & fab),
+            "candidates": m["candidates"], "reference_size": m["edges"], "matched": len(m["found"]),
+            "recall": round(len(m["found"]) / m["edges"], 3) if m["edges"] else None,
+            "matched_candidates": m["candidates_used"],
+            "precision_lower_bound": round(m["candidates_used"] / m["candidates"], 3) if m["candidates"] else None,
+            "found": sorted(x["id"] for x in m["found"])}
+
+
+def kappa(pairs):
+    """Cohen's kappa on two coders' labels for the same items."""
+    n = len(pairs)
+    if not n:
+        return None
+    po = sum(a == b for a, b in pairs) / n
+    labels = {x for p in pairs for x in p}
+    pe = sum((sum(a == l for a, _ in pairs) / n) * (sum(b == l for _, b in pairs) / n) for l in labels)
+    return round((po - pe) / (1 - pe), 3) if pe < 1 else 1.0
+
+
+def agreement(h, b2):
+    """H against B2. Express: dependency-level overlap under the same match rule, and kappa on type
+    where both have the edge (each B2 edge paired with its first matching H row). By law: overlap of
+    (contract, law) pairs."""
+    hx = h["express"]["dependencies"]
+    b2x = dict(b2, dependencies=[d for d in b2["dependencies"] if d["relation"] != "implied_by_law"])
+    m = lbom.match_b2([{"id": d["id"], "source": d["from"], "kind": d["relation"], "snippet": d["evidence"]} for d in hx], b2x)
+    rel_b2 = {d["id"]: d["relation"] for d in b2x["dependencies"]}
+    rel_h = {d["id"]: d["relation"] for d in hx}
+    pairs = [(rel_h[x["candidates"][0]], rel_b2[x["id"]]) for x in m["found"]]
+    b2_law = {(d["from"], d["to"]) for d in b2["dependencies"] if d["relation"] == "implied_by_law"}
+    return {"express": {"b2_size": len(b2x["dependencies"]), "h_size": len(hx), "b2_edges_also_in_h": len(m["found"]),
+                        "h_rows_matching_b2": m["candidates_used"], "kappa_on_type": kappa(pairs), "pairs": len(pairs)},
+            "by_law": {"b2_size": len(b2_law), "h_size": len(h["by_law"]), "both": len(b2_law & set(h["by_law"]))}}
+
+
+# ------------------------------------------------------------------ main
+
+def main(argv):
+    cfg = json.loads((HOME / "data" / "scenario_config.json").read_text(encoding="utf-8"))
+    scn = json.loads((HOME / "data" / "scenario.json").read_text(encoding="utf-8"))
+    info = model_info()
+    if argv[1:2] == ["run"]:
+        for m in MODELS:
+            if info[m]:
+                run(m, cfg, scn)
+    b2 = b2_reference(scn)
+    h = load_h(PILOT / "label_sheet.csv", PILOT / "by_law_sheet.csv", scn)
+    if h is None:
+        print("H pending")
+    rows = []
+    regex = json.loads((HOME / "data" / "candidates_scenario.json").read_text(encoding="utf-8"))
+    rows.append({"method": "regex baseline", "digest": None, "fabricated": 0, "parse_errors": [],
+                 "b2": score(regex, b2), "h": score_h(regex, h, scn) if h else None})
+    for m in MODELS:
+        if not info[m] or not (PILOT / "raw" / _safe(m)).exists():
+            rows.append({"method": m, "dropped": "not available locally"})
+            continue
+        cands, errors, think = candidates(m, cfg)
+        rows.append({"method": m, "digest": info[m], "windows": len(list((PILOT / "raw" / _safe(m)).glob("*.json"))),
+                     "fabricated": sum(c["fabricated"] for c in cands),
+                     "think_blocks_stripped": think, "parse_errors": errors,
+                     "b2": score(cands, b2), "h": score_h(cands, h, scn) if h else None})
+        (OUT / "candidates").mkdir(parents=True, exist_ok=True)
+        (OUT / "candidates" / f"{_safe(m)}.json").write_text(json.dumps(cands, ensure_ascii=False, indent=1), encoding="utf-8")
+    llm = [r for r in rows[1:] if "b2" in r]
+    sets = {"b2": [set(r["b2"]["found"]) for r in llm],
+            "h": [set(r["h"]["express"]["found"]) for r in llm if r.get("h") and r["h"]["express"]]}
+    overlap = {ref: {"union": sorted(set().union(*s)) if s else [], "intersection": sorted(set.intersection(*s)) if s else []}
+               for ref, s in sets.items()}
+    res = {"plan": "llm-pilot-plan.md", "window": WINDOW, "overlap": OVERLAP, "options": OPTIONS,
+           "qwen3_thinking": "think=false sent; any <think> block stripped and counted", "models": info,
+           "rows": rows, "overlap_across_models": overlap, "h_status": "scored" if h else "H pending",
+           "agreement_h_b2": agreement(h, b2) if h else None}
+    OUT.mkdir(parents=True, exist_ok=True)
+    (OUT / "results.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT / "results.md").write_text(render(res), encoding="utf-8")
+    print(render(res))
+
+
+def render(res):
+    def cell(s):
+        return f"{s['matched']}/{s['reference_size']} ({s['recall']:.1%}) | {s['matched_candidates']}/{s['candidates']} ({s['precision_lower_bound']:.1%})" if s else "H pending | H pending"
+    lines = ["# Local-model discovery pilot: results", "",
+             f"Window {res['window']} characters, overlap {res['overlap']}; temperature 0, seed 42; prompt `code/pilot_prompt.txt`.", "",
+             "| Method | Candidates | Fabricated quotes | Recall vs B2 (19) | Precision lower bound vs B2 | Recall vs H (express) | Precision lower bound vs H (express) |",
+             "|---|---|---|---|---|---|---|"]
+    for r in res["rows"]:
+        if "dropped" in r:
+            lines.append(f"| {r['method']} | dropped: {r['dropped']} | | | | | |")
+            continue
+        lines.append(f"| {r['method']} | {r['b2']['candidates']} | {r['fabricated']} | {cell(r['b2'])} | "
+                     f"{cell(r['h']['express'] if r['h'] else None)} |")
+    lines += ["", "B2 edges matched only through fabricated quotes: " + "; ".join(
+        f"{r['method']}: {', '.join(r['b2']['found_only_via_fabricated_quotes']) or 'none'}" for r in res["rows"] if "b2" in r) + "."]
+    lines += ["Parse errors (unparseable JSON, mostly output cut off at the 2,048-token limit): " + "; ".join(
+        f"{r['method']} {len(r['parse_errors'])}" for r in res["rows"] if "b2" in r and r["method"] != "regex baseline") + "."]
+    o = res["overlap_across_models"]
+    lines += ["", f"Across the models (B2): union {len(o['b2']['union'])}, intersection {len(o['b2']['intersection'])}.",
+              f"Union: {', '.join(o['b2']['union']) or '-'}", f"Intersection: {', '.join(o['b2']['intersection']) or '-'}",
+              "", f"H: {res['h_status']}."]
+    if res["h_status"] == "scored":
+        lines.append("H by-law edges found as (source, target) pairs (no text-based method is expected to find them): "
+                     + "; ".join(f"{r['method']} {r['h']['by_law']['found']}/{r['h']['by_law']['size']}"
+                                 for r in res["rows"] if r.get("h")) + ".")
+        a = res["agreement_h_b2"]
+        lines.append(f"Agreement, express: {a['express']['b2_edges_also_in_h']} of {a['express']['b2_size']} B2 edges also in H "
+                     f"({a['express']['h_size']} H edges); kappa on type {a['express']['kappa_on_type']} over "
+                     f"{a['express']['pairs']} pairs. By law: {a['by_law']['both']} pairs in both "
+                     f"(B2 {a['by_law']['b2_size']}, H {a['by_law']['h_size']}).")
+    lines += ["", "Models: " + "; ".join(f"{m} {d or 'not available'}" for m, d in res["models"].items())]
+    return "\n".join(lines) + "\n"
+
+
+if __name__ == "__main__":
+    main(sys.argv)

@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "sg_ucta_1977",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "da5521ea722f39bf42c1dbedb316c8f1116aefc956465c9e65b433f7d259bb28",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Note: This Act (subject to the exceptions and amendments in the First Schedule to the Application of English Law Act 1993) was declared by the Application of English Law Act 1993 to apply or continue to apply in Singapore on 12 November 1993.\", \"target\": \"Application of English Law Act 1993\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

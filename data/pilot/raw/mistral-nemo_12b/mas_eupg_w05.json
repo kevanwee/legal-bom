@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "mas_eupg",
+ "window": 5,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "3d83254f44060a2f4a04b2287d5f9e2681001b32ab812298a4b4f293f2008200",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"while the responsible FI should make available to account holders the option to receive transaction notification alerts for all outgoing payment transactions (of any amount) made from the account holder’s protected account, if the account holder instructs or has instructed the responsible FI otherwise, the responsible FI should provide notification alerts for outgoing transactions in accordance with the account holder’s instructions.\",\n    \"target\": \"account holder’s instructions\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"The responsible FI should explain how the liability of the account holder under Section 5 of the Guidelines may be affected by the account holder’s transaction notification preferences and how any relevant claim by an account holder (as defined in paragraph 4.22) will be resolved.\",\n    \"target\": \"Section 5 of the Guidelines\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

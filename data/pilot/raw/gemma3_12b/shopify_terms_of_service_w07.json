@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "shopify_terms_of_service",
+ "window": 7,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "b7cffaddf0af3d87490807eadaf631397000ae4395eeb9d8f9733bc9b4938212",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Your use of, and access to, any Additional Services is subject to these Terms or, in some cases, may be subject to additional and separate fees, terms, and policies (the \\\"Additional Service Terms\\\")\", \"target\": \"Additional Service Terms\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"You agree, represent, and warrant that if you receive Enhanced Services from Shopify, you will comply with all requirements that apply to your customer Personal Data under Applicable Data Protection Law and as set forth in Appendix E of our Data Processing Addendum.\", \"target\": \"Applicable Data Protection Law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"as set forth in Appendix E of our Data Processing Addendum\", \"target\": \"Data Processing Addendum\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"This may also trigger additional obligations if you are based in the EEA or UK or when you interact with customers in the EEA or UK, as set forth in Appendix E of our Data Processing Addendum.\", \"target\": \"Data Processing Addendum\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"You agree to use the POS Services in accordance with all procedures that may be provided by Shopify from time to time.\", \"target\": \"procedures\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"You can terminate your POS Services without terminating your Account or any other Services you subscribe to, and in such case, you will continue to be billed, and will pay for, the Services\", \"target\": \"Services\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

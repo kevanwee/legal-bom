@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "shopify_terms_of_service",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "b04e221af60b30d33e908954210f9ec5670e3ac0d2115a437777ca1d8af26100",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Shop Merchant Guidelines (as may be amended from time to time)\", \"target\": \"Shop Merchant Guidelines\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Section 7 (Limitation of Liability and Indemnification) and Section 8 (Intellectual Property)\", \"target\": \"Section 7 (Limitation of Liability and Indemnification) and Section 8 (Intellectual Property)\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Shop App Merchant Guidelines\", \"target\": \"Shop App Merchant Guidelines\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"these Terms of Service\", \"target\": \"these Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"all other applicable policies and guidelines\", \"target\": \"all other applicable policies and guidelines\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"applicable law\", \"target\": \"applicable law\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Consumer Terms of Service and Consumer Privacy Policy\", \"target\": \"Consumer Terms of Service and Consumer Privacy Policy\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"additional service-specific terms applicable to services you purchase from, or that are provided by, Third Party Providers\", \"target\": \"additional service-specific terms applicable to services you purchase from, or that are provided by, Third Party Providers\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Google Maps and Earth Enterprise Universal Acceptable\", \"target\": \"Google Maps and Earth Enterprise Universal Acceptable\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

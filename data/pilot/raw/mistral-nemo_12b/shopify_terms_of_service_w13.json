@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "shopify_terms_of_service",
+ "window": 13,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "aeeb251874086eac89ba975711053da1455d99b75d38211487c26b492850e2b6",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"Industry Data Security Standards ('PCI DSS')\",\n    \"target\": \"PCI DSS\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"Canadian Retail Payment Activities Act ('Regulated Payment Services')\",\n    \"target\": \"Canadian Retail Payment Activities Act\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"These Terms of Service\",\n    \"target\": \"These Terms of Service\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"the Services or these Terms of Service\",\n    \"target\": \"the Services or these Terms of Service\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"the Canadian Retail Payment Activities Act ('Regulated Payment Services')\",\n    \"target\": \"the Canadian Retail Payment Activities Act\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

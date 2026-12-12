@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_eta_2010",
+ "window": 7,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "072e1551c4b3cb9b64f9aaa9eed7ef5b5fa1aa6443ce648d7caa28840f0ed93d",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Nothing in this Part affects the application to an electronic transferable record of any rule of private international law governing a transferable document or instrument.\", \"target\": \"rule of private international law governing a transferable document or instrument\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Regulations 16Q.—(1) The Minister may make regulations for the carrying out of this Part\", \"target\": \"this Part\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Regulations made under this section may provide that a contravention of a specified provision shall be an offence and shall be punishable with a fine not exceeding $50,000 or with imprisonment for a term not exceeding 12 months or with both.\", \"target\": \"this section\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"The Controller may, by written notice, direct a provider of an electronic transferable records management system that is registered, licensed or accredited under this Part\", \"target\": \"this Part\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the Controller or an authorised officer may investigate the activities of a provider of an electronic transferable records management system that is registered, licensed or accredited under this Part\", \"target\": \"this Part\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"to secure compliance with this Part\", \"target\": \"this Part\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

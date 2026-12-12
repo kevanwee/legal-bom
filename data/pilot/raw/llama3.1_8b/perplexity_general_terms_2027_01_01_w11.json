@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 11,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "514df0da41e2804cc850e28da934262024e361ce5a1f93f106920f3c0632de1e",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the JAMS Mass Arbitration Procedures Fee Schedule and allocated consistent with the JAMS Rules, including any applicable JAMS consumer minimum standards.\", \"target\": \"JAMS Rules\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"the JAMS Mass Arbitration Procedures unenforceable as applied to a Mass Arbitration, that unenforceable part will be severed and all of the cases resolved as efficiently as possible, using test cases and/or batched proceedings (to the extent permitted by law) to avoid the expense of separate JAMS Fees for every case.\", \"target\": \"JAMS Mass Arbitration Procedures\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"consistent with its Optional Arbitration Appeal Procedures, which are incorporated into this agreement by reference.\", \"target\": \"Optional Arbitration Appeal Procedures\", \"type\": \"incorporates\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

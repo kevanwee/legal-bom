@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "mas_eupg",
+ "window": 7,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "9dea291201ff1f9549033bc7ad938e4bb45843a713c9f1a4753fabdc38abd311",
+ "response": "{\n\"relations\": [\n  {\n    \"evidence_quote\": \"Section 5\",\n    \"target\": \"Section 5\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"paragraph 3.1\",\n    \"target\": \"paragraph 3.1\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Section 3\",\n    \"target\": \"Section 3\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"FIDReC\",\n    \"target\": \"Financial Industry Disputes Resolution Centre Ltd\",\n    \"type\": \"subject_to\"\n  }\n]\n}",
+ "done_reason": "stop",
+ "error": null
+}

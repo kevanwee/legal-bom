@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "mas_eupg",
+ "window": 7,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "9dea291201ff1f9549033bc7ad938e4bb45843a713c9f1a4753fabdc38abd311",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"in accordance with Section 5\",\n    \"target\": \"Section 5\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"in accordance with paragraph 4.26\",\n    \"target\": \"paragraph 4.26\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"where relevant, paragraphs 4.2, 4.7, 4.9, 4.10, 4.13, 4.14, 4.19 and 4.21 shall apply\",\n    \"target\": \"paragraphs 4.2, 4.7, 4.9, 4.10, 4.13, 4.14, 4.19 and 4.21\",\n    \"type\": \"incorporates\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

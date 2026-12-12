@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "d035cf392897999b66fd6b9ba251bb2d50c3f7173457e016a4e165bac4639f8a",
+ "response": "{\"relations\": [{\"evidence_quote\": \"which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service\", \"target\": \"Perplexity API Terms of Service\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"which is governed by the Perplexity Pro for Enterprise Terms located here: (https://www.perplexity.ai/hub/legal/enterprise-terms-of-service\", \"target\": \"Perplexity Pro for Enterprise Terms\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"subject to license and use restrictions set forth in a third-party LLM license, if applicable\", \"target\": \"third-party LLM license\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

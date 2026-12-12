@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 16,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "1a2c6f22dc2cb710b1ebfce32447fa6d6b43d46072fb2b8aef57e6153ecfcc4a",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"incorporated by reference in the certificate\",\n    \"target\": \"certification practice statement\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"this paragraph does not apply to a subscriber who generates the key pair using a system approved by the certification authority\",\n    \"target\": \"system approved by the certification authority\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"By accepting a certificate issued by himself, herself or a certification authority, the subscriber listed in the certificate certifies to all who reasonably rely on the information contained in the certificate\",\n    \"target\": \"Electronic Transactions Act 2010\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

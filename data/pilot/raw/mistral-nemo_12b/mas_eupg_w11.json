@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "mas_eupg",
+ "window": 11,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "a37320ade0b690dbc14b476fd6cd978c6b620d2962ad76b0f01727f7f3aaba45",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"unauthorised transactions as set out in footnote 4\",\n    \"target\": \"footnote 4\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"ensure that the account holder’s credit records with licensed credit bureaus are not adversely affected due to the disputed transaction\",\n    \"target\": \"licensed credit bureaus\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"after the completion of mediation and/or adjudication by FIDReC or when the case is closed by FIDReC due to prolonged inactivity\",\n    \"target\": \"FIDReC\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

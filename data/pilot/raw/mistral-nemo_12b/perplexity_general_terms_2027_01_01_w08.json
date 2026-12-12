@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 8,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "1513fc34d5f0596e76717696d5fb3cc4ad52f94d7b8badf1cb98632ffef189ef",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"pursuant to the procedure outlined in this Section 9\",\n    \"target\": \"Section 9\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"You and the Company agree that this informal dispute resolution procedure is a condition precedent which must be satisfied before initiating any legal action against the other party.\",\n    \"target\": \"the applicable statute of limitations\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

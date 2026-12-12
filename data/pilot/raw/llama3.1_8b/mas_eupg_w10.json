@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "mas_eupg",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "3e40761f34bc9ccdbd92954bda04a424f511163932abfbf5b3df61b2c462c77d",
+ "response": "{\"relations\": [{\"evidence_quote\": \"under Section 5\", \"target\": \"Section 5\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"under Section 3\", \"target\": \"Section 3\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the rules of the card scheme\", \"target\": \"the rules of the card scheme\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"by FIDReC\", \"target\": \"FIDReC\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"by FIDReC\", \"target\": \"FIDReC\", \"type\": \"implied_by_law\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

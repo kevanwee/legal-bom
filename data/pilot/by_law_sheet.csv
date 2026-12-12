@@ -1,0 +1,71 @@
+﻿contract,law,applies_Y_N,note
+perplexity_comet_tos,sg_eta_2010,Y,"electronic contracts and records generally, including automated and agent-mediated formation"
+perplexity_comet_tos,sg_ucta_1977,Y,limits exclusion of liability in business-to-consumer terms
+perplexity_comet_tos,sg_cpfta_2003,Y,supplier-to-consumer supply; unfair practices apply on their face
+perplexity_comet_tos,sg_soga_1979,N,not a contract for the sale of goods
+perplexity_comet_tos,mas_eupg,N,"liability apportionment excludes credit card transactions; duties fall on financial institutions, not the contract"
+perplexity_comet_tos,abs_credit_card_code,N,"governs card agreement, not this contract kind"
+perplexity_comet_tos,california_law,N,California consumer law protects California residents; not applicable on its face to a Singapore consumer
+perplexity_general_terms_2026_01_23,sg_eta_2010,Y,"electronic contracts and records generally, including automated and agent-mediated formation"
+perplexity_general_terms_2026_01_23,sg_ucta_1977,Y,limits exclusion of liability in business-to-consumer terms
+perplexity_general_terms_2026_01_23,sg_cpfta_2003,Y,supplier-to-consumer supply; unfair practices apply on their face
+perplexity_general_terms_2026_01_23,sg_soga_1979,N,not a contract for the sale of goods
+perplexity_general_terms_2026_01_23,mas_eupg,N,"liability apportionment excludes credit card transactions; duties fall on financial institutions, not the contract"
+perplexity_general_terms_2026_01_23,abs_credit_card_code,N,"governs card agreement, not this contract kind"
+perplexity_general_terms_2026_01_23,california_law,N,California consumer law protects California residents; not applicable on its face to a Singapore consumer
+perplexity_general_terms_2027_01_01,sg_eta_2010,Y,"electronic contracts and records generally, including automated and agent-mediated formation"
+perplexity_general_terms_2027_01_01,sg_ucta_1977,Y,limits exclusion of liability in business-to-consumer terms
+perplexity_general_terms_2027_01_01,sg_cpfta_2003,Y,supplier-to-consumer supply; unfair practices apply on their face
+perplexity_general_terms_2027_01_01,sg_soga_1979,N,not a contract for the sale of goods
+perplexity_general_terms_2027_01_01,mas_eupg,N,"liability apportionment excludes credit card transactions; duties fall on financial institutions, not the contract"
+perplexity_general_terms_2027_01_01,abs_credit_card_code,N,"governs card agreement, not this contract kind"
+perplexity_general_terms_2027_01_01,california_law,N,California consumer law protects California residents; not applicable on its face to a Singapore consumer
+perplexity_aup_2027_01_01,sg_eta_2010,Y,"electronic contracts and records generally, including automated and agent-mediated formation"
+perplexity_aup_2027_01_01,sg_ucta_1977,N,document has no liability exclusion or contract term to control
+perplexity_aup_2027_01_01,sg_cpfta_2003,N,not itself a supplier-consumer supply contract
+perplexity_aup_2027_01_01,sg_soga_1979,N,not a contract for the sale of goods
+perplexity_aup_2027_01_01,mas_eupg,N,"liability apportionment excludes credit card transactions; duties fall on financial institutions, not the contract"
+perplexity_aup_2027_01_01,abs_credit_card_code,N,"governs card agreement, not this contract kind"
+perplexity_aup_2027_01_01,california_law,N,California consumer law protects California residents; not applicable on its face to a Singapore consumer
+perplexity_aup_current,sg_eta_2010,Y,"electronic contracts and records generally, including automated and agent-mediated formation"
+perplexity_aup_current,sg_ucta_1977,N,document has no liability exclusion or contract term to control
+perplexity_aup_current,sg_cpfta_2003,N,not itself a supplier-consumer supply contract
+perplexity_aup_current,sg_soga_1979,N,not a contract for the sale of goods
+perplexity_aup_current,mas_eupg,N,"liability apportionment excludes credit card transactions; duties fall on financial institutions, not the contract"
+perplexity_aup_current,abs_credit_card_code,N,"governs card agreement, not this contract kind"
+perplexity_aup_current,california_law,N,California consumer law protects California residents; not applicable on its face to a Singapore consumer
+perplexity_refunds_policy,sg_eta_2010,Y,"electronic contracts and records generally, including automated and agent-mediated formation"
+perplexity_refunds_policy,sg_ucta_1977,Y,limits exclusion of liability in business-to-consumer terms
+perplexity_refunds_policy,sg_cpfta_2003,Y,supplier-to-consumer supply; unfair practices apply on their face
+perplexity_refunds_policy,sg_soga_1979,N,not a contract for the sale of goods
+perplexity_refunds_policy,mas_eupg,N,"liability apportionment excludes credit card transactions; duties fall on financial institutions, not the contract"
+perplexity_refunds_policy,abs_credit_card_code,N,"governs card agreement, not this contract kind"
+perplexity_refunds_policy,california_law,N,California consumer law protects California residents; not applicable on its face to a Singapore consumer
+perplexity_comet_privacy_notice,sg_eta_2010,Y,"electronic contracts and records generally, including automated and agent-mediated formation"
+perplexity_comet_privacy_notice,sg_ucta_1977,N,document has no liability exclusion or contract term to control
+perplexity_comet_privacy_notice,sg_cpfta_2003,N,not itself a supplier-consumer supply contract
+perplexity_comet_privacy_notice,sg_soga_1979,N,not a contract for the sale of goods
+perplexity_comet_privacy_notice,mas_eupg,N,"liability apportionment excludes credit card transactions; duties fall on financial institutions, not the contract"
+perplexity_comet_privacy_notice,abs_credit_card_code,N,"governs card agreement, not this contract kind"
+perplexity_comet_privacy_notice,california_law,N,California consumer law protects California residents; not applicable on its face to a Singapore consumer
+merchant_terms_of_sale_standin,sg_eta_2010,Y,"electronic contracts and records generally, including automated and agent-mediated formation"
+merchant_terms_of_sale_standin,sg_ucta_1977,Y,limits exclusion of liability in business-to-consumer terms
+merchant_terms_of_sale_standin,sg_cpfta_2003,Y,supplier-to-consumer supply; unfair practices apply on their face
+merchant_terms_of_sale_standin,sg_soga_1979,Y,sale of goods to the consumer
+merchant_terms_of_sale_standin,mas_eupg,N,"liability apportionment excludes credit card transactions; duties fall on financial institutions, not the contract"
+merchant_terms_of_sale_standin,abs_credit_card_code,Y,governs cardholder liability and disputes for card purchases
+merchant_terms_of_sale_standin,california_law,N,California consumer law protects California residents; not applicable on its face to a Singapore consumer
+shopify_terms_of_service,sg_eta_2010,Y,"electronic contracts and records generally, including automated and agent-mediated formation"
+shopify_terms_of_service,sg_ucta_1977,Y,limits exclusion of liability in business-to-consumer terms
+shopify_terms_of_service,sg_cpfta_2003,N,not itself a supplier-consumer supply contract
+shopify_terms_of_service,sg_soga_1979,N,not a contract for the sale of goods
+shopify_terms_of_service,mas_eupg,N,"liability apportionment excludes credit card transactions; duties fall on financial institutions, not the contract"
+shopify_terms_of_service,abs_credit_card_code,N,"governs card agreement, not this contract kind"
+shopify_terms_of_service,california_law,N,California consumer law protects California residents; not applicable on its face to a Singapore consumer
+shopify_storefront_agent_policy,sg_eta_2010,Y,"electronic contracts and records generally, including automated and agent-mediated formation"
+shopify_storefront_agent_policy,sg_ucta_1977,N,document has no liability exclusion or contract term to control
+shopify_storefront_agent_policy,sg_cpfta_2003,N,not itself a supplier-consumer supply contract
+shopify_storefront_agent_policy,sg_soga_1979,N,not a contract for the sale of goods
+shopify_storefront_agent_policy,mas_eupg,N,"liability apportionment excludes credit card transactions; duties fall on financial institutions, not the contract"
+shopify_storefront_agent_policy,abs_credit_card_code,N,"governs card agreement, not this contract kind"
+shopify_storefront_agent_policy,california_law,N,California consumer law protects California residents; not applicable on its face to a Singapore consumer

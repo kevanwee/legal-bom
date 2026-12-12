@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_ucta_1977",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "a6ff90cd05ee172cddb62fc46e6473953ffdab040b0895905d39a951bcfadc16",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"the Sale of Goods Act 1979\",\n    \"target\": \"Sale of Goods Act 1979\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"the Hire-Purchase Act 1969\",\n    \"target\": \"Hire-Purchase Act 1969\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"sections 2 to 7\",\n    \"target\": \"sections 2 to 7\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"this Act\",\n    \"target\": \"Unfair Contract Terms Act 1977\",\n    \"type\": \"overrides\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

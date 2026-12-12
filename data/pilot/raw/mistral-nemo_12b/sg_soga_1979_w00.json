@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_soga_1979",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "e05f9c0703314b6ed13a2d078319a96d52aa0741de5e485b73b5d81f7830596b",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"Except as provided by this section and section 15 and subject to any other enactment,\",\n    \"target\": \"this section and section 15\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

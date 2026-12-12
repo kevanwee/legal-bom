@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 7,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "072e1551c4b3cb9b64f9aaa9eed7ef5b5fa1aa6443ce648d7caa28840f0ed93d",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"it is presumed, unless evidence to the contrary is adduced, that the methods used by the electronic transferable records management system to fulfil the requirements under this Part in relation to the electronic transferable record are as reliable as appropriate.\",\n    \"target\": \"this Part\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Nothing in this Part affects the application to an electronic transferable record of any rule of private international law governing a transferable document or instrument.\",\n    \"target\": \"any rule of private international law governing a transferable document or instrument\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"The Minister may make regulations for the carrying out of this Part\",\n    \"target\": \"this Part\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Regulations made under this section may provide that a contravention of a specified provision shall be an offence\",\n    \"target\": \"this section\",\n    \"type\": \"implied_by_law\"\n  },\n  {\n    \"evidence_quote\": \"The Controller may, by written notice, direct a provider ... to ensure compliance with this Part\",\n    \"target\": \"this Part\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"The Controller or an authorised officer may investigate ... in relation to their compliance with this Part\",\n    \"target\": \"this Part\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

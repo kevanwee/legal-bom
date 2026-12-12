@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "shopify_terms_of_service",
+ "window": 6,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "1a9ab4c7f464cd1ffcc91b0f67045b1a5d6367b68170789e6f976b3273d6e2a7",
+ "response": "{\"relations\": [{\"evidence_quote\": \"these Terms of Service or the documents it incorporates by reference (including the AUP)\", \"target\": \"AUP\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"applicable laws (including but not limited to Federal and State consumer protection laws)\", \"target\": \"Federal and State consumer protection laws\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"applicable data privacy laws or regulations\", \"target\": \"data privacy laws or regulations\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the Terms of Service\", \"target\": \"Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"the Terms of Service\", \"target\": \"Terms of Service\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the Terms of Service\", \"target\": \"Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"the Terms of Service\", \"target\": \"Terms of Service\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the Terms of Service\", \"target\": \"Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"the Terms of Service\", \"target\": \"Terms of Service\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the Terms of Service do not give you any right to implement Shopify patents\", \"target\": \"Shopify patents\", \"type\": \"implied_by_law\"}]}",
+ "done_reason": "stop"
+}

@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "shopify_terms_of_service",
+ "window": 13,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "aeeb251874086eac89ba975711053da1455d99b75d38211487c26b492850e2b6",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Industry Data Security Standards (\\\"PCI DSS\\\")\", \"target\": \"PCI DSS\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"PCI DSS Attestation of Compliance\", \"target\": \"PCI DSS\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"PCI DSS\", \"target\": \"PCI DSS\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Canadian Retail Payment Activities Act (\\\"Regulated Payment Services\\\")\", \"target\": \"Canadian Retail Payment Activities Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"unless otherwise required by law\", \"target\": \"law\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"unless otherwise provided in the Terms of Service\", \"target\": \"Terms of Service\", \"type\": \"overrides\"}]}",
+ "done_reason": "stop"
+}

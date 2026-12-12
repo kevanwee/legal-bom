@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "mas_eupg",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "5a70edccdff8880a641d700b578f5d7e31160a39f0488a6f1df6d396f506a9f3",
+ "response": "{\n\"relations\": [\n  {\n    \"evidence_quote\": \"have the same meaning given by section 2(1) of the Payment Services Act 2019;\",\n    \"target\": \"Payment Services Act 2019\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"has the same meaning as in section 2 of the Finance Companies Act (Cap. 108);\",\n    \"target\": \"Finance Companies Act (Cap. 108)\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"means a person who is granted a licence under section 57B of the Banking Act (Cap. 19);\",\n    \"target\": \"Banking Act (Cap. 19)\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"has the same meaning given by section 2(1) of the Payment Services Act 2019;\",\n    \"target\": \"Payment Services Act 2019\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"means any exempt payment service provider under section 13(1)(a) to (d) of the Payment Services Act 2019 that provides account issuance services where each payment account issued stores e-money;\",\n    \"target\": \"Payment Services Act 2019\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"means any major payment institution as defined in section 2(1) of the Payment Services Act 2019 that has in force a licence that entitles it to carry on a business of providing account issuance services or any relevant exempt payment service provider;\",\n    \"target\": \"Payment Services Act 2019\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"has the same meaning given by section 2(1) of the Payment Services Act 2019;\",\n    \"target\": \"Payment Services Act 2019\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"means— (a) the threshold for transaction alerts set by the account holder; or (b) if the account holder did not set any threshold for transaction alerts, the default industry-baseline transaction notification threshold.\",\n    \"target\": \"industry-baseline transaction notification threshold\",\n    \"type\": \"implied_by_law\"\n  },\n  {\n    \"evidence_quote\": \"means any payment transaction initiated by any person without the actual or imputed knowledge and implied or express consent of an account user of the protected account.\",\n    \"target\": \"Guidelines to the Shared Responsibility Framework\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

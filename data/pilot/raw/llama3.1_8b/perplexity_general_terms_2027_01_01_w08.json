@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 8,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "1513fc34d5f0596e76717696d5fb3cc4ad52f94d7b8badf1cb98632ffef189ef",
+ "response": "{\"relations\": [{\"evidence_quote\": \"pursuant to the procedure outlined in this Section 9.\", \"target\": \"the procedure outlined in this Section 9\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"consistent with the jurisdictional and dollar limits that may apply, as long as the disputes are brought and maintained as an individual dispute and not as a class, representative, or consolidated action or proceeding;\", \"target\": \"a small claims court\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"including public injunctive relief); however, where disputes seek both injunctive relief and some other form of relief, the injunctive relief may be sought in court only after the completion of arbitration as to all other issues (such as the merits of claims and requests for damages); or\", \"target\": \"a court of proper jurisdiction\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"the applicable statute of limitations for each legal claim being asserted.\", \"target\": \"statutes of limitations\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"the applicable statutes of limitations and filing-fee deadlines will be tolled during the “Informal Resolution Period.”\", \"target\": \"statutes of limitations and filing-fee deadlines\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"a court will have authority to enforce the requirements described in Section 9.3, including the power to enjoin the filing or prosecution of an arbitration where the claimant did not provide a complete Notice of Dispute and/or did not personally participate in a timely requested Informal Settlement Conference.\", \"target\": \"a court\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the court also may enjoin the assessment or collection of arbitration fees incurred as a\", \"target\": \"a court\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

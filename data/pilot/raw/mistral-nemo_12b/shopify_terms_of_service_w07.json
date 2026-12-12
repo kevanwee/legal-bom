@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "shopify_terms_of_service",
+ "window": 7,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "b7cffaddf0af3d87490807eadaf631397000ae4395eeb9d8f9733bc9b4938212",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"subject to these Terms or, in some cases, may be subject to additional and separate fees, terms, and policies (the \\\"Additional Service Terms\\\")\",\n    \"target\": \"Additional Service Terms\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"You agree, represent, and warrant that if you receive Enhanced Services from Shopify, you will comply with all requirements that apply to your customer Personal Data under Applicable Data Protection Law and as set forth in Appendix E of our Data Processing Addendum\",\n    \"target\": \"Applicable Data Protection Law\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"and as set forth in Appendix E of our Data Processing Addendum\",\n    \"target\": \"Data Processing Addendum\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"You agree to use the POS Services in accordance with all procedures that may be provided by Shopify from time to time\",\n    \"target\": \"procedures\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

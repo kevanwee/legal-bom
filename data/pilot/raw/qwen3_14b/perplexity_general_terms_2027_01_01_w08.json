@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 8,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "1513fc34d5f0596e76717696d5fb3cc4ad52f94d7b8badf1cb98632ffef189ef",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the applicable statute of limitations for each legal claim being asserted\", \"target\": \"statute\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

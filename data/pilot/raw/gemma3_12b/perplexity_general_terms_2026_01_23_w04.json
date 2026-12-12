@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "76e38c9ad012dde246137ad76daf63014ccf8ba9af7f647605620d3ae52f7496",
+ "response": "{\"relations\": [{\"evidence_quote\": \"You must comply with applicable third-party terms of agreement when using the App.\", \"target\": \"third-party terms of agreement\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"these Terms\", \"target\": \"these Terms\", \"type\": \"overrides\"}, {\"evidence_quote\": \"applicable third-party terms of agreement\", \"target\": \"third-party terms of agreement\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"applicable law\", \"target\": \"applicable law\", \"type\": \"implied_by_law\"}]}",
+ "done_reason": "stop"
+}

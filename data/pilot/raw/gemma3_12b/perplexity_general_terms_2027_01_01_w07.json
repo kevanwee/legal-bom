@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 7,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "f03edd15e5c7eba4ada75158022554b991e60892798221c6226aa2b789850b61",
+ "response": "{\"relations\": [{\"evidence_quote\": \"THE LAWS OF CERTAIN JURISDICTIONS, INCLUDING THE STATE OF NEW JERSEY, DO NOT ALLOW LIMITATIONS ON IMPLIED WARRANTIES OR THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES AS SET FORTH IN SECTION 8.2 BELOW. IF THESE LAWS APPLY TO YOU, SOME OR ALL OF THE ABOVE DISCLAIMERS, EXCLUSIONS, OR LIMITATIONS MAY NOT APPLY TO YOU, AND YOU MAY HAVE ADDITIONAL RIGHTS.\", \"target\": \"THE LAWS\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Notwithstanding anything else in these Terms, nothing in these Terms excludes or limits liability for the Company Entities’ fraud, gross negligence or willful misconduct, or any liability or consumer rights that cannot lawfully be excluded or limited.\", \"target\": \"consumer rights\", \"type\": \"implied_by_law\"}]}",
+ "done_reason": "stop"
+}

@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "76e38c9ad012dde246137ad76daf63014ccf8ba9af7f647605620d3ae52f7496",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"You must comply with applicable third-party terms of agreement when using the App.\",\n    \"target\": \"applicable third-party terms of agreement\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"The Company’s name, trademarks, logo and all related names, logos, product and service names, designs and slogans are trademarks of the Company or its affiliates or licensors.\",\n    \"target\": \"The Company’s trademarks\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"All Feedback becomes the sole and exclusive property of the Company, and the Company may use and disclose Feedback in any manner and for any purpose whatsoever without further notice or compensation to you and without retention by you of any proprietary or other right or claim.\",\n    \"target\": \"Feedback\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"You agree that these rights and licenses are royalty free, transferable, sub-licensable, worldwide and irrevocable (for so long as Your Content is stored with us), and include a right for us to make Your Content available to, and pass these rights along to, others with whom we have contractual relationships related to the provision of the Services, solely for the purpose of providing such Services, and to otherwise permit access to or disclose Your Content to third parties if we determine such access is necessary to comply with our legal obligations.\",\n    \"target\": \"Your Content\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

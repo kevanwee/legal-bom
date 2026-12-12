@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "shopify_terms_of_service",
+ "window": 5,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "bdc2b9445fd8c4d32fadd38efa011e91109f58f2047fdbe902b0fa4e0541bbd1",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the documents it incorporates by reference (including the AUP)\", \"target\": \"Acceptable Use Policy (AUP)\", \"type\": \"incorporates\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 9,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "62d5beda798a965240c192adef350c849764e7bc96e6b199ffc3b7187a24d00f",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"The Minister may make regulations for the carrying out of this Part\",\n    \"target\": \"this Part\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"The Controller may, by written notice, direct any designated person ... if they are necessary to ensure compliance with this Part\",\n    \"target\": \"this Part\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"The Controller or an authorised officer may investigate the activities ... in relation to their compliance with this Part\",\n    \"target\": \"this Part\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

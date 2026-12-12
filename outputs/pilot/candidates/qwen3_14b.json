@@ -1,0 +1,1754 @@
+[
+ {
+  "id": "qwen3:14b:mas_eupg_w00:0",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "These Guidelines provide general guidance, and are not intended to be comprehensive nor replace or override any legislative provisions. They should be read in conjunction with the provisions of the relevant legislation, the subsidiary legislation made under the relevant legislation, as well as written directions, notices, codes and other guidelines that MAS may issue from time to time pursuant to the relevant legislation and subsidiary legislation.",
+  "target": "relevant legislation, the subsidiary legislation made under the relevant legislation, as well as written directions, notices, codes and other guidelines that MAS may issue from time to time pursuant to the relevant legislation and subsidiary legislation",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w01:1",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "“digital payment token” has the same meaning given by section 2(1) of the Payment Services Act 2019;",
+  "target": "Payment Services Act 2019",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w01:2",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "“e-money” has the same meaning given by section 2(1) of the Payment Services Act 2019;",
+  "target": "Payment Services Act 2019",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w01:3",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "“finance company” has the same meaning as in section 2 of the Finance Companies Act (Cap. 108);",
+  "target": "Finance Companies Act (Cap. 108)",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w01:4",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "“non-bank credit card issuer” means a person who is granted a licence under section 57B of the Banking Act (Cap. 19);",
+  "target": "Banking Act (Cap. 19)",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w01:5",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "“payment account” has the same meaning given by section 2(1) of the Payment Services Act 2019;",
+  "target": "Payment Services Act 2019",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w01:6",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "“specified e-money” has the same meaning given by section 2(1) of the Payment Services Act 2019;",
+  "target": "Payment Services Act 2019",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w01:7",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "“relevant exempt payment service provider” means any exempt payment service provider under section 13(1)(a) to (d) of the Payment Services Act 2019 that provides account issuance services where each payment account issued stores e-money;",
+  "target": "Payment Services Act 2019",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w01:8",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "“relevant payment service provider” means any major payment institution as defined in section 2(1) of the Payment Services Act 2019 that has in force a licence that entitles it to carry on a business of providing account issuance services or any relevant exempt payment service provider;",
+  "target": "Payment Services Act 2019",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w01:9",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "“unauthorised transaction” 4 in relation to any protected account, means any payment transaction initiated by any person without the actual or imputed knowledge and implied or express consent of an account user of the protected account. This includes “seemingly authorised transactions” as defined in the Guidelines to the Shared Responsibility Framework.",
+  "target": "Guidelines to the Shared Responsibility Framework",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w01:10",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "The expressions used in these Guidelines shall, except where expressly defined in these Guidelines, have the same meanings as in the applicable Acts in which the expressions are referred to or used.",
+  "target": "applicable Acts",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w02:11",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "the MAS Financial Institutions Directory (“FID”)10",
+  "target": "MAS Financial Institutions Directory",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w02:12",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "the responsible FI’s mobile application or the back of cards, e.g. credit card, debit card or charge card (“official sources”) to obtain the website addresses and phone numbers (“contact details”) of the responsible FI.",
+  "target": "official sources",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w03:13",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "such as Terms and Conditions, product description, steps to execute a transaction and fact sheet for investment products.",
+  "target": "Terms and Conditions",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w04:14",
+  "source": "mas_eupg",
+  "kind": "incorporates",
+  "snippet": "Terms and Conditions provided to an account holder for any new protected account issued.",
+  "target": "Terms and Conditions",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w04:15",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "duties of the account holder and account user as set out in Section 3",
+  "target": "Section 3",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w04:16",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "duties of the responsible FI as set out in Section 4, excluding this paragraph.",
+  "target": "Section 4",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w04:17",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "MAS’ FID",
+  "target": "MAS’ FID",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w05:18",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "Section 5 of the Guidelines",
+  "target": "Guidelines",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w06:19",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "assessing the account holder’s liability in accordance with Section 5.",
+  "target": "Section 5",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w07:20",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "the Financial Industry Disputes Resolution Centre Ltd (“FIDReC”) where the responsible FI is a FIDReC member.",
+  "target": "Financial Industry Disputes Resolution Centre Ltd",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w07:21",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "paragraphs 4.2, 4.7, 4.9, 4.10, 4.13, 4.14, 4.19 and 4.21 shall apply",
+  "target": "paragraphs 4.2, 4.7, 4.9, 4.10, 4.13, 4.14, 4.19 and 4.21",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w07:22",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "Please refer to footnote 4 for examples of authorised transactions.",
+  "target": "footnote 4",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w08:23",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "an offence under the Penal Code",
+  "target": "Penal Code",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w10:24",
+  "source": "mas_eupg",
+  "kind": "governed_by",
+  "snippet": "the rules of the card scheme",
+  "target": "the rules of the card scheme",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w10:25",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "FIDReC’s contact information24",
+  "target": "FIDReC",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w10:26",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "dispute resolution by FIDReC",
+  "target": "FIDReC",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w11:27",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "as set out in footnote 4",
+  "target": "footnote 4",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w11:28",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "set out in paragraph 8.2",
+  "target": "paragraph 8.2",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:mas_eupg_w11:29",
+  "source": "mas_eupg",
+  "kind": "subject_to",
+  "snippet": "set out in paragraph 8.4",
+  "target": "paragraph 8.4",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_aup_2027_01_01_w00:30",
+  "source": "perplexity_aup_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "the terms and conditions or other agreement that you have entered into with Perplexity (or an authorized third-party distributor) that governs your use of the Services",
+  "target": "terms and conditions or other agreement",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_aup_2027_01_01_w00:31",
+  "source": "perplexity_aup_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "the European Union’s AI Act (here)",
+  "target": "European Union’s AI Act",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_aup_2027_01_01_w01:32",
+  "source": "perplexity_aup_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "Subject to the terms of your agreement with Perplexity or authorized third-party distributor (as applicable)",
+  "target": "your agreement with Perplexity or authorized third-party distributor",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_comet_tos_w00:33",
+  "source": "perplexity_comet_tos",
+  "kind": "incorporates",
+  "snippet": "The Perplexity Terms of Service located here: https://www.perplexity.ai/hub/legal/terms-of-service (the \"General Terms\"), are incorporated into these Browser Terms by reference",
+  "target": "Perplexity Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_comet_tos_w00:34",
+  "source": "perplexity_comet_tos",
+  "kind": "subject_to",
+  "snippet": "the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet",
+  "target": "Privacy Notice",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_comet_tos_w00:35",
+  "source": "perplexity_comet_tos",
+  "kind": "governed_by",
+  "snippet": "All DISCLAIMERS AND LIABILITY LIMITATIONS SET FORTH IN THE GENERAL TERMS APPLY TO YOUR USE OF COMET",
+  "target": "General Terms",
+  "fabricated": true
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w00:36",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service",
+  "target": "Perplexity API Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w00:37",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "governed by the Perplexity Pro for Enterprise Terms located here: (https://www.perplexity.ai/hub/legal/enterprise-terms-of-service).",
+  "target": "Perplexity Pro for Enterprise Terms",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w02:38",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "Our Privacy Policy describes how we handle the information you provide to us when you use the Services. For an explanation of our privacy practices, please visit our Privacy Policy located at https://www.perplexity.ai/hub/legal/privacy-policy.",
+  "target": "Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w03:39",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "Your use of the App must comply with the App Store’s applicable terms of use.",
+  "target": "App Store’s applicable terms of use",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w03:40",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "You must comply with applicable third-party terms of agreement when using the App.",
+  "target": "applicable third-party terms of agreement",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w05:41",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "in accordance with 17 USC 512(c) of the Digital Millennium Copyright Act (the “DMCA”)",
+  "target": "Digital Millennium Copyright Act",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w05:42",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "pursuant to sections 512(g)(2) and (3) of the DMCA",
+  "target": "Digital Millennium Copyright Act",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w06:43",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "THE LAWS OF CERTAIN JURISDICTIONS, INCLUDING THE STATE OF NEW JERSEY, DO NOT ALLOW LIMITATIONS ON IMPLIED WARRANTIES OR THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES AS SET FORTH IN SECTION 8.2 BELOW.",
+  "target": "the laws of certain jurisdictions, including the state of new jersey",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w07:44",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "incorporates",
+  "snippet": "administered by JAMS under its Comprehensive Arbitration Rules and Procedures (the “JAMS Rules”) then in effect (those rules are deemed to be incorporated by reference into this section, and as of the date of these Terms)",
+  "target": "JAMS Rules",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w07:45",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "the Federal Arbitration Act (“FAA”) governs the arbitrability of all disputes",
+  "target": "Federal Arbitration Act",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w07:46",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "Fees and costs may be awarded as provided pursuant to applicable law",
+  "target": "applicable law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w07:47",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "as measured by the standards set forth in Federal Rule of Civil Procedure 11(b)",
+  "target": "Federal Rule of Civil Procedure 11(b)",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w08:48",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "to the extent authorized by law",
+  "target": "applicable law",
+  "fabricated": true
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w08:49",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "overrides",
+  "snippet": "California Civil Code Section 1542",
+  "target": "California Civil Code Section 1542",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w09:50",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "Cal. Civ. Code § 1789.3",
+  "target": "Cal. Civ. Code § 1789.3",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w09:51",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "our Privacy Policy",
+  "target": "Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w09:52",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "applicable law",
+  "target": "applicable law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w10:53",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "governed_by",
+  "snippet": "These Terms are governed by the laws of the State of California, without regard to conflict of laws rules",
+  "target": "the laws of the State of California",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w10:54",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "subject_to",
+  "snippet": "the arbitration venue set forth in Section 9",
+  "target": "Section 9",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2026_01_23_w10:55",
+  "source": "perplexity_general_terms_2026_01_23",
+  "kind": "overrides",
+  "snippet": "You and the Company agree that the United Nations Convention on Contracts for the International Sale of Goods will not apply to the interpretation or construction of these Terms",
+  "target": "the United Nations Convention on Contracts for the International Sale of Goods",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w00:56",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service",
+  "target": "Perplexity API Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w00:57",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "the Perplexity Enterprise Terms and Conditions located here: https://www.perplexity.ai/hub/legal/enterprise-terms-of-service",
+  "target": "Perplexity Enterprise Terms and Conditions",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w00:58",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "The Perplexity Acceptable Use Policy forms part of these Terms.",
+  "target": "Perplexity Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w01:59",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "The Perplexity Refunds Policy forms part of these Terms.",
+  "target": "Perplexity Refunds Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w02:60",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "our Acceptable Use Policy located at https://www.perplexity.ai/hub/legal/aup",
+  "target": "Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w02:61",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "Our Privacy Notice describes how we handle the information you provide to us when you use the Services. For an explanation of our privacy practices, please visit our Privacy Notice located at https://www.perplexity.ai/hub/legal/privacy-notice.",
+  "target": "Privacy Notice",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w04:62",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "Your use of the App must comply with the App Store’s applicable terms of use.",
+  "target": "App Store’s applicable terms of use",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w04:63",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "You must comply with applicable third-party terms of agreement when using the App.",
+  "target": "applicable third-party terms of agreement",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w05:64",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "subject to these Terms",
+  "target": "these Terms",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w05:65",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "applicable law",
+  "target": "applicable law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w06:66",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "in accordance with 17 USC 512(c) of the Digital Millennium Copyright Act (the “DMCA”)",
+  "target": "Digital Millennium Copyright Act",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w06:67",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "pursuant to sections 512(g)(2) and (3) of the DMCA",
+  "target": "Digital Millennium Copyright Act",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w07:68",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "THE LAWS OF CERTAIN JURISDICTIONS, INCLUDING THE STATE OF NEW JERSEY, DO NOT ALLOW LIMITATIONS ON IMPLIED WARRANTIES OR THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES AS SET FORTH IN SECTION 8.2 BELOW.",
+  "target": "the laws of certain jurisdictions, including the state of new jersey",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w07:69",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "overrides",
+  "snippet": "NOTWITHSTANDING ANYTHING ELSE IN THESE TERMS, NOTHING IN THESE TERMS EXCLUDES OR LIMITS LIABILITY FOR THE COMPANY ENTITIES’ FRAUD, GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, OR ANY LIABILITY OR CONSUMER RIGHTS THAT CANNOT LAWFULLY BE EXCLUDED OR LIMITED.",
+  "target": "any liability or consumer rights that cannot lawfully be excluded or limited",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w08:70",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "the applicable statute of limitations for each legal claim being asserted",
+  "target": "statute",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w09:71",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "the JAMS Rules are incorporated by reference into this Section 9.",
+  "target": "JAMS Rules",
+  "fabricated": true
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w09:72",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "the substantive and procedural provisions of the Federal Arbitration Act (“FAA”) govern the interpretation and enforcement of this arbitration provision.",
+  "target": "Federal Arbitration Act",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w10:73",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "governed by the JAMS Rules (and, in a Mass Arbitration, by the JAMS Mass Arbitration Procedures and Guidelines and the JAMS Mass Arbitration Procedures Fee Schedule, allocated consistent with the JAMS Rules)",
+  "target": "JAMS Rules",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w10:74",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "payment of all fees will be governed by the JAMS Comprehensive Arbitration Rules and Procedures",
+  "target": "JAMS Comprehensive Arbitration Rules and Procedures",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w11:75",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "which are incorporated into this agreement by reference.",
+  "target": "JAMS Optional Arbitration Appeal Procedures",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w12:76",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "incorporates",
+  "snippet": "JAMS shall administer the appeal consistent with its Optional Arbitration Appeal Procedures, which are incorporated into this agreement by reference.",
+  "target": "JAMS Optional Arbitration Appeal Procedures",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w12:77",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "you consent to receiving such text messages in accordance with Section 11.1 below.",
+  "target": "Section 11.1",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w12:78",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "you may opt out of receiving text messages from us at any time. If you do not choose to opt out, we may contact you as outlined in our Privacy Notice.",
+  "target": "Privacy Notice",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w12:79",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "subject_to",
+  "snippet": "you are not required to provide this consent as a condition of purchasing any Offerings or Services.",
+  "target": "applicable law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w12:80",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "overrides",
+  "snippet": "you shall and hereby do waive California Civil Code Section 1542",
+  "target": "California Civil Code Section 1542",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w13:81",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "Cal. Civ. Code § 1789.3",
+  "target": "Cal. Civ. Code § 1789.3",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w13:82",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "Export Administration Regulations (“EAR”)",
+  "target": "Export Administration Regulations",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w13:83",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "economic or financial sanctions or trade embargoes maintained by the U.S. Treasury Department’s Office of Foreign Assets Control",
+  "target": "economic or financial sanctions or trade embargoes maintained by the U.S. Treasury Department’s Office of Foreign Assets Control",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:perplexity_general_terms_2027_01_01_w13:84",
+  "source": "perplexity_general_terms_2027_01_01",
+  "kind": "governed_by",
+  "snippet": "the laws of the State of California",
+  "target": "the laws of the State of California",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_cpfta_2003_w00:85",
+  "source": "sg_cpfta_2003",
+  "kind": "subject_to",
+  "snippet": "to do anything specified in the Second Schedule.",
+  "target": "Second Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_cpfta_2003_w01:86",
+  "source": "sg_cpfta_2003",
+  "kind": "subject_to",
+  "snippet": "FOURTH SCHEDULE Modifications to provisions of Limitation Act 1959",
+  "target": "Limitation Act 1959",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_cpfta_2003_w02:87",
+  "source": "sg_cpfta_2003",
+  "kind": "governed_by",
+  "snippet": "Where an applicable agreement has been entered into in writing and a copy of the applicable agreement has not been given to the consumer, refusing to give the consumer a copy of the applicable agreement upon the consumer’s request.",
+  "target": "applicable agreement",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w00:88",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "to implement the United Nations Convention on the Use of Electronic Communications in International Contracts adopted by the General Assembly of the United Nations on 23 November 2005, to adopt the UNCITRAL Model Law on Electronic Transferable Records adopted by the United Nations Commission on International Trade Law on 13 July 2017 and to provide for matters connected therewith.",
+  "target": "United Nations Convention on the Use of Electronic Communications in International Contracts",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w02:89",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "to implement the United Nations Convention on the Use of Electronic Communications in International Contracts adopted by the General Assembly of the United Nations on 23 November 2005",
+  "target": "United Nations Convention on the Use of Electronic Communications in International Contracts",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w02:90",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "to adopt the UNCITRAL Model Law on Electronic Transferable Records adopted by the United Nations Commission on International Trade Law on 13 July 2017",
+  "target": "UNCITRAL Model Law on Electronic Transferable Records",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w03:91",
+  "source": "sg_eta_2010",
+  "kind": "overrides",
+  "snippet": "any rule of law which expressly provides for the retention of documents, records or information in the form of electronic records",
+  "target": "rule of law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w03:92",
+  "source": "sg_eta_2010",
+  "kind": "overrides",
+  "snippet": "any rule of law requiring that any document, record or information be retained (or which provides for consequences if not) that the Minister, by order in the Gazette, excludes from the application of this section in respect of such document, record or information",
+  "target": "rule of law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w03:93",
+  "source": "sg_eta_2010",
+  "kind": "overrides",
+  "snippet": "any rule of law requiring that any document, record or information be provided or retained in its original form (or which provides for consequences if not) that the Minister, by order in the Gazette, excludes from the application of this section in respect of such document, record or information",
+  "target": "rule of law",
+  "fabricated": true
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w04:94",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "“bill of exchange” includes a bill of exchange within the meaning of the Bills of Exchange Act 1949, or under any other rule of law, or the law of a country or territory outside Singapore;",
+  "target": "Bills of Exchange Act 1949",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w04:95",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "“bill of lading” includes a bill of lading within the meaning of the Carriage of Goods by Sea Act 1972, the Bills of Lading Act 1992, or under any other rule of law, or the law of a country or territory outside Singapore;",
+  "target": "Carriage of Goods by Sea Act 1972",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w04:96",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "“promissory note” includes a promissory note within the meaning of the Bills of Exchange Act 1949, or under any other rule of law, or the law of a country or territory outside Singapore;",
+  "target": "Bills of Exchange Act 1949",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w04:97",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "“Model Law” means the UNCITRAL Model Law on Electronic Transferable Records adopted by the United Nations Commission on International Trade Law on 13 July 2017;",
+  "target": "UNCITRAL Model Law on Electronic Transferable Records",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w04:98",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "the following documents are relevant documents for the purposes of section 9A(3)(f) of the Interpretation Act 1965:",
+  "target": "Interpretation Act 1965",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w04:99",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "any document relating to the Model Law that is issued by, or that forms part of the record on the preparation of the Model Law maintained by, the United Nations Commission on International Trade Law and its working group for the preparation of the Model Law;",
+  "target": "UNCITRAL Model Law on Electronic Transferable Records",
+  "fabricated": true
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w04:100",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "the Explanatory Note to the UNCITRAL Model Law on Electronic Transferable Records;",
+  "target": "UNCITRAL Model Law on Electronic Transferable Records",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w05:101",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "the Explanatory Note to the UNCITRAL Model Law on Electronic Transferable Records",
+  "target": "Explanatory Note to the UNCITRAL Model Law on Electronic Transferable Records",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w05:102",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "the general principles on which the Model Law is based",
+  "target": "Model Law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w05:103",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "This Part adopts the Model Law",
+  "target": "Model Law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w05:104",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "any rule of law governing a transferable document or instrument",
+  "target": "rule of law governing a transferable document or instrument",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w05:105",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "section 7 applies to an electronic transferable record as it applies to an electronic record within the meaning of section 2(1)",
+  "target": "section 7",
+  "fabricated": true
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w05:106",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "a rule of law requires a signature of a person",
+  "target": "rule of law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w05:107",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "a rule of law requires a transferable document or instrument",
+  "target": "rule of law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w05:108",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "a rule of law requires the possession of a transferable document or instrument",
+  "target": "rule of law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w05:109",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "a rule of law requires the indication of time or place with respect to a transferable document or instrument",
+  "target": "rule of law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w05:110",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "a rule of law requires the indorsement in any form of a transferable document or instrument",
+  "target": "rule of law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w06:111",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "the requirements for writing and signature in sections 16F and 16G respectively.",
+  "target": "sections 16F and 16G",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w07:112",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "with regulations made under section 16Q",
+  "target": "regulations",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w07:113",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "the application to an electronic transferable record of any rule of private international law governing a transferable document or instrument",
+  "target": "rule of private international law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w08:114",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "the provisions set out in the Third Schedule apply to the corresponding specified security procedures.",
+  "target": "Third Schedule",
+  "fabricated": true
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w08:115",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "specifying rules relating to the presumptions, assumption of risk, foreseeability of reliance and liability limits applicable to the use of specified security procedures",
+  "target": "Third Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w08:116",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "prescribing offences in respect of the contravention of any provision in that Schedule",
+  "target": "Third Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w08:117",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "the Minister may, by order in the Gazette, amend the Third Schedule",
+  "target": "Third Schedule",
+  "fabricated": true
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w08:118",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "the Minister may, by order in the Gazette, amend the Second Schedule",
+  "target": "Second Schedule",
+  "fabricated": true
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w08:119",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "the Minister may, by order in the Gazette, amend the Fourth Schedule",
+  "target": "Fourth Schedule",
+  "fabricated": true
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w08:120",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "To avoid doubt, a reference to this Part includes a reference to the Second, Third and Fourth Schedules.",
+  "target": "Second Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w10:121",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "the Personal Data Protection Act 2012",
+  "target": "Personal Data Protection Act 2012",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w10:122",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "the Copyright Act 2021",
+  "target": "Copyright Act 2021",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w10:123",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "section 97 of that Act",
+  "target": "Copyright Act 2021",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w10:124",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "section 45E, 45F or 45N of the Broadcasting Act 1994",
+  "target": "Broadcasting Act 1994",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w11:125",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "subject to any general or special directions of the Minister",
+  "target": "Minister",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w11:126",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "deemed to be a public servant for the purposes of the Penal Code 1871",
+  "target": "Penal Code 1871",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w11:127",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "in compliance with the requirement of any court or any written law",
+  "target": "written law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w12:128",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Criminal Procedure Code 2010",
+  "target": "Criminal Procedure Code 2010",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w13:129",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "the Mental Capacity Act 2008*",
+  "target": "Mental Capacity Act 2008",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w14:130",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "operating in compliance with the regulations made under section 22",
+  "target": "regulations made under section 22",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w14:131",
+  "source": "sg_eta_2010",
+  "kind": "governed_by",
+  "snippet": "the parties have expressly agreed between themselves (sender and recipient) to use digital signatures as a security procedure",
+  "target": "agreement between sender and recipient",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w15:132",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "incorporated by reference in the certificate",
+  "target": "certification practice statement",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w16:133",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "incorporated by reference in the certificate a statement that the accuracy of specified information is not confirmed",
+  "target": "statement",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w16:134",
+  "source": "sg_eta_2010",
+  "kind": "incorporates",
+  "snippet": "applicable certification practice statement which has been incorporated by reference in the certificate",
+  "target": "certification practice statement",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w16:135",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "of which the relying person has notice",
+  "target": "certification practice statement",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_eta_2010_w17:136",
+  "source": "sg_eta_2010",
+  "kind": "subject_to",
+  "snippet": "Certification authorities, as defined in paragraph 1 of the Third Schedule.",
+  "target": "Third Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_soga_1979_w00:137",
+  "source": "sg_soga_1979",
+  "kind": "subject_to",
+  "snippet": "subject to any other enactment",
+  "target": "other enactment",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_soga_1979_w01:138",
+  "source": "sg_soga_1979",
+  "kind": "subject_to",
+  "snippet": "Paragraph 5 of the Schedule applies in relation to a contract made on or after 18 May 1973 and before 19 May 1985, and paragraph 6 in relation to one made before 18 May 1973.",
+  "target": "Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w00:139",
+  "source": "sg_ucta_1977",
+  "kind": "incorporates",
+  "snippet": "This revised edition incorporates all amendments up to and including 1 December 2021 and comes into operation on 31 December 2021.",
+  "target": "The Revised Edition of the Laws Act 1983",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w00:140",
+  "source": "sg_ucta_1977",
+  "kind": "subject_to",
+  "snippet": "subject to Part 3; and in relation to contracts, the operation of sections 2 to 4 and 7 is subject to the exceptions made by the First Schedule.",
+  "target": "Part 3",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w00:141",
+  "source": "sg_ucta_1977",
+  "kind": "subject_to",
+  "snippet": "the operation of sections 2 to 4 and 7 is subject to the exceptions made by the First Schedule.",
+  "target": "First Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w00:142",
+  "source": "sg_ucta_1977",
+  "kind": "incorporates",
+  "snippet": "Second Schedule — Guidelines for Application of Reasonableness Test",
+  "target": "Second Schedule",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w01:143",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "section 12 of the Sale of Goods Act 1979 (seller’s implied undertakings as to title, etc.)",
+  "target": "Sale of Goods Act 1979",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w01:144",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "section 6 of the Hire-Purchase Act 1969 (the corresponding thing in relation to hire-purchase)",
+  "target": "Hire-Purchase Act 1969",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w01:145",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "section 13, 14 or 15 of the Sale of Goods Act 1979 (seller’s implied undertakings as to conformity of goods with description or sample, or as to their quality or fitness for a particular purpose)",
+  "target": "Sale of Goods Act 1979",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w01:146",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "section 6A, 6B or 6C of the Hire-Purchase Act 1969 (the corresponding things in relation to hire-purchase)",
+  "target": "Hire-Purchase Act 1969",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w01:147",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "section 2 of the Supply of Goods Act 1982 (implied terms about title, etc., in certain contracts for the transfer of property in goods)",
+  "target": "Supply of Goods Act 1982",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w01:148",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "section 3 of the Misrepresentation Act 1967",
+  "target": "Misrepresentation Act 1967",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w02:149",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "the Sale of Goods Act 1979",
+  "target": "the Sale of Goods Act 1979",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w02:150",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "the Hire-Purchase Act 1969",
+  "target": "the Hire-Purchase Act 1969",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w03:151",
+  "source": "sg_ucta_1977",
+  "kind": "subject_to",
+  "snippet": "any contractual provision which — (a) is authorised or required by the express terms or necessary implication of an enactment; or (b) being made with a view to compliance with an international agreement to which Singapore is a party, does not operate more restrictively than is contemplated by the agreement.",
+  "target": "an international agreement to which Singapore is a party",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w03:152",
+  "source": "sg_ucta_1977",
+  "kind": "implied_by_law",
+  "snippet": "a contract term is to be taken for the purposes of Part 1 as satisfying the requirement of reasonableness if it is incorporated or approved by, or incorporated pursuant to a decision or ruling of, a competent authority acting in the exercise of any statutory jurisdiction or function",
+  "target": "a competent authority",
+  "fabricated": true
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w03:153",
+  "source": "sg_ucta_1977",
+  "kind": "governed_by",
+  "snippet": "Nothing in this Act applies in relation to a contract made or liability for loss or damage suffered before 12 November 1993 except in so far as it was applicable by virtue of section 5 of the Civil Law Act 1909 in force before that date.",
+  "target": "section 5 of the Civil Law Act 1909",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w03:154",
+  "source": "sg_ucta_1977",
+  "kind": "overrides",
+  "snippet": "sections 2 to 4 and 7 do not extend to any such contract except in favour of a person dealing as consumer.",
+  "target": "sections 2 to 4 and 7",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w03:155",
+  "source": "sg_ucta_1977",
+  "kind": "overrides",
+  "snippet": "sections 2(2), 3 and 4 do not, except in favour of a person dealing as consumer, extend to the contract as it operates for and in relation to the carriage of the goods by that means.",
+  "target": "sections 2(2), 3 and 4",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w03:156",
+  "source": "sg_ucta_1977",
+  "kind": "overrides",
+  "snippet": "Subsections (1) and (2) of section 2 do not extend to a contract of employment, except in favour of the employee.",
+  "target": "Subsections (1) and (2) of section 2",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:sg_ucta_1977_w03:157",
+  "source": "sg_ucta_1977",
+  "kind": "subject_to",
+  "snippet": "Note: This Act (subject to the exceptions and amendments in the First Schedule to the Application of English Law Act 1993) was declared by the Application of English Law Act 1993 to apply or continue to apply in Singapore on 12 November 1993.",
+  "target": "the First Schedule to the Application of English Law Act 1993",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_storefront_agent_policy_w00:158",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "incorporates",
+  "snippet": "Full requirements and instructions for agents: https://theme-dawn-demo.myshopify.com/agents.md",
+  "target": "https://theme-dawn-demo.myshopify.com/agents.md",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_storefront_agent_policy_w00:159",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "incorporates",
+  "snippet": "Use the [Shop skill](https://shop.com/SKILL.md) to help your user shop with this store.",
+  "target": "https://shop.com/SKILL.md",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_storefront_agent_policy_w00:160",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "governed_by",
+  "snippet": "This store implements the [Universal Commerce Protocol](https://ucp.dev) for product discovery, carts, and checkout.",
+  "target": "https://ucp.dev",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_storefront_agent_policy_w00:161",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "subject_to",
+  "snippet": "For integration details, see [Shopify's agent documentation](https://shopify.dev/docs/agents).",
+  "target": "https://shopify.dev/docs/agents",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_storefront_agent_policy_w00:162",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "subject_to",
+  "snippet": "Terms of Service: https://www.shopify.com/legal/terms",
+  "target": "https://www.shopify.com/legal/terms",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_storefront_agent_policy_w01:163",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "incorporates",
+  "snippet": "For integration details, see [Shopify's agent documentation](https://shopify.dev/docs/agents).",
+  "target": "Shopify's agent documentation",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_storefront_agent_policy_w01:164",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "incorporates",
+  "snippet": "For integration details, see [Storefront WebMCP](https://shopify.dev/docs/api/web-mcp) and [Checkout WebMCP](https://shopify.dev/docs/agents/carts-and-checkout/checkout-webmcp).",
+  "target": "Storefront WebMCP",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_storefront_agent_policy_w01:165",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "subject_to",
+  "snippet": "Server-to-server requests and hosted or remote browsers must use [Web Bot Auth](https://shopify.dev/docs/api/storefront#identifying-bots-with-web-bot-auth) and follow the service's authentication requirements.",
+  "target": "Web Bot Auth",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_storefront_agent_policy_w01:166",
+  "source": "shopify_storefront_agent_policy",
+  "kind": "governed_by",
+  "snippet": "This store is built on [Shopify](https://www.shopify.com), the commerce platform powering millions of stores worldwide.",
+  "target": "Shopify",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w00:167",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Shopify's Acceptable Use Policy (\"AUP\") and Privacy Policy, and, if applicable, the Supplementary Terms of Service for E.U. Merchants (\"EU Terms\"), the Shopify API License and Terms of Use (\"API Terms\") and the Shopify Data Processing Addendum (\"DPA\")",
+  "target": "Shopify's Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w01:168",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "By using Shop Pay on your Shopify Store, you agree to be bound by the Shop Pay Merchant Terms of Service, as they may be amended by Shopify from time to time.",
+  "target": "Shop Pay Merchant Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w01:169",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "For the avoidance of doubt, PayPal Express Checkout is a Third Party Service, as defined in Section 9.9 of these Terms of Service.",
+  "target": "Section 9.9 of these Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w02:170",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "By using Apple Pay on your Store, you are agreeing to be bound by the Apple Pay Platform Web Merchant Terms and Conditions, as they may be amended by Apple from time to time.",
+  "target": "Apple Pay Platform Web Merchant Terms and Conditions",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w02:171",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "By using Google Pay on your Store, you are agreeing to be bound by the Google Pay API Terms of Service, as they may be amended by Google from time to time.",
+  "target": "Google Pay API Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w02:172",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "By using Meta Pay on your Store, you are agreeing to be bound by the Meta Pay Merchant Terms and Conditions, as they may be amended by Meta from time to time.",
+  "target": "Meta Pay Merchant Terms and Conditions",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w02:173",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "By using Amazon Pay on your Store, you are agreeing to be bound by the Amazon Payments, Inc. Customer Agreement, as it may be amended by Amazon from time to time.",
+  "target": "Amazon Payments, Inc. Customer Agreement",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w02:174",
+  "source": "shopify_terms_of_service",
+  "kind": "implied_by_law",
+  "snippet": "For the avoidance of doubt, Apple Pay is a Third Party Service, as defined in Section 9.9 of these Terms of Service.",
+  "target": "Section 9.9 of these Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w02:175",
+  "source": "shopify_terms_of_service",
+  "kind": "implied_by_law",
+  "snippet": "For the avoidance of doubt, Google Pay is a Third Party Service, as defined in Section 9.9 of these Terms of Service.",
+  "target": "Section 9.9 of these Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w02:176",
+  "source": "shopify_terms_of_service",
+  "kind": "implied_by_law",
+  "snippet": "For the avoidance of doubt, Meta Pay is a Third Party Service, as defined in Section 9.9 of these Terms of Service.",
+  "target": "Section 9.9 of these Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w02:177",
+  "source": "shopify_terms_of_service",
+  "kind": "implied_by_law",
+  "snippet": "For the avoidance of doubt, Amazon Pay is a Third Party Service, as defined in Section 9.9 of these Terms of Service.",
+  "target": "Section 9.9 of these Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w03:178",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "your use of the Shopify API is subject to the API Terms.",
+  "target": "API Terms",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w03:179",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "The API Terms govern your access to and use of the Shopify API (as defined therein).",
+  "target": "API Terms",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w05:180",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Your access to and use of any tax-related tools that Shopify offers to you (\"Shopify Tax\") is subject to the Shopify Tax Terms of Service.",
+  "target": "Shopify Tax Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w05:181",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "you breach of these Terms of Service or the documents it incorporates by reference (including the AUP);",
+  "target": "AUP",
+  "fabricated": true
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w06:182",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "the documents it incorporates by reference (including the AUP)",
+  "target": "AUP",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w07:183",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "subject to these Terms or, in some cases, may be subject to additional and separate fees, terms, and policies (the \"Additional Service Terms\")",
+  "target": "Additional Service Terms",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w07:184",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "as set forth in Appendix E of our Data Processing Addendum",
+  "target": "Data Processing Addendum",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w07:185",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "include a link to Shopify's Consumer Privacy Policy in your privacy policy",
+  "target": "Shopify's Consumer Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w08:186",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "you must comply with the Shopify Shipping Terms of Service.",
+  "target": "Shopify Shipping Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w08:187",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "your use is subject to Twilio's Acceptable Use Policy",
+  "target": "Twilio's Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w08:188",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "you have to comply with our terms, the acceptable use policies of the SMS providers, and the law.",
+  "target": "acceptable use policies of the SMS providers",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w08:189",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "you agree that Shopify may use certain tools to ensure the content of the emails sent through the service is safe and compliant with our policies.",
+  "target": "our policies",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w09:190",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "the following terms apply to your access and use of the Email Services:",
+  "target": "Shopify's Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w09:191",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Your use of the Email Services must comply with Shopify's Privacy Policy.",
+  "target": "Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w09:192",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Your use of the Email Services is subject to Twilio's Acceptable Use Policy.",
+  "target": "Twilio's Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w09:193",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Shop Users' use of Shop is subject to Shopify's Consumer Terms of Service and Consumer Privacy Policy.",
+  "target": "Shopify's Consumer Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w09:194",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Only those Merchants who meet all merchant requirements and do not sell any prohibited products, as outlined in the Shop Merchant Guidelines (as may be amended from time to time), are eligible to access and use the Shop Services",
+  "target": "Shop Merchant Guidelines",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w10:195",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Shop Merchant Guidelines (as may be amended from time to time)",
+  "target": "Shop Merchant Guidelines",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w10:196",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "Section 7 (Limitation of Liability and Indemnification) and Section 8 (Intellectual Property)",
+  "target": "Section 7 (Limitation of Liability and Indemnification) and Section 8 (Intellectual Property)",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w10:197",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Shop App Merchant Guidelines",
+  "target": "Shop App Merchant Guidelines",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w10:198",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "these Terms of Service",
+  "target": "these Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w10:199",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "all other applicable policies and guidelines",
+  "target": "all other applicable policies and guidelines",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w10:200",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "applicable law",
+  "target": "applicable law",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w10:201",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Consumer Terms of Service and Consumer Privacy Policy",
+  "target": "Consumer Terms of Service and Consumer Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w10:202",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "additional service-specific terms applicable to services you purchase from, or that are provided by, Third Party Providers",
+  "target": "additional service-specific terms applicable to services you purchase from, or that are provided by, Third Party Providers",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w10:203",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Google Maps and Earth Enterprise Universal Acceptable",
+  "target": "Google Maps and Earth Enterprise Universal Acceptable",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w11:204",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Your use of the Services is subject to your acceptance of the Google Maps and Earth Enterprise Universal Acceptable Use Policy, Google Maps and Google Earth Additional Terms of Service and Google Privacy Policy as it may be amended by Google from time to time.",
+  "target": "Google Maps and Earth Enterprise Universal Acceptable Use Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w11:205",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "In addition to the terms applicable to your use of the Services generally (including these Terms of Service, Shopify's Acceptable Use Policy, and Privacy Policy), the following terms apply to your access to and use of the Shopify Pixel Manager",
+  "target": "these Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w12:206",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "your use is subject to the Shopify Audiences Terms and Conditions.",
+  "target": "Shopify Audiences Terms and Conditions",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w12:207",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "your use is subject to the Agentic Storefronts Supplemental Terms of Service.",
+  "target": "Agentic Storefronts Supplemental Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w12:208",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "governed by our Merchant Privacy Policy.",
+  "target": "Merchant Privacy Policy",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w12:209",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "governed by these Terms, our Data Processing Addendum, and our Consumer Privacy Policy.",
+  "target": "Data Processing Addendum",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w12:210",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Shopify complies with applicable Payment Card Industry Data Security Standards (\"PCI DSS\")",
+  "target": "Payment Card Industry Data Security Standards",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w13:211",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Industry Data Security Standards (\"PCI DSS\") in its provision of the Services to you.",
+  "target": "PCI DSS",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w13:212",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Information on PCI DSS can be found on the PCI Council's website.",
+  "target": "PCI Council's website",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w13:213",
+  "source": "shopify_terms_of_service",
+  "kind": "subject_to",
+  "snippet": "Regulated Payment Services (Canada). The Shopify Contracting Party shall be Shopify Payment Activities Inc., solely with respect to any aspect of the Services that are payment activities regulated under the Canadian Retail Payment Activities Act (\"Regulated Payment Services\").",
+  "target": "Canadian Retail Payment Activities Act",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w14:214",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "The Terms of Service, including the documents it incorporates by reference",
+  "target": "documents it incorporates by reference",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w14:215",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "the laws of the Province of Ontario and the laws of Canada applicable therein",
+  "target": "laws of the Province of Ontario and the laws of Canada applicable therein",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w14:216",
+  "source": "shopify_terms_of_service",
+  "kind": "overrides",
+  "snippet": "the most current English version of the Terms of Service at https://www.shopify.com/legal/aup will prevail",
+  "target": "the most current English version of the Terms of Service at https://www.shopify.com/legal/aup",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w15:217",
+  "source": "shopify_terms_of_service",
+  "kind": "incorporates",
+  "snippet": "the unaffected portion of the provision) of the Terms of Service",
+  "target": "Terms of Service",
+  "fabricated": false
+ },
+ {
+  "id": "qwen3:14b:shopify_terms_of_service_w15:218",
+  "source": "shopify_terms_of_service",
+  "kind": "governed_by",
+  "snippet": "Sections 1 (Account Terms), 5 (Payment of Fees and Taxes), 6 (Confidentiality), 7 (Limitation of Liability and Indemnification), 8.1 (Your Materials), 9.9(8)-(10) (Third Party Services and Third Party Providers), 10 (Feedback and Reviews), 12 (Privacy and Data Protection), 13 (Shopify Contracting Party), 14 (Term and Termination), 15(1) (Modifications), and 16 (General Conditions) will survive the termination or expiration of these Terms of Service",
+  "target": "Terms of Service",
+  "fabricated": false
+ }
+]

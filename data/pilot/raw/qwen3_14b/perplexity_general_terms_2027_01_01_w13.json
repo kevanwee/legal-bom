@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 13,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "b0e835f925f14932f7c4178ad0f767d0a2ee0a6be9d1a9460ba330206e95ed18",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Cal. Civ. Code § 1789.3\", \"target\": \"Cal. Civ. Code § 1789.3\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Export Administration Regulations (“EAR”)\", \"target\": \"Export Administration Regulations\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"economic or financial sanctions or trade embargoes maintained by the U.S. Treasury Department’s Office of Foreign Assets Control\", \"target\": \"economic or financial sanctions or trade embargoes maintained by the U.S. Treasury Department’s Office of Foreign Assets Control\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the laws of the State of California\", \"target\": \"the laws of the State of California\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

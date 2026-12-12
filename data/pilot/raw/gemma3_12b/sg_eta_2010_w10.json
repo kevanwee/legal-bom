@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_eta_2010",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "f4df2a3406feb52f023e821087609b88643d6141ca32123d2eb60d681633dee8",
+ "response": "{\"relations\": [{\"evidence_quote\": \"pursuant to any written law\", \"target\": \"written law\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"despite anything to the contrary in such written law\", \"target\": \"written law\", \"type\": \"overrides\"}, {\"evidence_quote\": \"despite anything to the contrary in any written law\", \"target\": \"written law\", \"type\": \"overrides\"}, {\"evidence_quote\": \"under the Personal Data Protection Act 2012\", \"target\": \"Personal Data Protection Act 2012\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"under the Copyright Act 2021 in respect of a rights infringement as defined by section 97 of that Act\", \"target\": \"Copyright Act 2021\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"under section 45E, 45F or 45N of the Broadcasting Act 1994\", \"target\": \"Broadcasting Act 1994\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

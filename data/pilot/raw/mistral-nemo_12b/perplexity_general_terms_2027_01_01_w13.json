@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 13,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "b0e835f925f14932f7c4178ad0f767d0a2ee0a6be9d1a9460ba330206e95ed18",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"in accordance with Cal. Civ. Code § 1789.3\",\n    \"target\": \"Cal. Civ. Code § 1789.3\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"You are responsible for and hereby agree to comply at your sole expense with all applicable United States, European Union, and United Kingdom export controls and sanctions laws and regulations including but not limited to, the Export Administration Regulations (“EAR”)\",\n    \"target\": \"Export Administration Regulations (“EAR”)\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"These Terms are governed by the laws of the State of California\",\n    \"target\": \"laws of the State of California\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"the United Nations Convention on Contracts for the International Sale of Goods will not apply to the interpretation or construction of these Terms\",\n    \"target\": \"United Nations Convention on Contracts for the International Sale of Goods\",\n    \"type\": \"implied_by_law\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

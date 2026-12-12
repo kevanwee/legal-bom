@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "shopify_terms_of_service",
+ "window": 14,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "ecc3995659e2ca653c40973bbdb2e7ab0a3504e39f21d8677e139fe57b756b29",
+ "response": "{\"relations\": [{\"evidence_quote\": \"The Terms of Service, including the documents it incorporates by reference, constitute the entire agreement between you and Shopify and govern your use of the Services and your Account, superseding any prior agreements between you and Shopify (including, but not limited to, any prior versions of the Terms of Service).\", \"target\": \"Terms of Service\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"including all terms and conditions and other documents it incorporates by reference\", \"target\": \"Terms of Service\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"The Terms of Service will be governed by and interpreted in accordance with the laws of the Province of Ontario and the laws of Canada applicable therein\", \"target\": \"laws of the Province of Ontario and the laws of Canada\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"The United Nations Convention on Contracts for the International Sale of Goods will not apply to these Terms of Service.\", \"target\": \"United Nations Convention on Contracts for the International Sale of Goods\", \"type\": \"overrides\"}, {\"evidence_quote\": \"the most current English version of the Terms of Service at https://www.shopify.com/legal/aup will prevail.\", \"target\": \"Shopify's Terms of Service\", \"type\": \"overrides\"}, {\"evidence_quote\": \"as required by applicable law.\", \"target\": \"applicable law\", \"type\": \"implied_by_law\"}]}",
+ "done_reason": "stop"
+}

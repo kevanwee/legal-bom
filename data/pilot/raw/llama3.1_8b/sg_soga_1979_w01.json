@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "sg_soga_1979",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "8ed513ab024f7f81a324d39cfe1c1fffc00746ff14f69519c24bb01aba39285f",
+ "response": "{\"relations\": [{\"evidence_quote\": \"An implied condition or warranty about quality or fitness for a particular purpose may be annexed to a contract of sale by usage.\", \"target\": \"usage\", \"type\": \"implied_by_law\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

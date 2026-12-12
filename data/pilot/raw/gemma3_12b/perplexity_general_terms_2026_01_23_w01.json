@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "3377d39215e5aba07f0bad763f1d101087998c5487f0dff5ecd2e70ebdbe6c78",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Except as otherwise provided in these Terms or in any country-specific billing and consumer information pages\", \"target\": \"country-specific billing and consumer information pages\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"All fees and charges are payable in accordance with payment terms in effect at the time the fee or the charge becomes payable.\", \"target\": \"payment terms\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"You agree that Promotional Codes: (e) may only be used pursuant to the specific terms that the Company establishes for such Promotional Code\", \"target\": \"specific terms\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

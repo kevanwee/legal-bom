@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "6bb7c8c3ea00ae2a9b18684faead3b95b89d18f761677bec7e72d17b017df884",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Payment of all filing, administration, and arbitrator costs and expenses will be governed by the JAMS Rules (and, in a Mass Arbitration, by the JAMS Mass Arbitration Procedures and Guidelines and the JAMS Mass Arbitration Procedures Fee Schedule, allocated consistent with the JAMS Rules)\", \"target\": \"JAMS Rules\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Fees and costs may be awarded as provided pursuant to applicable law\", \"target\": \"applicable law\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"In addition, if the arbitrator finds that either the substance of a Claim or the relief sought in the demand is frivolous or brought for an improper purpose (as measured by the standards set forth in Federal Rule of Civil Procedure 11(b))\", \"target\": \"Federal Rule of Civil Procedure 11(b)\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the arbitrator may award the prevailing party its reasonable attorneys’ fees incurred in responding to such Claim, to the same extent a court could award them as a sanction under Federal Rule of Civil Procedure 11(c)\", \"target\": \"Federal Rule of Civil Procedure 11(c)\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Each Demand for Arbitration in a Mass Arbitration must satisfy the filing requirements of the JAMS Mass Arbitration Procedures\", \"target\": \"JAMS Mass Arbitration Procedures\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"You and the Company agree that this Section 9.8 is their written agreement to apply the JAMS Mass Arbitration Procedures under Procedure 1(a) of those Procedures, and that the number stated in this subsection is the number of Demands specified in the parties’ agreement under Procedure 1(c) of those Procedures\", \"target\": \"JAMS Mass Arbitration Procedures\", \"type\": \"incorporates\"}]}",
+ "done_reason": "stop"
+}

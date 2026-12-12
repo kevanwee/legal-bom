@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_eta_2010",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "92cd51d0a47e3bf1c19d4f21983584206336251e6368b9f0735e1b54904d1fb7",
+ "response": "{\"relations\": [{\"evidence_quote\": \"includes a bill of exchange within the meaning of the Bills of Exchange Act 1949\", \"target\": \"Bills of Exchange Act 1949\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"or under any other rule of law\", \"target\": \"rule of law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"includes a bill of lading within the meaning of the Carriage of Goods by Sea Act 1972\", \"target\": \"Carriage of Goods by Sea Act 1972\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the Bills of Lading Act 1992\", \"target\": \"Bills of Lading Act 1992\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"or under any other rule of law\", \"target\": \"rule of law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"“Model Law” means the UNCITRAL Model Law on Electronic Transferable Records adopted by the United Nations Commission on International Trade Law on 13 July 2017\", \"target\": \"UNCITRAL Model Law on Electronic Transferable Records\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"includes a promissory note within the meaning of the Bills of Exchange Act 1949\", \"target\": \"Bills of Exchange Act 1949\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"or under any other rule of law\", \"target\": \"rule of law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the following documents are relevant documents for the purposes of section 9A(3)(f) of the Interpretation Act 1965\", \"target\": \"Interpretation Act 1965\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"regard is to be had to the international origin of the Model Law and the need to promote uniformity in its application\", \"target\": \"Model Law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"are to be settled in conformity with the general principles on which the Model Law is based\", \"target\": \"Model Law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"This Part adopts the Model Law in its application to an electronic transferable record in accordance with the provisions of this Part\", \"target\": \"Model Law\", \"type\": \"incorporates\"}]}",
+ "done_reason": "stop"
+}

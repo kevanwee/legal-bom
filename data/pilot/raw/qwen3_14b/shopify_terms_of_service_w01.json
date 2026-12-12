@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "shopify_terms_of_service",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "b07d150fa6ffe21f763a913e9edf873a266de6f0cff55ee07992450de8d23655",
+ "response": "{\"relations\": [{\"evidence_quote\": \"By using Shop Pay on your Shopify Store, you agree to be bound by the Shop Pay Merchant Terms of Service, as they may be amended by Shopify from time to time.\", \"target\": \"Shop Pay Merchant Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"For the avoidance of doubt, PayPal Express Checkout is a Third Party Service, as defined in Section 9.9 of these Terms of Service.\", \"target\": \"Section 9.9 of these Terms of Service\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_cpfta_2003",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "4700cf93efc1e71d4460f86d547bf241d4f502fb1d85c50443b09be853c0d28d",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"Consumer Protection (Fair Trading) Act 2003\",\n    \"target\": \"Act 27 of 2003\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Amended by Act 15 of 2008\",\n    \"target\": \"Act 15 of 2008\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Amended by Act 7 of 2012\",\n    \"target\": \"Act 7 of 2012\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Amended by Act 5 of 2014\",\n    \"target\": \"Act 5 of 2014\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Amended by Act 10 of 2018\",\n    \"target\": \"Act 10 of 2018\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Amended by Act 33 of 2018\",\n    \"target\": \"Act 33 of 2018\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Amended by Act 40 of 2019\",\n    \"target\": \"Act 40 of 2019\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Amended by Act 31 of 2022\",\n    \"target\": \"Act 31 of 2022\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Amended by Act 5 of 2025\",\n    \"target\": \"Act 5 of 2025\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

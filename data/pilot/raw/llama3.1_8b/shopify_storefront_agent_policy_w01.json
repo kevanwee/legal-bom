@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "shopify_storefront_agent_policy",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "2c73a28da86b081bf3aa96d3628a513937bee378b1db6727617ab1737c76ef8f",
+ "response": "{\"relations\": [\n{\"evidence_quote\": \"For integration details, see [Shopify's agent documentation](https://shopify.dev/docs/agents).\", \"target\": \"Shopify's agent documentation\", \"type\": \"subject_to\"},\n{\"evidence_quote\": \"For integration details, see [Storefront WebMCP](https://shopify.dev/docs/api/web-mcp) and [Checkout WebMCP](https://shopify.dev/docs/agents/carts-and-checkout/checkout-webmcp).\", \"target\": \"Storefront WebMCP\", \"type\": \"subject_to\"},\n{\"evidence_quote\": \"For integration details, see [Storefront WebMCP](https://shopify.dev/docs/api/web-mcp) and [Checkout WebMCP](https://shopify.dev/docs/agents/carts-and-checkout/checkout-webmcp).\", \"target\": \"Checkout WebMCP\", \"type\": \"subject_to\"},\n{\"evidence_quote\": \"This helps the store recognize agent traffic and apply appropriate access and rate limits.\", \"target\": \"Web Bot Auth\", \"type\": \"subject_to\"},\n{\"evidence_quote\": \"For integration details, see [Shopify's agent documentation](https://shopify.dev/docs/agents).\", \"target\": \"Shopify's agent documentation\", \"type\": \"subject_to\"},\n{\"evidence_quote\": \"Shopify stores support UCP natively, enabling seamless agent-driven commerce.\", \"target\": \"Shopify\", \"type\": \"subject_to\"},\n{\"evidence_quote\": \"Shopify developer platform: https://shopify.dev\", \"target\": \"Shopify developer platform\", \"type\": \"subject_to\"},\n{\"evidence_quote\": \"Shop developer platform: https://shop.dev\", \"target\": \"Shop developer platform\", \"type\": \"subject_to\"},\n{\"evidence_quote\": \"Agent discovery: this document (`/agents.md`) is the canonical agent-facing description of the store.\", \"target\": \"/agents.md\", \"type\": \"subject_to\"}\n]}",
+ "done_reason": "stop",
+ "error": null
+}

@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 14,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "0aef11533ec58c32dea9e205994d252caa146340c0ba6a06aed8e4e12e6d7f09",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"In the application of this Act to certificates issued by the Controller and digital signatures verified by reference to those certificates, the Controller is deemed to be an accredited certification authority.\",\n    \"target\": \"Electronic Transactions Act 2010\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

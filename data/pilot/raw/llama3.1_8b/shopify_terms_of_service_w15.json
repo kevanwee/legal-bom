@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "shopify_terms_of_service",
+ "window": 15,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "cb4154eeaf3b053699acfe97d16f22a9ecd38fa5a033fffbfbcd68423383e5fe",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the Terms of Service will be construed as if such invalid, illegal or unenforceable provision, or portion of the provision, had never been contained within the Terms of Service.\", \"target\": \"the Terms of Service\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

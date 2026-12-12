@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 13,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "b0e835f925f14932f7c4178ad0f767d0a2ee0a6be9d1a9460ba330206e95ed18",
+ "response": "{\"relations\": [{\"evidence_quote\": \"These Terms and the licenses granted hereunder may be assigned by the Company but may not be assigned by you without the prior express written consent of the Company.\", \"target\": \"these Terms\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"These Terms are governed by the laws of the State of California, without regard to conflict of laws rules,\", \"target\": \"the laws of the State of California\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"You and the Company agree that the United Nations Convention on Contracts for the International Sale of Goods will not apply to the interpretation or construction of these Terms.\", \"target\": \"the United Nations Convention on Contracts for the International Sale of Goods\", \"type\": \"overrides\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

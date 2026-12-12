@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_ucta_1977",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "a6ff90cd05ee172cddb62fc46e6473953ffdab040b0895905d39a951bcfadc16",
+ "response": "{\"relations\": [{\"evidence_quote\": \"under this or any other Act\", \"target\": \"any other Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"governed by the law of sale of goods or hire-purchase\", \"target\": \"law of sale of goods\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"governed by the law of sale of goods or hire-purchase\", \"target\": \"Hire-Purchase Act 1969\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"has the same meaning as in the Sale of Goods Act 1979\", \"target\": \"Sale of Goods Act 1979\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"has the same meaning as in the Hire-Purchase Act 1969\", \"target\": \"Hire-Purchase Act 1969\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"by reference to a contract term\", \"target\": \"contract term\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"the law of Singapore\", \"target\": \"law of Singapore\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"sections 2 to 7 do not operate as part of the proper law\", \"target\": \"sections 2 to 7\", \"type\": \"overrides\"}, {\"evidence_quote\": \"by reference to a term of the contract so prescribed\", \"target\": \"contract\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

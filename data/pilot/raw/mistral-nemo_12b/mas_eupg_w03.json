@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "mas_eupg",
+ "window": 3,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "665f6eca9a8de0033eba1ddbf075c93017848330e57a1194d560c11fa2174e5f",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"as set out in paragraph 4.14\",\n    \"target\": \"paragraph 4.14\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

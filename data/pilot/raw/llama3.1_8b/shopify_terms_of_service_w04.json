@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "shopify_terms_of_service",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "962a4d100db500f8cd10b009f26e2d3bc8af2cdfa68a9a8d0a44cb67689c17e8",
+ "response": "{\n\"relations\": [\n  {\n  \"evidence_quote\": \"You represent and warrant that you will comply with all applicable laws, rules, regulations, and rights of third parties in your use of any of the Service and your performance of obligations under the Terms of Service.\",\n  \"target\": \"applicable laws, rules, regulations, and rights of third parties\",\n  \"type\": \"subject_to\"\n  },\n  {\n  \"evidence_quote\": \"The API Terms govern your access to and use of the Shopify API (as defined therein).\",\n  \"target\": \"API Terms\",\n  \"type\": \"governed_by\"\n  },\n  {\n  \"evidence_quote\": \"All Fees are exclusive of applicable federal, provincial, state, local or other governmental sales, goods and services (including Goods and Sales Tax under the Goods and Services Tax Act, Chapter 117A of Singapore), harmonized or other taxes, fees or charges now in force or enacted in the future (\\\"Taxes\\\").\",\n  \"target\": \"Goods and Services Tax Act, Chapter 117A of Singapore\",\n  \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

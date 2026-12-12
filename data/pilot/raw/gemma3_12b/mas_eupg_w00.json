@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "mas_eupg",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "dd77336656f850ba47039f29413bfb73d4355dbfaeaf8ff6ea665a1637456684",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Debit cards in these Guidelines refer to the debit cards that the Code of Practice for Banks – Credit Cards in the Code of Consumer Banking Practice by the Association of Banks in Singapore applies to.\", \"target\": \"Code of Practice for Banks – Credit Cards in the Code of Consumer Banking Practice\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Holders of credit cards, charge cards and debit cards issued in Singapore currently benefit from liability apportionment in the ABS Code of Practice for Banks – Credit Cards,\", \"target\": \"ABS Code of Practice for Banks – Credit Cards\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"These Guidelines provide general guidance, and are not intended to be comprehensive nor replace or override any legislative provisions. They should be read in conjunction with the provisions of the relevant legislation, the subsidiary legislation made under the relevant legislation, as well as written directions, notices, codes and other guidelines that MAS may issue from time to time pursuant to the relevant legislation and subsidiary legislation.\", \"target\": \"relevant legislation\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"“bank” has the same meaning as in section 2(1) of the Banking Act (Cap. 19);\", \"target\": \"Banking Act (Cap. 19)\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"“digital payment token” has the same meaning given by section 2(1) of the Payment Services Act 2019;\", \"target\": \"Payment Services Act 2019\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"“e-money” has the same meaning given by section 2(1) of the Payment Services Act 2019;\", \"target\": \"Payment Services Act 2019\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"“finance company” has the same meaning as in section 2 of the Finance Companies Act (Cap. 108);\", \"target\": \"Finance Companies Act (Cap. 108)\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

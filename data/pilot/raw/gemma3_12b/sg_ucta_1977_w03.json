@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_ucta_1977",
+ "window": 3,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "a7540e151070a98f73562ff08a2be6fb36c873a596260b4282f387fe3778d708",
+ "response": "{\"relations\": [{\"evidence_quote\": \"by reference to a term of the contract so prescribed\", \"target\": \"contract\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"authorised or required by the express terms or necessary implication of an enactment\", \"target\": \"enactment\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"compliance with an international agreement\", \"target\": \"international agreement\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"incorporated or approved by, or incorporated pursuant to a decision or ruling of, a competent authority acting in the exercise of any statutory jurisdiction or function\", \"target\": \"statutory jurisdiction\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"means any legislation (including subsidiary legislation) of Singapore and any instrument having effect by virtue of such legislation\", \"target\": \"legislation\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"applicable by virtue of section 5 of the Civil Law Act 1909\", \"target\": \"Civil Law Act 1909\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"contract of insurance\", \"target\": \"contract\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"contract so far as it relates to the creation or transfer of an interest in land\", \"target\": \"contract\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"contract so far as it relates to the creation or transfer of a right or interest in any patent, trade mark, copyright, registered design, technical or commercial information or other intellectual property\", \"target\": \"contract\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"contract so far as it relates to the formation or dissolution of a company\", \"target\": \"contract\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"contract so far as it relates to the creation or transfer of securities or of any right or interest in securities\", \"target\": \"contract\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"subject to this, sections 2 to 4 and 7 do not extend to any such contract except in favour of a person dealing as consumer\", \"target\": \"sections 2 to 4 and 7\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"contract of employment, except in favour of the employee\", \"target\": \"contract\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"sections 6(3) and 7(3) and (4)\", \"target\": \"sections\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"This Act (subject to the exceptions and amendments in the First Schedule to the Application of English Law Act 1993) was declared by the Application of English Law Act 1993 to apply or continue to apply in Singapore\", \"target\": \"Application of English Law Act 1993\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

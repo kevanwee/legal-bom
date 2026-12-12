@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "shopify_terms_of_service",
+ "window": 15,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "cb4154eeaf3b053699acfe97d16f22a9ecd38fa5a033fffbfbcd68423383e5fe",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the unaffected portion of the provision) of the Terms of Service\", \"target\": \"Terms of Service\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"Sections 1 (Account Terms), 5 (Payment of Fees and Taxes), 6 (Confidentiality), 7 (Limitation of Liability and Indemnification), 8.1 (Your Materials), 9.9(8)-(10) (Third Party Services and Third Party Providers), 10 (Feedback and Reviews), 12 (Privacy and Data Protection), 13 (Shopify Contracting Party), 14 (Term and Termination), 15(1) (Modifications), and 16 (General Conditions) will survive the termination or expiration of these Terms of Service\", \"target\": \"Terms of Service\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

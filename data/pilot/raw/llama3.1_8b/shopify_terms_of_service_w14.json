@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "shopify_terms_of_service",
+ "window": 14,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "ecc3995659e2ca653c40973bbdb2e7ab0a3504e39f21d8677e139fe57b756b29",
+ "response": "{\n\"relations\": [\n  {\"evidence_quote\": \"the documents it incorporates by reference\", \"target\": \"documents\", \"type\": \"incorporates\"},\n  {\"evidence_quote\": \"the laws of the Province of Ontario and the laws of Canada applicable therein\", \"target\": \"laws of the Province of Ontario and the laws of Canada applicable therein\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"the United Nations Convention on Contracts for the International Sale of Goods\", \"target\": \"the United Nations Convention on Contracts for the International Sale of Goods\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"applicable law\", \"target\": \"applicable law\", \"type\": \"governed_by\"}\n]\n}",
+ "done_reason": "stop",
+ "error": null
+}

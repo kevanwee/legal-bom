@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "sg_eta_2010",
+ "window": 14,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "0aef11533ec58c32dea9e205994d252caa146340c0ba6a06aed8e4e12e6d7f09",
+ "response": "{\"relations\": [{\"evidence_quote\": \"operating in compliance with the regulations made under section 22\", \"target\": \"regulations made under section 22\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"the parties have expressly agreed between themselves (sender and recipient) to use digital signatures as a security procedure\", \"target\": \"agreement between sender and recipient\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

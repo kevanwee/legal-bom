@@ -1,0 +1,16 @@
+{
+ "model": "gemma3:12b",
+ "component": "mas_eupg",
+ "window": 11,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "a37320ade0b690dbc14b476fd6cd978c6b620d2962ad76b0f01727f7f3aaba45",
+ "response": "{\"relations\": [{\"evidence_quote\": \"as set out in footnote 4\", \"target\": \"footnote 4\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"FIDReC\", \"target\": \"FIDReC\", \"type\": \"implied_by_law\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

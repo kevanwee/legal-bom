@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 11,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "514df0da41e2804cc850e28da934262024e361ce5a1f93f106920f3c0632de1e",
+ "response": "{\"relations\": [{\"evidence_quote\": \"pursuant to Section 9.3\", \"target\": \"Section 9.3\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"as set forth below\", \"target\": \"below\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"consistent with fairness to the parties\", \"target\": \"fairness\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"to the extent permitted by law\", \"target\": \"law\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"as provided in the JAMS Mass Arbitration Procedures\", \"target\": \"JAMS Mass Arbitration Procedures\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"under the JAMS Mass Arbitration Procedures Fee Schedule and allocated consistent with the JAMS Rules\", \"target\": \"JAMS Mass Arbitration Procedures Fee Schedule\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"consistent with the JAMS Rules\", \"target\": \"JAMS Rules\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"unless you and the Company agree otherwise, an arbitrator may hear more than one claimant’s Claims in a single hearing\", \"target\": \"arbitrator\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"If your Claim is part of a Mass Arbitration, any applicable statute of limitations for your Claim will be tolled from the date your Notice of Dispute is received until your Demand is administered by JAMS or the Process Administrator determines your Demand will not proceed as part of the Mass Arbitration\", \"target\": \"statute of limitations\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"consistent with its Optional Arbitration Appeal Procedures, which are incorporated into this agreement by reference\", \"target\": \"Optional Arbitration Appeal Procedures\", \"type\": \"incorporates\"}]}",
+ "done_reason": "stop"
+}

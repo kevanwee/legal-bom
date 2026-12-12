@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "sg_ucta_1977",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "500b0abed83e1d55c8741f878a7b9ba078d33a81ad6135b3cbfebad78f6fd80c",
+ "response": "{\"relations\": [{\"evidence_quote\": \"section 12 of the Sale of Goods Act 1979 (seller’s implied undertakings as to title, etc.)\", \"target\": \"Sale of Goods Act 1979\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"section 6 of the Hire-Purchase Act 1969 (the corresponding thing in relation to hire-purchase)\", \"target\": \"Hire-Purchase Act 1969\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"section 13, 14 or 15 of the Sale of Goods Act 1979 (seller’s implied undertakings as to conformity of goods with description or sample, or as to their quality or fitness for a particular purpose)\", \"target\": \"Sale of Goods Act 1979\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"section 6A, 6B or 6C of the Hire-Purchase Act 1969 (the corresponding things in relation to hire-purchase)\", \"target\": \"Hire-Purchase Act 1969\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"section 2 of the Supply of Goods Act 1982 (implied terms about title, etc., in certain contracts for the transfer of property in goods)\", \"target\": \"Supply of Goods Act 1982\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"section 3 of the Misrepresentation Act 1967\", \"target\": \"Misrepresentation Act 1967\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

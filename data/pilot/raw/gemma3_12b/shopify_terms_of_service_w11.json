@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "shopify_terms_of_service",
+ "window": 11,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "84d95d212a3bf5e716e8293792c70f517426b2eccf58ec47dcbbe9b3ae61b99f",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Your use of the Services is subject to your acceptance of the Google Maps and Earth Enterprise Universal Acceptable Use Policy, Google Maps and Google Earth Additional Terms of Service and Google Privacy Policy as it may be amended by Google from time to time.\", \"target\": \"Google Maps and Earth Enterprise Universal Acceptable Use Policy\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Your use of the Services is subject to your acceptance of the Google Maps and Earth Enterprise Universal Acceptable Use Policy, Google Maps and Google Earth Additional Terms of Service and Google Privacy Policy as it may be amended by Google from time to time.\", \"target\": \"Google Maps and Google Earth Additional Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Your use of the Services is subject to your acceptance of the Google Maps and Earth Enterprise Universal Acceptable Use Policy, Google Maps and Google Earth Additional Terms of Service and Google Privacy Policy as it may be amended by Google from time to time.\", \"target\": \"Google Privacy Policy\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"The foregoing limitations will apply to the fullest extent permitted by applicable law.\", \"target\": \"applicable law\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"Beta Services may be subject to additional terms and conditions, which Shopify will provide to you prior to your use of the Beta Services.\", \"target\": \"additional terms and conditions\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"In addition to the terms applicable to your use of the Services generally (including these Terms of Service, Shopify's Acceptable Use Policy, and Privacy Policy)\", \"target\": \"Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"In addition to the terms applicable to your use of the Services generally (including these Terms of Service, Shopify's Acceptable Use Policy, and Privacy Policy)\", \"target\": \"Shopify's Acceptable Use Policy\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"In addition to the terms applicable to your use of the Services generally (including these Terms of Service, Shopify's Acceptable Use Policy, and Privacy Policy)\", \"target\": \"Privacy Policy\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

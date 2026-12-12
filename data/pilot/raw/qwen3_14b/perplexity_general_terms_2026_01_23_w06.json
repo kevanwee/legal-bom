@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 6,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "391b3087208a94e15467ad6b1379c5482223ada5060384ba11f70080408a9633",
+ "response": "{\"relations\": [{\"evidence_quote\": \"THE LAWS OF CERTAIN JURISDICTIONS, INCLUDING THE STATE OF NEW JERSEY, DO NOT ALLOW LIMITATIONS ON IMPLIED WARRANTIES OR THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES AS SET FORTH IN SECTION 8.2 BELOW.\", \"target\": \"the laws of certain jurisdictions, including the state of new jersey\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

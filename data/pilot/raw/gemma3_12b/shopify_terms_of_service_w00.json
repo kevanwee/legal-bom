@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "shopify_terms_of_service",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "bee8ba5e20f1cd14a3b8a86ee9d95378c79c1e4ff51b9b4325b51e93a263d255",
+ "response": "{\"relations\": [{\"evidence_quote\": \"including Shopify's Acceptable Use Policy (\\\"AUP\\\") and Privacy Policy, and, if applicable, the Supplementary Terms of Service for E.U. Merchants (\\\"EU Terms\\\")\", \"target\": \"Shopify's Acceptable Use Policy (\\\"AUP\\\")\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"including Shopify's Acceptable Use Policy (\\\"AUP\\\") and Privacy Policy, and, if applicable, the Supplementary Terms of Service for E.U. Merchants (\\\"EU Terms\\\")\", \"target\": \"Privacy Policy\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"including Shopify's Acceptable Use Policy (\\\"AUP\\\") and Privacy Policy, and, if applicable, the Supplementary Terms of Service for E.U. Merchants (\\\"EU Terms\\\")\", \"target\": \"Supplementary Terms of Service for E.U. Merchants (\\\"EU Terms\\\")\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"including Shopify's Acceptable Use Policy (\\\"AUP\\\") and Privacy Policy, and, if applicable, the Supplementary Terms of Service for E.U. Merchants (\\\"EU Terms\\\")\", \"target\": \"Shopify API License and Terms of Use (\\\"API Terms\\\")\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"including Shopify's Acceptable Use Policy (\\\"AUP\\\") and Privacy Policy, and, if applicable, the Supplementary Terms of Service for E.U. Merchants (\\\"EU Terms\\\")\", \"target\": \"Shopify Data Processing Addendum (\\\"DPA\\\")\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"Please read the Terms of Service, including any document referred to in these Terms of Service, for the complete picture of your legal requirements.\", \"target\": \"any document referred to in these Terms of Service\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

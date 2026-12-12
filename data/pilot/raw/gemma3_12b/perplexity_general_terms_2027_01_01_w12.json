@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 12,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "8e1082bbef0546a23d48882392ad1f2d2a5d67ab8a9285f909c52f4c74dbd1a7",
+ "response": "{\"relations\": [{\"evidence_quote\": \"JAMS shall administer the appeal consistent with its Optional Arbitration Appeal Procedures, which are incorporated into this agreement by reference.\", \"target\": \"JAMS Optional Arbitration Appeal Procedures\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"Additional terms and conditions from Merchants will apply to any purchases you make using Shop, and you are responsible for reviewing and complying with such additional terms and conditions.\", \"target\": \"Merchants' terms and conditions\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"To the maximum extent permitted by applicable law\", \"target\": \"applicable law\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"If you are a California resident, you shall and hereby do waive California Civil Code Section 1542\", \"target\": \"California Civil Code Section 1542\", \"type\": \"overrides\"}, {\"evidence_quote\": \"If you do not choose to opt out, we may contact you as outlined in our Privacy Notice.\", \"target\": \"Privacy Notice\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

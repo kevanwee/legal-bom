@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "mas_eupg",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "5a70edccdff8880a641d700b578f5d7e31160a39f0488a6f1df6d396f506a9f3",
+ "response": "{\"relations\": [\n  {\"evidence_quote\": \"\\\"digital payment token\\\" has the same meaning given by section 2(1) of the Payment Services Act 2019;\", \"target\": \"Payment Services Act 2019\", \"type\": \"incorporates\"},\n  {\"evidence_quote\": \"\\\"e-money\\\" has the same meaning given by section 2(1) of the Payment Services Act 2019;\", \"target\": \"Payment Services Act 2019\", \"type\": \"incorporates\"},\n  {\"evidence_quote\": \"\\\"payment account\\\" has the same meaning given by section 2(1) of the Payment Services Act 2019;\", \"target\": \"Payment Services Act 2019\", \"type\": \"incorporates\"},\n  {\"evidence_quote\": \"\\\"specified e-money\\\" has the same meaning given by section 2(1) of the Payment Services Act 2019;\", \"target\": \"Payment Services Act 2019\", \"type\": \"incorporates\"},\n  {\"evidence_quote\": \"The expressions used in these Guidelines shall, except where expressly defined in these Guidelines, have the same meanings as in the applicable Acts in which the expressions are referred to or used.\", \"target\": \"applicable Acts\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"unauthorised transaction\\\" 4 in relation to any protected account, means any payment transaction initiated by any person without the actual or imputed knowledge and implied or express consent of an account user of the protected account. This includes \\\"seemingly authorised transactions\\\" as defined in the Guidelines to the Shared Responsibility Framework.\", \"target\": \"Guidelines to the Shared Responsibility Framework\", \"type\": \"implied_by_law\"}\n]}",
+ "done_reason": "stop",
+ "error": null
+}

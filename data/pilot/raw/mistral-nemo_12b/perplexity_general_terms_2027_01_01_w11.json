@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 11,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "514df0da41e2804cc850e28da934262024e361ce5a1f93f106920f3c0632de1e",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"under the JAMS Mass Arbitration Procedures Fee Schedule\",\n    \"target\": \"JAMS Mass Arbitration Procedures Fee Schedule\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"consistent with the JAMS Rules\",\n    \"target\": \"JAMS Rules\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"including any applicable JAMS consumer minimum standards\",\n    \"target\": \"JAMS consumer minimum standards\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"JAMS Mass Arbitration Procedures are incorporated into this agreement by reference\",\n    \"target\": \"JAMS Mass Arbitration Procedures\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"JAMS Optional Arbitration Appeal Procedures, which are incorporated into this agreement by reference\",\n    \"target\": \"JAMS Optional Arbitration Appeal Procedures\",\n    \"type\": \"incorporates\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

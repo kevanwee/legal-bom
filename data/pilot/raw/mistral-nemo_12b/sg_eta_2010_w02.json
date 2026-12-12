@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "0c1febf604903d56b9d74e81c84527c93218f0841ae6ecc4698458a8d1877c1e",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"to implement the United Nations Convention on the Use of Electronic Communications in International Contracts adopted by the General Assembly of the United Nations on 23 November 2005\",\n    \"target\": \"United Nations Convention on the Use of Electronic Communications in International Contracts\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"to adopt the UNCITRAL Model Law on Electronic Transferable Records adopted by the United Nations Commission on International Trade Law on 13 July 2017\",\n    \"target\": \"UNCITRAL Model Law on Electronic Transferable Records\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Where a rule of law requires information to be written, in writing, to be presented in writing or provides for certain consequences if it is not\",\n    \"target\": \"rules of law\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Where a rule of law requires a signature, or provides for certain consequences if a document or a record is not signed\",\n    \"target\": \"rules of law\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Where a rule of law requires any document, record or information to be retained\",\n    \"target\": \"rules of law\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"Nothing in Part 2 affects any rule of law or obligation requiring the agreement or consent of the parties as to the form of a communication or record\",\n    \"target\": \"rules of law\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

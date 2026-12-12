@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "shopify_terms_of_service",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "b413dae6d97443054c395c3ff57c79b31770aae67c4e7e72a6fa95f1bf1615fa",
+ "response": "{\n\"relations\": [\n  {\"evidence_quote\": \"the Apple Pay Platform Web Merchant Terms and Conditions, as they may be amended by Apple from time to time.\", \"target\": \"Apple Pay Platform Web Merchant Terms and Conditions\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"the amended and restated version will be posted here: https://shopify.com/legal/apple-pay.\", \"target\": \"Apple Pay Platform Web Merchant Terms and Conditions\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"the amended Apple Pay Platform Web Merchant Terms are effective as of the date of posting.\", \"target\": \"Apple Pay Platform Web Merchant Terms and Conditions\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"the Google Pay API Terms of Service, as they may be amended by Google from time to time.\", \"target\": \"Google Pay API Terms of Service\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"the amended and restated version will be posted here: https://payments.developers.google.com/terms/sellertos.\", \"target\": \"Google Pay API Terms of Service\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"Such amendments to the Google Pay API Terms of Service are effective as of the date of posting.\", \"target\": \"Google Pay API Terms of Service\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"the Meta Pay Merchant Terms and Conditions, as they may be amended by Meta from time to time.\", \"target\": \"Meta Pay Merchant Terms and Conditions\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"such amendments will be effective as of the date of posting by Meta.\", \"target\": \"Meta Pay Merchant Terms and Conditions\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"the Amazon Payments, Inc. Customer Agreement, as it may be amended by Amazon from time to time.\", \"target\": \"Amazon Payments, Inc. Customer Agreement\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"the amended and restated version will be posted here: Amazon Payments, Inc. Customer Agreement.\", \"target\": \"Amazon Payments, Inc. Customer Agreement\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"Such amendments to the Amazon Payments, Inc. Customer Agreement are effective as of the date of posting.\", \"target\": \"Amazon Payments, Inc. Customer Agreement\", \"type\": \"subject_to\"}\n]\n}",
+ "done_reason": "stop",
+ "error": null
+}

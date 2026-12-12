@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "shopify_terms_of_service",
+ "window": 12,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "bf3b73f446bb5b3a484aa85c1f840a560bf8386d516ae73f41f51f80f24406d3",
+ "response": "{\"relations\": [{\"evidence_quote\": \"your use is subject to the Shopify Audiences Terms and Conditions.\", \"target\": \"Shopify Audiences Terms and Conditions\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"your use is subject to the Agentic Storefronts Supplemental Terms of Service.\", \"target\": \"Agentic Storefronts Supplemental Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"governed by our Merchant Privacy Policy.\", \"target\": \"Merchant Privacy Policy\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"governed by these Terms, our Data Processing Addendum, and our Consumer Privacy Policy.\", \"target\": \"Data Processing Addendum\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"governed by these Terms, our Data Processing Addendum, and our Consumer Privacy Policy.\", \"target\": \"Consumer Privacy Policy\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Shopify complies with applicable Payment Card Industry Data Security Standards (\\\"PCI DSS\\\")\", \"target\": \"Payment Card Industry Data Security Standards\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

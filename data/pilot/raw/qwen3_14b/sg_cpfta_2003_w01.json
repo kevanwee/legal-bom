@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "sg_cpfta_2003",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "4700cf93efc1e71d4460f86d547bf241d4f502fb1d85c50443b09be853c0d28d",
+ "response": "{\"relations\": [{\"evidence_quote\": \"FOURTH SCHEDULE Modifications to provisions of Limitation Act 1959\", \"target\": \"Limitation Act 1959\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

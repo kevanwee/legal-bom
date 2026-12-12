@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "a18587ecc7ce7751ac90c6a33e643a35cd4837a224ef0d4c7f5764fe0e931e5d",
+ "response": "{\"relations\": [{\"evidence_quote\": \"our Acceptable Use Policy located at https://www.perplexity.ai/hub/legal/aup\", \"target\": \"Acceptable Use Policy\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

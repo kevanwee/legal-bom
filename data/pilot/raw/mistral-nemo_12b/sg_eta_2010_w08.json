@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 8,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "c18990b24cad3e88eff427713334b1e11ff9aa26f0e17970d7f910ff376bc662",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"For the purposes of this section and section 18, whether a security procedure is commercially reasonable must be determined in accordance with section 17(2).\",\n    \"target\": \"section 17(2)\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"The provisions set out in the Third Schedule apply to the corresponding specified security procedures.\",\n    \"target\": \"Third Schedule\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"The Minister may make regulations for the carrying out of this Part and, without affecting such general power, may make regulations for all or any of the following purposes: ...\",\n    \"target\": \"this Part\",\n    \"type\": \"incorporates\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

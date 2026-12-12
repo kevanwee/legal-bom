@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "shopify_terms_of_service",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "962a4d100db500f8cd10b009f26e2d3bc8af2cdfa68a9a8d0a44cb67689c17e8",
+ "response": "{\"relations\": [{\"evidence_quote\": \"The API Terms govern your access to and use of the Shopify API (as defined therein).\", \"target\": \"API Terms\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

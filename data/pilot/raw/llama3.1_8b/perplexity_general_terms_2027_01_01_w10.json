@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "6bb7c8c3ea00ae2a9b18684faead3b95b89d18f761677bec7e72d17b017df884",
+ "response": "{\"relations\": [{\"evidence_quote\": \"governed by the JAMS Rules (and, in a Mass Arbitration, by the JAMS Mass Arbitration Procedures and Guidelines and the JAMS Mass Arbitration Procedures Fee Schedule, allocated consistent with the JAMS Rules)\", \"target\": \"JAMS Rules\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"governed by the JAMS Comprehensive Arbitration Rules and Procedures\", \"target\": \"JAMS Comprehensive Arbitration Rules and Procedures\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"governed by the JAMS Consumer Minimum Standards\", \"target\": \"JAMS Consumer Minimum Standards\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"pursuant to applicable law\", \"target\": \"applicable law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"under Federal Rule of Civil Procedure 11(b)\", \"target\": \"Federal Rule of Civil Procedure 11(b)\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"under Federal Rule of Civil Procedure 11(c)\", \"target\": \"Federal Rule of Civil Procedure 11(c)\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"administered under the JAMS Mass Arbitration Procedures and Guidelines\", \"target\": \"JAMS Mass Arbitration Procedures and Guidelines\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"administered under the JAMS Mass Arbitration Procedures\", \"target\": \"JAMS Mass Arbitration Procedures\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"under Procedure 1(a) of those Procedures\", \"target\": \"Procedure 1(a) of those Procedures\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"under Procedure 1(c) of those Procedures\", \"target\": \"Procedure 1(c) of those Procedures\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

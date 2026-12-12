@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "shopify_terms_of_service",
+ "window": 3,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "0d8cd115b4e7e7c5a6528d18cda738727949cd8228a05878e45c084b39539126",
+ "response": "{\n\"relations\": [\n  {\n  \"evidence_quote\": \"Except where prohibited in these Terms of Service or by applicable law,\",\n  \"target\": \"applicable law\",\n  \"type\": \"subject_to\"\n  },\n  {\n  \"evidence_quote\": \"the API Terms govern your access to and use of the Shopify API (as defined therein).\",\n  \"target\": \"API Terms\",\n  \"type\": \"governed_by\"\n  },\n  {\n  \"evidence_quote\": \"You represent and warrant that you will comply with all applicable laws, rules, regulations, and rights of third parties in your use of any of the Service and your performance of obligations under the Terms of Service.\",\n  \"target\": \"applicable laws, rules, regulations, and rights of third parties\",\n  \"type\": \"subject_to\"\n  }\n]\n}",
+ "done_reason": "stop",
+ "error": null
+}

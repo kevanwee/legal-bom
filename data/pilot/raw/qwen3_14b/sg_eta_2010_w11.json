@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "sg_eta_2010",
+ "window": 11,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "6ecfe5a25e8adb6df786b1eb06aff3731c530410836ed16aa95f51bacce7e47d",
+ "response": "{\"relations\": [{\"evidence_quote\": \"subject to any general or special directions of the Minister\", \"target\": \"Minister\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"deemed to be a public servant for the purposes of the Penal Code 1871\", \"target\": \"Penal Code 1871\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"in compliance with the requirement of any court or any written law\", \"target\": \"written law\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

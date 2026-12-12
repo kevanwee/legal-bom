@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "shopify_terms_of_service",
+ "window": 8,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "6f08530c97992e50ad3c5f8ba56d79a6b375c9cc805ec6f17b04a5615f4bf89c",
+ "response": "{\"relations\": [{\"evidence_quote\": \"you must comply with the Shopify Shipping Terms of Service.\", \"target\": \"Shopify Shipping Terms of Service\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"your use is subject to Twilio's Acceptable Use Policy\", \"target\": \"Twilio's Acceptable Use Policy\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"you have to comply with our terms, the acceptable use policies of the SMS providers, and the law.\", \"target\": \"acceptable use policies of the SMS providers\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"you have to comply with our terms, the acceptable use policies of the SMS providers, and the law.\", \"target\": \"the law\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"you agree that Shopify may use certain tools to ensure the content of the emails sent through the service is safe and compliant with our policies.\", \"target\": \"our policies\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

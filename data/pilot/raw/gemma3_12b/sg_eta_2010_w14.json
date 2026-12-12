@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_eta_2010",
+ "window": 14,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "0aef11533ec58c32dea9e205994d252caa146340c0ba6a06aed8e4e12e6d7f09",
+ "response": "{\"relations\": [{\"evidence_quote\": \"operating in compliance with the regulations made under section 22\", \"target\": \"section 22\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"unless otherwise provided by law or contract\", \"target\": \"law or contract\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"incorporated in it by reference\", \"target\": \"certificate\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"verifiable with reference to a public key listed in the certificate\", \"target\": \"certificate\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

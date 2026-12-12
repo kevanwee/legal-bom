@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "shopify_storefront_agent_policy",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "2c73a28da86b081bf3aa96d3628a513937bee378b1db6727617ab1737c76ef8f",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Follow returned statuses, messages, and handoff URLs when buyer action is required.\", \"target\": \"Shopify's agent documentation\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"For integration details, see [Shopify's agent documentation](https://shopify.dev/docs/agents).\", \"target\": \"Shopify's agent documentation\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"For integration details, see [Storefront WebMCP](https://shopify.dev/docs/api/web-mcp) and [Checkout WebMCP](https://shopify.dev/docs/agents/carts-and-checkout/checkout-webmcp).\", \"target\": \"Checkout WebMCP\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"follow the service's authentication requirements.\", \"target\": \"Web Bot Auth\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"follow the agent-identification guidance above.\", \"target\": \"Web Bot Auth\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"This store is built on [Shopify](https://www.shopify.com)\", \"target\": \"Shopify\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"The Shop skill at [https://shop.app/SKILL.md](https://shop.app/SKILL.md) works across every Shopify store\", \"target\": \"SKILL.md\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "shopify_terms_of_service",
+ "window": 14,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "ecc3995659e2ca653c40973bbdb2e7ab0a3504e39f21d8677e139fe57b756b29",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"The Terms of Service, including the documents it incorporates by reference, constitute the entire agreement between you and Shopify\",\n    \"target\": \"The documents it incorporates by reference\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"The Terms of Service will be governed by and interpreted in accordance with the laws of the Province of Ontario and the laws of Canada applicable therein\",\n    \"target\": \"The laws of the Province of Ontario and the laws of Canada applicable therein\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"The United Nations Convention on Contracts for the International Sale of Goods will not apply to these Terms of Service\",\n    \"target\": \"The United Nations Convention on Contracts for the International Sale of Goods\",\n    \"type\": \"overrides\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

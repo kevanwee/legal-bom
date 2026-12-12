@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "shopify_storefront_agent_policy",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "2c73a28da86b081bf3aa96d3628a513937bee378b1db6727617ab1737c76ef8f",
+ "response": "{\"relations\": [{\"evidence_quote\": \"For integration details, see [Shopify's agent documentation](https://shopify.dev/docs/agents).\", \"target\": \"Shopify's agent documentation\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"For integration details, see [Storefront WebMCP](https://shopify.dev/docs/api/web-mcp) and [Checkout WebMCP](https://shopify.dev/docs/agents/carts-and-checkout/checkout-webmcp).\", \"target\": \"Storefront WebMCP\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"For integration details, see [Storefront WebMCP](https://shopify.dev/docs/api/web-mcp) and [Checkout WebMCP](https://shopify.dev/docs/agents/carts-and-checkout/checkout-webmcp).\", \"target\": \"Checkout WebMCP\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"Server-to-server requests and hosted or remote browsers must use [Web Bot Auth](https://shopify.dev/docs/api/storefront#identifying-bots-with-web-bot-auth) and follow the service's authentication requirements.\", \"target\": \"Web Bot Auth\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"This store is built on [Shopify](https://www.shopify.com), the commerce platform powering millions of stores worldwide.\", \"target\": \"Shopify\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

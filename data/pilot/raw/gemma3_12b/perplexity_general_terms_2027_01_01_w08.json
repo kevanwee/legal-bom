@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 8,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "1513fc34d5f0596e76717696d5fb3cc4ad52f94d7b8badf1cb98632ffef189ef",
+ "response": "{\"relations\": [{\"evidence_quote\": \"pursuant to the procedure outlined in this Section 9\", \"target\": \"Section 9\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"applicable statute of limitations\", \"target\": \"applicable statute of limitations\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"All applicable statutes of limitations and filing-fee deadlines will be tolled\", \"target\": \"applicable statutes of limitations\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

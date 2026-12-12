@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "shopify_terms_of_service",
+ "window": 13,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "aeeb251874086eac89ba975711053da1455d99b75d38211487c26b492850e2b6",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Industry Data Security Standards (\\\"PCI DSS\\\") in its provision of the Services to you.\", \"target\": \"PCI DSS\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Information on PCI DSS can be found on the PCI Council's website.\", \"target\": \"PCI Council's website\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Regulated Payment Services (Canada). The Shopify Contracting Party shall be Shopify Payment Activities Inc., solely with respect to any aspect of the Services that are payment activities regulated under the Canadian Retail Payment Activities Act (\\\"Regulated Payment Services\\\").\", \"target\": \"Canadian Retail Payment Activities Act\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

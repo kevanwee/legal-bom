@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 9,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "f9873c3fe54defdb9a513aed0f063f61ddbef420c038f5d1e8a27cefbf39d1dd",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"You agree that the Company may contact you via telephone or text messages ... as outlined in our Privacy Policy.\",\n    \"target\": \"Privacy Policy\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"If you are a California resident, you may report complaints ... in accordance with Cal. Civ. Code § 1789.3.\",\n    \"target\": \"Cal. Civ. Code § 1789.3\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"You are responsible for ... complying at your sole expense with all applicable United States export laws and regulations.\",\n    \"target\": \"United States export laws and regulations\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

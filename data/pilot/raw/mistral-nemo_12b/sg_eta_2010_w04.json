@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 4,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "92cd51d0a47e3bf1c19d4f21983584206336251e6368b9f0735e1b54904d1fb7",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"“bill of exchange” includes a bill of exchange within the meaning of the Bills of Exchange Act 1949, or under any other rule of law, or the law of a country or territory outside Singapore;\",\n    \"target\": \"Bills of Exchange Act 1949\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"“bill of lading” includes a bill of lading within the meaning of the Carriage of Goods by Sea Act 1972, the Bills of Lading Act 1992, or under any other rule of law, or the law of a country or territory outside Singapore;\",\n    \"target\": \"Carriage of Goods by Sea Act 1972, Bills of Lading Act 1992\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"“Model Law” means the UNCITRAL Model Law on Electronic Transferable Records adopted by the United Nations Commission on International Trade Law on 13 July 2017;\",\n    \"target\": \"UNCITRAL Model Law on Electronic Transferable Records\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"16B.—(1) This Part adopts the Model Law in its application to an electronic transferable record in accordance with the provisions of this Part.\",\n    \"target\": \"UNCITRAL Model Law on Electronic Transferable Records\",\n    \"type\": \"adopts\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

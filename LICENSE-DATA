@@ -9,10 +9,24 @@ Kevan Jia Wei Wee, with these exceptions:
   validated offline, and they remain under their own licence.
 - Short quotations from third-party documents (the evidencing words in
   data/scenario*.json and outputs/*.cdx.json, and the snippets in
-  data/candidates_*.json, outputs/discovery_*.json and outputs/lbom-summary*.md)
-  remain the material of their owners. They are not licensed here. The full
+  data/candidates_*.json, outputs/discovery_*.json, outputs/lbom-summary*.md,
+  the passages in data/pilot/label_sheet*.csv, and the quotes inside the model
+  outputs in data/pilot/raw/ and outputs/pilot/) remain the material of their
+  owners. They are not licensed here. The full
   texts of those documents are not redistributed; captures/MANIFEST.csv lists
   their public sources and hashes.
+
+- Model outputs (data/pilot/raw/, outputs/pilot/). These are outputs of locally
+  run open-weight models. They are released under CC BY 4.0 as far as the author
+  holds any rights in them, subject to the models' own terms:
+  - qwen3:14b and mistral-nemo:12b are distributed under the Apache License 2.0;
+  - gemma3:12b is under the Gemma Terms of Use, which state "Google claims no
+    rights in Outputs you generate using Gemma" (s 3.3);
+  - llama3.1:8b is under the Llama 3.1 Community License. Anyone who uses its
+    outputs "to create, train, fine tune, or otherwise improve an AI model, which
+    is distributed or made available" must also follow that licence's naming
+    condition (s 1(b)(i)).
+  The outputs are machine-generated, not human-written.
 
 The code under code/ is licensed separately under the MIT License (LICENSE).
 

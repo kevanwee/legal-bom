@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 5,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "732a2d12d7a5f9a5a1cf2b1127f8a00457ef939ec783d7956540d7455b41c4f1",
+ "response": "{\"relations\": [{\"evidence_quote\": \"applicable law\", \"target\": \"applicable law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Privacy Notice\", \"target\": \"Privacy Notice\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Section 9 or Section 11.8\", \"target\": \"Section 9 or Section 11.8\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"applicable law\", \"target\": \"applicable law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"applicable law\", \"target\": \"applicable law\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "shopify_terms_of_service",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "b413dae6d97443054c395c3ff57c79b31770aae67c4e7e72a6fa95f1bf1615fa",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"By using Apple Pay on your Store, you are agreeing to be bound by the Apple Pay Platform Web Merchant Terms and Conditions, as they may be amended by Apple from time to time.\",\n    \"target\": \"Apple Pay Platform Web Merchant Terms and Conditions\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"If Apple amends the Apple Pay Platform Web Merchant Terms and Conditions... Your continued use of Apple Pay on your Store after the amended Apple Pay Platform Web Merchant Terms are posted constitutes your agreement to, and acceptance of, the amended Apple Pay Platform Web Merchant Terms.\",\n    \"target\": \"Apple Pay Platform Web Merchant Terms and Conditions\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"By using Google Pay on your Store, you are agreeing to be bound by the Google Pay API Terms of Service, as they may be amended by Google from time to time.\",\n    \"target\": \"Google Pay API Terms of Service\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"If Google amends the Google Pay API Terms of Service... Your continued use of Google Pay on your Store after the amended Google Pay API Terms of Service are posted constitutes your agreement to, and acceptance of, the amended Google Pay API Terms of Service.\",\n    \"target\": \"Google Pay API Terms of Service\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"By using Meta Pay on your Store, you are agreeing to be bound by the Meta Pay Merchant Terms and Conditions, as they may be amended by Meta from time to time.\",\n    \"target\": \"Meta Pay Merchant Terms and Conditions\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"If Meta amends the Meta Pay Merchant Terms and Conditions... Your continued use of Meta Pay on your Store after the amended Meta Pay Merchant Terms and Conditions are posted constitutes your agreement to, and acceptance of, the amended Meta Pay Merchant Terms and Conditions.\",\n    \"target\": \"Meta Pay Merchant Terms and Conditions\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"By using Amazon Pay on your Store, you are agreeing to be bound by the Amazon Payments, Inc. Customer Agreement, as it may be amended by Amazon from time to time.\",\n    \"target\": \"Amazon Payments, Inc. Customer Agreement\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"If Amazon amends the Amazon Payments, Inc. Customer Agreement... Your continued use of Amazon Pay on your Store after the amended Amazon Payments, Inc. Customer Agreement is posted constitutes your agreement to, and acceptance of, the amended Amazon Payments, Inc. Customer Agreement.\",\n    \"target\": \"Amazon Payments, Inc. Customer Agreement\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

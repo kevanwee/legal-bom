@@ -1,0 +1,15 @@
+{
+ "model": "qwen3:14b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 2,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": false,
+ "prompt_sha256": "a18587ecc7ce7751ac90c6a33e643a35cd4837a224ef0d4c7f5764fe0e931e5d",
+ "response": "{\"relations\": [{\"evidence_quote\": \"our Acceptable Use Policy located at https://www.perplexity.ai/hub/legal/aup\", \"target\": \"Acceptable Use Policy\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"Our Privacy Notice describes how we handle the information you provide to us when you use the Services. For an explanation of our privacy practices, please visit our Privacy Notice located at https://www.perplexity.ai/hub/legal/privacy-notice.\", \"target\": \"Privacy Notice\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop"
+}

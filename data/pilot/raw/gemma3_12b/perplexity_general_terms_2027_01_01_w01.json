@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "0c283439d854eebc10e50ca7953eedad95df417fcff546220677a4abfc7b7cc9",
+ "response": "{\"relations\": [{\"evidence_quote\": \"To the extent permitted by applicable law\", \"target\": \"applicable law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"The Perplexity Refunds Policy forms part of these Terms\", \"target\": \"Perplexity Refunds Policy\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"except as otherwise provided in these Terms\", \"target\": \"these Terms\", \"type\": \"overrides\"}, {\"evidence_quote\": \"Perplexity may update from time to time and which may include providing a valid credit card and email address\", \"target\": \"Perplexity’s sign-up requirements\", \"type\": \"incorporates\"}]}",
+ "done_reason": "stop"
+}

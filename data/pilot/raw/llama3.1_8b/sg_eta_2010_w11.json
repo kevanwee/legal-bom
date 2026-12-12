@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "sg_eta_2010",
+ "window": 11,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "6ecfe5a25e8adb6df786b1eb06aff3731c530410836ed16aa95f51bacce7e47d",
+ "response": "{\"relations\": [{\"evidence_quote\": \"subject to any general or special directions of the Minister,\", \"target\": \"the Minister\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"by this Act or any other written law,\", \"target\": \"any other written law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"for the purposes of the Penal Code 1871.\", \"target\": \"the Penal Code 1871\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"for the purpose of assisting any public officer or officer of any other statutory board in the investigation or prosecution of any offence under any written law;\", \"target\": \"any written law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"in compliance with the requirement of any court or any written law.\", \"target\": \"any written law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"under any written law;\", \"target\": \"any written law\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

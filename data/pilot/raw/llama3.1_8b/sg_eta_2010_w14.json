@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "sg_eta_2010",
+ "window": 14,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "0aef11533ec58c32dea9e205994d252caa146340c0ba6a06aed8e4e12e6d7f09",
+ "response": "{\n\"relations\": [\n  {\"evidence_quote\": \"paragraph 3\", \"target\": \"secure electronic signature\", \"type\": \"implied_by_law\"},\n  {\"evidence_quote\": \"section 22\", \"target\": \"regulations\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"paragraph 3\", \"target\": \"valid certificate\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"paragraph 3\", \"target\": \"accredited certification authority\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"paragraph 3\", \"target\": \"recognised certification authority\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"paragraph 3\", \"target\": \"public agency\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"paragraph 3\", \"target\": \"parties\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"paragraph 4\", \"target\": \"certificate\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"paragraph 4\", \"target\": \"accredited certification authority\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"paragraph 4\", \"target\": \"recognised certification authority\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"paragraph 5\", \"target\": \"law\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"paragraph 5\", \"target\": \"contract\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"paragraph 6\", \"target\": \"valid certificate\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"paragraph 7\", \"target\": \"certificate\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"paragraph 7\", \"target\": \"certification authority\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"paragraph 7\", \"target\": \"subscriber\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"paragraph 7\", \"target\": \"certificate\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"paragraph 8\", \"target\": \"law\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"paragraph 9\", \"target\": \"law\", \"type\": \"subject_to\"},\n  {\"evidence_quote\": \"paragraph 10\", \"target\": \"accredited certification authority\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"paragraph 10\", \"target\": \"recognised certification authority\", \"type\": \"governed_by\"}\n] \n}",
+ "done_reason": "stop",
+ "error": null
+}

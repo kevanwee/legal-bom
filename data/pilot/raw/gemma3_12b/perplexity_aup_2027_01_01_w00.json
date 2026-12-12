@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_aup_2027_01_01",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "6d4e75b4c4f64b0cb03baa1f0d2e916be008a11bea4cb8871a47fc99a8c661c3",
+ "response": "{\"relations\": [{\"evidence_quote\": \"this Policy is incorporated into the terms and conditions or other agreement that you have entered into with Perplexity (or an authorized third-party distributor) that governs your use of the Services.\", \"target\": \"terms and conditions or other agreement\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"Violate any contract or agreement to which you are a party\", \"target\": \"contract or agreement\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"Discriminate unlawfully against an individual or group...that violates applicable law\", \"target\": \"applicable law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Engage in any activity or practice that is prohibited or considered ‘high risk’ under the European Union’s AI Act (here) or any other similar regulations governing deployment and/or use of artificial intelligence systems or services.\", \"target\": \"European Union’s AI Act\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

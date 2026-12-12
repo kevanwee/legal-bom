@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 8,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "2b99d2fa1fa25f2aeea5bb47cfdbf1782ba70bf65eb9e0656781a93ef4cef7d1",
+ "response": "{\"relations\": [{\"evidence_quote\": \"consistent with the exceptions clause above\", \"target\": \"law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"to the extent authorized by law\", \"target\": \"law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"to the maximum extent permitted by applicable law\", \"target\": \"applicable law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"California Civil Code Section 1542\", \"target\": \"California Civil Code Section 1542\", \"type\": \"overrides\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

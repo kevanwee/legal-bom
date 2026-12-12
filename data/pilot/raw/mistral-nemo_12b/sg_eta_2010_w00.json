@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "sg_eta_2010",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "e5d056effa53ca909ea6254b56c99ff64827760ba261325f866c404c381f79d9",
+ "response": "{\"relations\": [{\"evidence_quote\": \"to implement the United Nations Convention on the Use of Electronic Communications in International Contracts adopted by the General Assembly of the United Nations on 23 November 2005\", \"target\": \"United Nations Convention on the Use of Electronic Communications in International Contracts\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"to adopt the UNCITRAL Model Law on Electronic Transferable Records adopted by the United Nations Commission on International Trade Law on 13 July 2017\", \"target\": \"UNCITRAL Model Law on Electronic Transferable Records\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

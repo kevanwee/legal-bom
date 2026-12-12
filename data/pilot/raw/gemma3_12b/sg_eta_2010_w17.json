@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_eta_2010",
+ "window": 17,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "a6442ce7b59a4ad48be1c48b3c61cbae6622a2484ffac8d6ba3efe02fae3a0ae",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Certification authorities, as defined in paragraph 1 of the Third Schedule.\", \"target\": \"Third Schedule\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"Amendments made by section 67(2) of the above Act\", \"target\": \"Personal Data Protection Act 2012\", \"type\": \"overrides\"}, {\"evidence_quote\": \"Amendments made by section 507(2) of the above Act\", \"target\": \"Copyright Act 2021\", \"type\": \"overrides\"}, {\"evidence_quote\": \"Amendments made by the above Act\", \"target\": \"Mental Capacity (Amendment) Act 2021\", \"type\": \"overrides\"}, {\"evidence_quote\": \"Amendments made by the above Act\", \"target\": \"Online Safety (Miscellaneous Amendments) Act 2022\", \"type\": \"overrides\"}]}",
+ "done_reason": "stop"
+}

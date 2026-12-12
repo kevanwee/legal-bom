@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "sg_eta_2010",
+ "window": 8,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "c18990b24cad3e88eff427713334b1e11ff9aa26f0e17970d7f910ff376bc662",
+ "response": "{\"relations\": [{\"evidence_quote\": \"the procedures in general use for similar types of transactions.\", \"target\": \"procedures\", \"type\": \"implied_by_law\"}, {\"evidence_quote\": \"the Second, Third and Fourth Schedules.\", \"target\": \"Second, Third and Fourth Schedules\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"the provisions set out in the Third Schedule apply to the corresponding specified security procedures.\", \"target\": \"Third Schedule\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"the Minister may make regulations for the carrying out of this Part\", \"target\": \"regulations\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

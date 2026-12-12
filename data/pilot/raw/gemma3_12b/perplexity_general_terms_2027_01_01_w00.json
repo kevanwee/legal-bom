@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "30452e9b7064729fa8137121972303ea3d1fd1f211440f6c89a700037896b8f0",
+ "response": "{\"relations\": [{\"evidence_quote\": \"which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service\", \"target\": \"Perplexity API Terms of Service\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"which is governed by the Perplexity Enterprise Terms and Conditions located here: https://www.perplexity.ai/hub/legal/enterprise-terms-of-service\", \"target\": \"Perplexity Enterprise Terms and Conditions\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"The Perplexity Acceptable Use Policy forms part of these Terms.\", \"target\": \"Perplexity Acceptable Use Policy\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"subject to license and use restrictions set forth in a third-party LLM license, if applicable.\", \"target\": \"third-party LLM license\", \"type\": \"subject_to\"}, {\"evidence_quote\": \"You must not request actions that violate these Terms, our Acceptable Use Policy, applicable law\", \"target\": \"Acceptable Use Policy\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"You must not request actions that violate these Terms, our Acceptable Use Policy, applicable law\", \"target\": \"applicable law\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"To the extent permitted by applicable law, we do not guarantee that Agentic Actions will be accurate, complete, timely or reversible, or achieve your intended result\", \"target\": \"applicable law\", \"type\": \"governed_by\"}]}",
+ "done_reason": "stop"
+}

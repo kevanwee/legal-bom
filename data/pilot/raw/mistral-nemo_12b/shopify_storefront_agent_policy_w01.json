@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "shopify_storefront_agent_policy",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "2c73a28da86b081bf3aa96d3628a513937bee378b1db6727617ab1737c76ef8f",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"For integration details, see [Shopify's agent documentation](https://shopify.dev/docs/agents).\",\n    \"target\": \"Shopify's agent documentation\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"For integration details, see [Storefront WebMCP](https://shopify.dev/docs/api/web-mcp) and [Checkout WebMCP](https://shopify.dev/docs/agents/carts-and-checkout/checkout-webmcp).\",\n    \"target\": \"Storefront WebMCP, Checkout WebMCP\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"This store is built on [Shopify](https://www.shopify.com), the commerce platform powering millions of stores worldwide.\",\n    \"target\": \"Shopify\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Start your own store: https://www.shopify.com/start\",\n    \"target\": \"Shopify\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Build and test against sample data: https://mock.shop (free mock Storefront GraphQL API, no store or auth needed)\",\n    \"target\": \"Shopify\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Shopify developer platform: https://shopify.dev\",\n    \"target\": \"Shopify developer platform\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"Shop developer platform: https://shop.dev\",\n    \"target\": \"Shop developer platform\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

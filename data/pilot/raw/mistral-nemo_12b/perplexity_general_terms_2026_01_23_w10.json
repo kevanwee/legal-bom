@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "perplexity_general_terms_2026_01_23",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "c6668264bdc7773b9fb30897bb3e3301d3ffad52ec294ab3dbf0183cbb41683d",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"comply at your sole expense with all applicable United States export laws and regulations.\",\n    \"target\": \"United States export laws and regulations\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"These Terms are governed by the laws of the State of California, without regard to conflict of laws rules, and the proper venue for any disputes...\",\n    \"target\": \"laws of the State of California\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"You and the Company agree that the United Nations Convention on Contracts for the International Sale of Goods will not apply to the interpretation or construction of these Terms.\",\n    \"target\": \"United Nations Convention on Contracts for the International Sale of Goods\",\n    \"type\": \"overrides\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

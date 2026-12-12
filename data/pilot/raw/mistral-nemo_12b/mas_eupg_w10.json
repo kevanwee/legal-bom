@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "mas_eupg",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "3e40761f34bc9ccdbd92954bda04a424f511163932abfbf5b3df61b2c462c77d",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"and the charges directly relating to the disputed transaction until the responsible FI completes its investigation of the disputed transaction.\",\n    \"target\": \"Section 5\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"in accordance with Section 5 and intends to commence dispute resolution with FIDReC.\",\n    \"target\": \"Section 5\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"the responsible FI exercises its rights to resolve the dispute under the rules of the card scheme.\",\n    \"target\": \"the rules of the card scheme\",\n    \"type\": \"subject_to\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

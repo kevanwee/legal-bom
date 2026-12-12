@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "mas_eupg",
+ "window": 0,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "dd77336656f850ba47039f29413bfb73d4355dbfaeaf8ff6ea665a1637456684",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"These Guidelines provide general guidance, and are not intended to be comprehensive nor replace or override any legislative provisions. They should be read in conjunction with the provisions of the relevant legislation, the subsidiary legislation made under the relevant legislation, as well as written directions, notices, codes and other guidelines that MAS may issue from time to time pursuant to the relevant legislation and subsidiary legislation.\",\n    \"target\": \"legislative provisions\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"“digital payment token” has the same meaning given by section 2(1) of the Payment Services Act 2019;\",\n    \"target\": \"Payment Services Act 2019\",\n    \"type\": \"incorporates\"\n  },\n  {\n    \"evidence_quote\": \"“e-money” has the same meaning given by section 2(1) of the Payment Services Act 2019;\",\n    \"target\": \"Payment Services Act 2019\",\n    \"type\": \"incorporates\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}

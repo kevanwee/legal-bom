@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 10,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "6bb7c8c3ea00ae2a9b18684faead3b95b89d18f761677bec7e72d17b017df884",
+ "response": "{\"relations\": [\n  {\"evidence_quote\": \"governed by the JAMS Rules\", \"target\": \"JAMS Rules\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"governed by the JAMS Mass Arbitration Procedures and Guidelines and the JAMS Mass Arbitration Procedures Fee Schedule\", \"target\": \"JAMS Mass Arbitration Procedures and Guidelines and the JAMS Mass Arbitration Procedures Fee Schedule\", \"type\": \"governed_by\"},\n  {\"evidence_quote\": \"without regard for these Terms or the JAMS Consumer Minimum Standards that would otherwise limit a party’s share\", \"target\": \"JAMS Consumer Minimum Standards\", \"type\": \"overrides\"},\n  {\"evidence_quote\": \"You and the Company agree that this Section 9.8 is their written agreement to apply the JAMS Mass Arbitration Procedures\", \"target\": \"JAMS Mass Arbitration Procedures\", \"type\": \"incorporates\"}\n]}",
+ "done_reason": "stop",
+ "error": null
+}

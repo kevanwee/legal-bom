@@ -1,0 +1,16 @@
+{
+ "model": "llama3.1:8b",
+ "component": "shopify_terms_of_service",
+ "window": 12,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "bf3b73f446bb5b3a484aa85c1f840a560bf8386d516ae73f41f51f80f24406d3",
+ "response": "{\"relations\": [\n{\"evidence_quote\": \"If you use Shopify Audiences, your use is subject to the Shopify Audiences Terms and Conditions.\", \"target\": \"Shopify Audiences Terms and Conditions\", \"type\": \"subject_to\"},\n{\"evidence_quote\": \"If you use Agentic Storefronts, your use is subject to the Agentic Storefronts Supplemental Terms of Service.\", \"target\": \"Agentic Storefronts Supplemental Terms of Service\", \"type\": \"subject_to\"},\n{\"evidence_quote\": \"Shopify's use and collection of your personal information is governed by our Merchant Privacy Policy.\", \"target\": \"Merchant Privacy Policy\", \"type\": \"governed_by\"},\n{\"evidence_quote\": \"Shopify's use and collection of customer personal information is further governed by these Terms, our Data Processing Addendum, and our Consumer Privacy Policy.\", \"target\": \"Data Processing Addendum\", \"type\": \"governed_by\"},\n{\"evidence_quote\": \"Shopify's collection, use, disclosure and processing of Your Customer Personal Data (as defined in the Data Processing Addendum) is subject to these Terms, our Data Processing Addendum, and our Consumer Privacy Policy.\", \"target\": \"Data Processing Addendum\", \"type\": \"subject_to\"},\n{\"evidence_quote\": \"Shopify's collection, use, disclosure and processing of your personal information is governed by our Merchant Privacy Policy.\", \"target\": \"Merchant Privacy Policy\", \"type\": \"governed_by\"},\n{\"evidence_quote\": \"Shopify complies with applicable Payment Card Industry Data Security Standards (\\\"PCI DSS\\\") in its provision of the Services to you.\", \"target\": \"PCI DSS\", \"type\": \"governed_by\"},\n{\"evidence_quote\": \"If you store, process or transmit Account Data, you must also ensure that you are at all times compliant with PCI DSS, and agree to provide Shopify with documentation evidencing your compliance with PCI DSS.\", \"target\": \"PCI DSS\", \"type\": \"subject_to\"}]}",
+ "done_reason": "stop",
+ "error": null
+}

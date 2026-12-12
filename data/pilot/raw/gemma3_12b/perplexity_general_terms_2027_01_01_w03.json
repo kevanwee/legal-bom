@@ -1,0 +1,15 @@
+{
+ "model": "gemma3:12b",
+ "component": "perplexity_general_terms_2027_01_01",
+ "window": 3,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "0a90ca3fdcd9f9cc8bfb19fd1dd5b866ffc18101cd9cced934d3636b79b8d337",
+ "response": "{\"relations\": [{\"evidence_quote\": \"Our Privacy Notice describes how we handle the information you provide to us when you use the Services. For an explanation of our privacy practices, please visit our Privacy Notice located at https://www.perplexity.ai/hub/legal/privacy-notice.\", \"target\": \"Privacy Notice\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"In addition to our Acceptable Use Policy located at https://www.perplexity.ai/hub/legal/aup, you may not do any of the following in connection with your use of the Services (including Agentic Actions)\", \"target\": \"Acceptable Use Policy\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"In addition to our Acceptable Use Policy located at https://www.perplexity.ai/hub/legal/aup\", \"target\": \"Acceptable Use Policy\", \"type\": \"incorporates\"}, {\"evidence_quote\": \"If you are in a location subject to the EU Digital Services Act, Perplexity will apply these Terms (including the Acceptable Use Policy)\", \"target\": \"EU Digital Services Act\", \"type\": \"governed_by\"}, {\"evidence_quote\": \"p. violate any applicable law or regulation in connection with your access to or use of the Services\", \"target\": \"applicable law or regulation\", \"type\": \"implied_by_law\"}]}",
+ "done_reason": "stop"
+}

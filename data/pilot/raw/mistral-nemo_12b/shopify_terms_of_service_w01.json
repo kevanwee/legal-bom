@@ -1,0 +1,16 @@
+{
+ "model": "mistral-nemo:12b",
+ "component": "shopify_terms_of_service",
+ "window": 1,
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 2048
+ },
+ "think": null,
+ "prompt_sha256": "b07d150fa6ffe21f763a913e9edf873a266de6f0cff55ee07992450de8d23655",
+ "response": "{\"relations\": [\n  {\n    \"evidence_quote\": \"You are responsible for activating and deactivating these accounts and complying with their terms, which may be with various third parties, including but not limited to PayPal, Apple Pay, Google Payment and Shop Pay.\",\n    \"target\": \"terms of various third parties\",\n    \"type\": \"subject_to\"\n  },\n  {\n    \"evidence_quote\": \"By using Shop Pay on your Shopify Store, you agree to be bound by the Shop Pay Merchant Terms of Service, as they may be amended by Shopify from time to time.\",\n    \"target\": \"Shop Pay Merchant Terms of Service\",\n    \"type\": \"governed_by\"\n  },\n  {\n    \"evidence_quote\": \"If you do not agree to any changes to the Shop Pay Merchant Terms of Service, it is your responsibility to remove Shop Pay by managing your accelerated checkouts in your Shopify administrative console.\",\n    \"target\": \"Shop Pay Merchant Terms of Service\",\n    \"type\": \"governed_by\"\n  }\n]}",
+ "done_reason": "stop",
+ "error": null
+}
