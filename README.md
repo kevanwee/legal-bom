@@ -221,8 +221,7 @@ sheet, which is not included, and it would overwrite the coded label sheets.
   11 captured texts that pass a broad name filter (`code/pilot_labelsheet.py`).
   - An AI research assistant (Anthropic's Claude), working blind to B2 and to all candidates,
     drafted the labels. The frozen copies are `data/pilot/*_claude.csv`.
-  - The author then reviewed the labels for correctness.
-  - H is therefore human-reviewed, not independent human coding.
+  - The author then verified the labels. H is an author-verified answer key, not independent human coding.
   - H has 33 express edges. It also has 23 implied-by-law edges, listed separately in
     `by_law_sheet.csv`.
 
@@ -250,7 +249,7 @@ sheet, which is not included, and it would overwrite the coded label sheets.
 - H is drawn only from passages that passed a regex name filter, which favours the regex
   baseline.
 - Both reference sets began as Claude's work: B2 entirely, and H as a first cut that the author
-  reviewed.
+  verified.
 - The counts are small (19 and 33 edges), so the differences between methods are within a few
   edges.
 - llama3.1 lost 18 of its 87 windows, and mistral-nemo 1, to output cut off at the 2,048-token

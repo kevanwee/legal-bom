@@ -150,6 +150,9 @@ then reviews and corrects them.
 - H is described as human-reviewed: drafted by the AI research assistant and
   reviewed for correctness by the author. It is not described as independent
   human coding. This wording was confirmed by the author on 12 December 2026.
+  The essay calls H "an author-verified answer key". By the author's decision,
+  the essay does not state how many labels were changed. The repository holds
+  the record instead: the frozen `_claude` copies next to the final sheets.
 - The report includes:
   - the number and rate of labels the author changed, which is the measure
     of human correction;
