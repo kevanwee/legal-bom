@@ -1,0 +1,668 @@
+{
+ "name": "The same purchase as at 1 January 2027: B2 rows marked \"2027 counterpart of\" replace the rows they name (sources.md B2, Round 4 note)",
+ "as_of": "2027-01-01T00:00:00Z",
+ "entry": [
+  "perplexity_comet_tos",
+  "merchant_terms_of_sale_standin"
+ ],
+ "components": [
+  {
+   "id": "perplexity_comet_tos",
+   "title": "Comet Terms of Service (\"Browser Terms\")",
+   "kind": "contract_terms",
+   "issuer": "Perplexity AI, Inc",
+   "url": "https://www.perplexity.ai/hub/legal/comet-terms-of-service",
+   "status": "captured",
+   "version_note": "\"Last updated July 8, 2025\". The captures of 10 Aug 2025 and 6 Dec 2026 are substantively identical.",
+   "why": "The root agreement for using the Comet agent. It authorises a \"virtual agent\" to act on third-party services.",
+   "layer": "agent",
+   "version": "Last updated July 8, 2025",
+   "capture": "data/captures/perplexity_comet_tos_20261206102344.json"
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23",
+   "title": "Perplexity Terms of Service (General Terms), version of 23 Jan 2026",
+   "kind": "contract_terms",
+   "issuer": "Perplexity AI, Inc",
+   "url": "https://www.perplexity.ai/hub/legal/terms-of-service",
+   "status": "captured",
+   "version_note": "\"Last updated January 23, 2026\". **In force on 10 Dec 2026.**",
+   "why": "Incorporated into the Comet Terms. Contains the disclaimers, the US$100/6-month cap, the arbitration clause, and California law.",
+   "layer": "agent",
+   "version": "Last updated January 23, 2026",
+   "capture": "data/captures/perplexity_general_terms_2026_01_23_20261205073059.json"
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01",
+   "title": "Perplexity Terms of Service (General Terms), version effective 1 Jan 2027",
+   "kind": "contract_terms",
+   "issuer": "Perplexity AI, Inc",
+   "url": "https://www.perplexity.ai/hub/legal/terms-of-service",
+   "status": "captured",
+   "version_note": "\"Effective: January 1, 2027\". Posted between 15 and 24 Nov 2026. **Not yet in force on 10 Dec 2026.**",
+   "why": "The next version of the same component. Used for the diff demonstration: it adds Agentic Actions (s 1.3), and extends liability exclusions to agentic actions (s 8.2).",
+   "layer": "agent",
+   "version": "Effective: January 1, 2027",
+   "capture": "data/captures/perplexity_general_terms_2027_01_01_20261205073102.json"
+  },
+  {
+   "id": "perplexity_aup_2027_01_01",
+   "title": "Perplexity Acceptable Use Policy (effective 1 Jan 2027)",
+   "kind": "policy",
+   "issuer": "Perplexity AI, Inc",
+   "url": "https://www.perplexity.ai/hub/legal/aup",
+   "status": "captured",
+   "version_note": "\"Effective: January 1, 2027\"",
+   "why": "Incorporated by the 2027 General Terms. It covers Agentic Actions.",
+   "layer": "agent",
+   "version": "Effective: January 1, 2027",
+   "capture": "data/captures/perplexity_aup_2027_01_01_20261205215752.json"
+  },
+  {
+   "id": "perplexity_aup_current",
+   "title": "Perplexity Acceptable Use Policy (version currently in force)",
+   "kind": "policy",
+   "issuer": "Perplexity AI, Inc",
+   "url": "https://www.perplexity.ai/hub/legal/aup-prior-2025-07-08",
+   "status": "referenced",
+   "version_note": "Presumably dated 8 Jul 2025, inferred from the URL only. Unverified.",
+   "why": "The AUP page says it \"is incorporated into the terms and conditions ... you have entered into with Perplexity\". The 2026 General Terms contain no express AUP incorporation (see advisory adv_aup_incorporation_2026).",
+   "layer": "agent",
+   "version": "unverified"
+  },
+  {
+   "id": "perplexity_refunds_policy",
+   "title": "Perplexity Refunds Policy",
+   "kind": "policy",
+   "issuer": "Perplexity AI, Inc",
+   "status": "referenced",
+   "version_note": "unknown",
+   "why": "Incorporated by the 2027 General Terms, s 2.3. It concerns Perplexity subscriptions, not merchant goods.",
+   "layer": "agent",
+   "version": "unknown"
+  },
+  {
+   "id": "perplexity_comet_privacy_notice",
+   "title": "Comet Privacy Notice",
+   "kind": "policy",
+   "issuer": "Perplexity AI, Inc",
+   "url": "https://www.perplexity.ai/hub/legal/comet-privacy-notice",
+   "status": "referenced",
+   "version_note": "unknown",
+   "why": "The Comet Terms put it in place of the General Terms' privacy policy reference.",
+   "layer": "agent",
+   "version": "unknown"
+  },
+  {
+   "id": "jams_rules",
+   "title": "JAMS Comprehensive Arbitration Rules & Procedures (and Streamlined Rules, as applicable)",
+   "kind": "arbitral_rules",
+   "issuer": "JAMS",
+   "url": "https://www.jamsadr.com/rules-comprehensive-arbitration/",
+   "status": "referenced",
+   "version_note": "\"then in effect\" (2026 Terms) / \"in effect as of the filing date\" (2027 Terms)",
+   "why": "Incorporated into the arbitration clause of the General Terms.",
+   "layer": "agent",
+   "version": "then in effect"
+  },
+  {
+   "id": "california_law",
+   "title": "Law of the State of California (governing law)",
+   "kind": "foreign_law",
+   "issuer": "State of California",
+   "status": "referenced",
+   "version_note": "as in force from time to time",
+   "why": "Chosen by General Terms s 11.7 \"without regard to conflict of laws rules\".",
+   "layer": "law",
+   "version": "as in force from time to time"
+  },
+  {
+   "id": "merchant_terms_of_sale_standin",
+   "title": "Merchant storefront terms of service and refund policy (STAND-IN)",
+   "kind": "contract_terms",
+   "issuer": "the independent merchant (not identified)",
+   "status": "stand_in",
+   "version_note": "n/a",
+   "why": "The sale contract is between the consumer and the merchant (Comet Terms; Shopify ToS s 4). **Must be labelled as a placeholder** until a real merchant is chosen.",
+   "layer": "merchant",
+   "version": "n/a (stand-in)"
+  },
+  {
+   "id": "shopify_terms_of_service",
+   "title": "Shopify Terms of Service (merchant-facing)",
+   "kind": "contract_terms",
+   "issuer": "Shopify Inc",
+   "url": "https://www.shopify.com/legal/terms",
+   "status": "captured",
+   "version_note": "\"Last updated on: October 20, 2026\"",
+   "why": "CONTEXT ONLY: it binds the merchant, not the consumer. It evidences that the merchant must publish terms and a refund policy, and that the merchant is the seller of record.",
+   "layer": "merchant",
+   "version": "Last updated on: October 20, 2026",
+   "capture": "data/captures/shopify_terms_of_service_file.json"
+  },
+  {
+   "id": "shopify_storefront_agent_policy",
+   "title": "Shopify storefront agent instructions (robots.txt / agents.md)",
+   "kind": "notice",
+   "issuer": "Shopify Inc (on a Shopify-run demo store)",
+   "url": "https://theme-dawn-demo.myshopify.com/robots.txt",
+   "status": "captured",
+   "version_note": "retrieved 10 Dec 2026",
+   "why": "A non-contractual notice addressed to agents (identify as agent-initiated; use UCP/WebMCP; obtain buyer authorisation). Whether it is a Shopify-wide default is unverified.",
+   "layer": "merchant",
+   "version": "retrieved 10 Dec 2026",
+   "capture": "data/captures/shopify_storefront_agent_policy_file.json"
+  },
+  {
+   "id": "sg_eta_2010",
+   "title": "Electronic Transactions Act 2010",
+   "kind": "statute",
+   "issuer": "Singapore (AGC, Singapore Statutes Online)",
+   "url": "https://sso.agc.gov.sg/Act/ETA2010",
+   "status": "captured",
+   "version_note": "2020 RevEd; verified text = informal consolidation in force from 1 Feb 2023. A later version (8 Jan 2025, S 10/2025) is unread.",
+   "why": "Formation of contracts by automated message systems (ss 11, 14, 15). Input error (s 16). Parties may contract out (s 5(3)).",
+   "layer": "law",
+   "version": "2020 RevEd; consolidation in force from 1 Feb 2023",
+   "capture": "data/captures/sg_eta_2010_20240716170948.json"
+  },
+  {
+   "id": "sg_ucta_1977",
+   "title": "Unfair Contract Terms Act 1977",
+   "kind": "statute",
+   "issuer": "Singapore",
+   "url": "https://sso.agc.gov.sg/Act/UCTA1977",
+   "status": "captured",
+   "version_note": "2020 RevEd, in operation 31 Dec 2021; no later version as at 10 Dec 2026",
+   "why": "Controls exclusion and limitation clauses: ss 2, 3, 4, 11, 12. Overrides a foreign choice of law for a Singapore consumer (s 27(2)(b)). Arbitration agreements are not exclusion clauses (s 13(2)).",
+   "layer": "law",
+   "version": "2020 RevEd; in operation 31 Dec 2021",
+   "capture": "data/captures/sg_ucta_1977_20240914005234.json"
+  },
+  {
+   "id": "sg_cpfta_2003",
+   "title": "Consumer Protection (Fair Trading) Act 2003",
+   "kind": "statute",
+   "issuer": "Singapore",
+   "url": "https://sso.agc.gov.sg/Act/CPFTA2003",
+   "status": "captured",
+   "version_note": "2020 RevEd; current version 9 Mar 2025 (Act 5 of 2025). s 4 text verified only as at 31 Dec 2021.",
+   "why": "Unfair practices of suppliers (s 4). Second Schedule paras 11, 13 and 23.",
+   "layer": "law",
+   "version": "2020 RevEd; s 4 as at 31 Dec 2021",
+   "capture": "data/captures/sg_cpfta_2003_20240811190541.json"
+  },
+  {
+   "id": "sg_soga_1979",
+   "title": "Sale of Goods Act 1979",
+   "kind": "statute",
+   "issuer": "Singapore",
+   "url": "https://sso.agc.gov.sg/Act/SGA1979",
+   "status": "captured",
+   "version_note": "2020 RevEd; version of 1 Apr 2022, current as at 7 Dec 2025",
+   "why": "Implied terms of satisfactory quality and fitness for purpose (s 14). These cannot be excluded against a consumer (UCTA s 6(2)).",
+   "layer": "law",
+   "version": "2020 RevEd; version of 1 Apr 2022",
+   "capture": "data/captures/sg_soga_1979_20251206184310.json"
+  },
+  {
+   "id": "mas_eupg",
+   "title": "MAS E-Payments User Protection Guidelines",
+   "kind": "regulatory_guidance",
+   "issuer": "Monetary Authority of Singapore",
+   "url": "https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf",
+   "status": "captured",
+   "version_note": "with effect from 16 Dec 2024",
+   "why": "Liability for unauthorised or erroneous transactions. Largely inapplicable to Singapore-issued cards (see advisories).",
+   "layer": "law",
+   "version": "with effect from 16 Dec 2024",
+   "capture": "data/captures/mas_eupg_20241123080123.json"
+  },
+  {
+   "id": "abs_credit_card_code",
+   "title": "ABS Code of Practice for Banks – Credit Cards",
+   "kind": "industry_code",
+   "issuer": "The Association of Banks in Singapore",
+   "status": "referenced",
+   "version_note": "unknown",
+   "why": "Governs liability for unauthorised charges on Singapore-issued cards, which the EUPG defers to.",
+   "layer": "law",
+   "version": "unknown"
+  }
+ ],
+ "dependencies": [
+  {
+   "id": "dep_comet_incorporates_privacy_notice",
+   "from": "perplexity_comet_tos",
+   "to": "perplexity_comet_privacy_notice",
+   "relation": "incorporates",
+   "relation_text": "incorporates",
+   "evidence": "\"Notwithstanding any reference to a separate privacy policy in the General Terms, the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet.\"",
+   "pinpoint": "Comet ToS, \"Privacy Notice\"",
+   "confirmed": true,
+   "edge_class": "express"
+  },
+  {
+   "id": "dep_comet_merchant_subject_to",
+   "from": "perplexity_comet_tos",
+   "to": "merchant_terms_of_sale_standin",
+   "relation": "subject_to",
+   "relation_text": "subject_to",
+   "evidence": "\"Any exchange of data or other interaction between you and a third party provider and any purchase or use by you of any Third Party Service, is solely between you and such third party provider, and we will have no liability or obligation with respect to such exchange or interaction.\"",
+   "pinpoint": "Comet ToS, \"Connections with Third Party Services\"",
+   "confirmed": true,
+   "edge_class": "express"
+  },
+  {
+   "id": "dep_general2026_incorporates_jams",
+   "from": "perplexity_general_terms_2026_01_23",
+   "to": "jams_rules",
+   "relation": "incorporates",
+   "relation_text": "incorporates",
+   "evidence": "\"(those rules are deemed to be incorporated by reference into this section, and as of the date of these Terms)\"",
+   "pinpoint": "General Terms (23 Jan 2026) s 9.3",
+   "confirmed": true,
+   "edge_class": "express"
+  },
+  {
+   "id": "dep_general2026_governed_by_california",
+   "from": "perplexity_general_terms_2026_01_23",
+   "to": "california_law",
+   "relation": "governed_by",
+   "relation_text": "governed_by",
+   "evidence": "\"These Terms are governed by the laws of the State of California, without regard to conflict of laws rules, and the proper venue for any disputes arising out of or relating to any of the same will be the arbitration venue set forth in Section 9, or if arbitration does not apply, then the state and federal courts located in San Francisco, California.\"",
+   "pinpoint": "General Terms (23 Jan 2026) s 11.7",
+   "confirmed": true,
+   "edge_class": "express"
+  },
+  {
+   "id": "dep_general2027_incorporates_aup",
+   "from": "perplexity_general_terms_2027_01_01",
+   "to": "perplexity_aup_2027_01_01",
+   "relation": "incorporates",
+   "relation_text": "incorporates",
+   "evidence": "\"The Perplexity Acceptable Use Policy forms part of these Terms.\"",
+   "pinpoint": "General Terms (1 Jan 2027), opening paragraph",
+   "confirmed": true,
+   "edge_class": "express"
+  },
+  {
+   "id": "dep_general2027_incorporates_refunds",
+   "from": "perplexity_general_terms_2027_01_01",
+   "to": "perplexity_refunds_policy",
+   "relation": "incorporates",
+   "relation_text": "incorporates",
+   "evidence": "\"The Perplexity Refunds Policy forms part of these Terms.\"",
+   "pinpoint": "General Terms (1 Jan 2027) s 2.3",
+   "confirmed": true,
+   "edge_class": "express"
+  },
+  {
+   "id": "dep_general2027_incorporates_jams",
+   "from": "perplexity_general_terms_2027_01_01",
+   "to": "jams_rules",
+   "relation": "incorporates",
+   "relation_text": "incorporates",
+   "evidence": "\"The JAMS Rules are incorporated by reference into this Section 9.\"",
+   "pinpoint": "General Terms (1 Jan 2027) s 9.4",
+   "confirmed": true,
+   "edge_class": "express"
+  },
+  {
+   "id": "dep_general2027_governed_by_california",
+   "from": "perplexity_general_terms_2027_01_01",
+   "to": "california_law",
+   "relation": "governed_by",
+   "relation_text": "governed_by",
+   "evidence": "\"These Terms are governed by the laws of the State of California, without regard to conflict of laws rules\" (same clause as 2026)",
+   "pinpoint": "General Terms (1 Jan 2027) s 11.7",
+   "confirmed": true,
+   "edge_class": "express"
+  },
+  {
+   "id": "dep_aup_incorporated_claim",
+   "from": "perplexity_aup_2027_01_01",
+   "to": "perplexity_general_terms_2027_01_01",
+   "relation": "incorporates",
+   "relation_text": "incorporates (reverse claim, made by the policy itself)",
+   "evidence": "\"Please note that this Policy is incorporated into the terms and conditions or other agreement that you have entered into with Perplexity\"",
+   "pinpoint": "AUP (effective 1 Jan 2027), introduction. Record it as the policy's own claim; the operative words are in the 2027 General Terms.",
+   "confirmed": true,
+   "edge_class": "express"
+  },
+  {
+   "id": "dep_merchant_implied_soga",
+   "from": "merchant_terms_of_sale_standin",
+   "to": "sg_soga_1979",
+   "relation": "implied_by_law",
+   "relation_text": "implied_by_law",
+   "evidence": "s 14(2): \"Where the seller sells goods in the course of a business, there is an implied condition that the goods supplied under the contract are of satisfactory quality.\"",
+   "pinpoint": "Sale of Goods Act 1979 s 14(2), (3)",
+   "confirmed": true,
+   "edge_class": "by_law",
+   "conditional": "source is a stand-in: no text, so no evidencing words of its own"
+  },
+  {
+   "id": "dep_merchant_formation_eta",
+   "from": "merchant_terms_of_sale_standin",
+   "to": "sg_eta_2010",
+   "relation": "implied_by_law",
+   "relation_text": "implied_by_law",
+   "evidence": "\"A contract formed by the interaction of an automated message system and a natural person, or by the interaction of automated message systems, is not to be denied validity or enforceability solely on the ground that no natural person reviewed or intervened in each of the individual actions carried out by the automated message systems or the resulting contract.\"",
+   "pinpoint": "ETA 2010 s 15",
+   "confirmed": true,
+   "edge_class": "by_law",
+   "conditional": "source is a stand-in: no text, so no evidencing words of its own"
+  },
+  {
+   "id": "dep_merchant_cpfta",
+   "from": "merchant_terms_of_sale_standin",
+   "to": "sg_cpfta_2003",
+   "relation": "implied_by_law",
+   "relation_text": "implied_by_law",
+   "evidence": "Second Schedule para 13: \"Taking advantage of a consumer by including in an agreement terms or conditions that are harsh, oppressive or excessively one-sided so as to be unconscionable.\"",
+   "pinpoint": "CPFTA s 4(d), Second Schedule para 13",
+   "confirmed": true,
+   "edge_class": "by_law",
+   "conditional": "source is a stand-in: no text, so no evidencing words of its own"
+  },
+  {
+   "id": "dep_payment_mas_eupg",
+   "from": "perplexity_comet_tos",
+   "to": "mas_eupg",
+   "relation": "implied_by_law",
+   "relation_text": "implied_by_law (regulatory overlay on the payment leg)",
+   "evidence": "\"the liability apportionment set out in the Guidelines do not apply to transactions on credit cards, charge cards and debit cards issued in Singapore\"",
+   "pinpoint": "MAS EUPG para 1.2 fn 3; para 5.1. Record this edge with adv_mas_eupg_cards (not affected).",
+   "confirmed": true,
+   "edge_class": "by_law",
+   "edge_class_review": "Class set by the relation rule (implied_by_law -> by_law), but the target is MAS guidelines, not a statute; B2 labels the relation \"implied_by_law (regulatory overlay on the payment leg)\". For human decision."
+  },
+  {
+   "id": "dep_payment_abs_code",
+   "from": "mas_eupg",
+   "to": "abs_credit_card_code",
+   "relation": "subject_to",
+   "relation_text": "subject_to (deferral)",
+   "evidence": "fn 3 refers Singapore-issued cards to \"the ABS Code of Practice for Banks – Credit Cards\"",
+   "pinpoint": "MAS EUPG fn 3",
+   "confirmed": true,
+   "edge_class": "express",
+   "edge_class_review": "Class set by the relation rule (subject_to -> express), but the evidencing words are a footnote in MAS guidelines, not contract language; B2 labels the relation \"subject_to (deferral)\". For human decision."
+  },
+  {
+   "id": "dep_shopify_merchant_context",
+   "from": "shopify_terms_of_service",
+   "to": "merchant_terms_of_sale_standin",
+   "relation": "subject_to",
+   "relation_text": "subject_to (context: merchant-facing obligation)",
+   "evidence": "\"You acknowledge and agree to provide public-facing contact information, terms of service, a refund policy, and shipping policies ... on your Shopify Store\"; \"any contract of sale made through the Services is directly and only between you and the customer. You are the seller or merchant of record\"",
+   "pinpoint": "Shopify ToS (20 Oct 2026) s 4",
+   "confirmed": true,
+   "annotation": true
+  },
+  {
+   "id": "dep_version_general_terms",
+   "from": "perplexity_general_terms_2026_01_23",
+   "to": "perplexity_general_terms_2027_01_01",
+   "relation": null,
+   "relation_text": "(not a legal relation: version succession; model it as a component version, not as an edge)",
+   "evidence": "2027 page: \"Effective: January 1, 2027\"; link text \"Read the current Terms\" → /terms-of-service-prior-2026-01-23",
+   "pinpoint": "header of 2027 page",
+   "confirmed": false,
+   "not_confirmed_because": "no relation type in B2 (not an edge)"
+  },
+  {
+   "id": "dep_comet_incorporates_general_2027",
+   "from": "perplexity_comet_tos",
+   "to": "perplexity_general_terms_2027_01_01",
+   "relation": "incorporates",
+   "relation_text": "incorporates (2027 counterpart of dep_comet_incorporates_general; operative from 1 Jan 2027, see adv_floating_incorporation)",
+   "evidence": "\"The Perplexity Terms of Service located here: https://www.perplexity.ai/hub/legal/terms-of-service (the \"General Terms\"), are incorporated into these Browser Terms by reference, except as modified by these Browser Terms.\" (quotation marks as in the 2026 row) The words are in the Comet Terms and are unchanged. The 2027 text sits at the same URL (\"Effective: January 1, 2027\").",
+   "pinpoint": "Comet ToS, opening paragraph; 2027 General Terms, header",
+   "confirmed": true,
+   "edge_class": "express",
+   "counterpart_of": "dep_comet_incorporates_general"
+  },
+  {
+   "id": "dep_comet_overrides_general_privacy_2027",
+   "from": "perplexity_comet_tos",
+   "to": "perplexity_general_terms_2027_01_01",
+   "relation": "overrides",
+   "relation_text": "overrides (2027 counterpart of dep_comet_overrides_general_privacy)",
+   "evidence": "Comet words: \"Notwithstanding any reference to a separate privacy policy in the General Terms, the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet.\" 2027 words: \"Our Privacy Notice describes how we handle the information you provide to us when you use the Services. For an explanation of our privacy practices, please visit our Privacy Notice located at https://www.perplexity.ai/hub/legal/privacy-notice .\" Caveat: the 2027 text calls it a \"Privacy Notice\" (2026: \"Privacy Policy\"), while the Comet override speaks of \"a separate privacy policy\". Whether the override still bites is a matter of construction, so record the edge with that caveat.",
+   "pinpoint": "Comet ToS, \"Privacy Notice\"; 2027 General Terms s 4.1",
+   "confirmed": true,
+   "edge_class": "by_law",
+   "edge_class_review": "Class set by the relation rule (overrides -> by_law), but the evidencing words are a clause of the Comet ToS itself (\"Notwithstanding any reference to a separate privacy policy in the General Terms\"). Same as its 2026 row. For human decision.",
+   "counterpart_of": "dep_comet_overrides_general_privacy"
+  },
+  {
+   "id": "dep_comet_general_disclaimers_2027",
+   "from": "perplexity_comet_tos",
+   "to": "perplexity_general_terms_2027_01_01",
+   "relation": "incorporates",
+   "relation_text": "incorporates (2027 counterpart of dep_comet_general_disclaimers)",
+   "evidence": "Comet words (unchanged): \"FOR CLARITY, ALL DISCLAIMERS AND LIABILITY LIMITATIONS SET FORTH IN THE GENERAL TERMS APPLY TO YOUR USE OF COMET, INCLUDING THE SOFTWARE.\" In 2027 those limitations include: \"THE EXCLUSIONS AND LIMITATIONS IN THIS SECTION ALSO APPLY TO CLAIMS ARISING FROM AGENTIC ACTIONS, INCLUDING AGENTIC ACTIONS THAT ARE UNINTENDED, ERRONEOUS OR OUTSIDE THE SCOPE OF YOUR AUTHORIZATION, AND ANY FAILURE OR DELAY IN CARRYING OUT AN AGENTIC ACTION.\"",
+   "pinpoint": "Comet ToS, \"Disclaimers\"; 2027 General Terms s 8.2",
+   "confirmed": true,
+   "edge_class": "express",
+   "counterpart_of": "dep_comet_general_disclaimers"
+  },
+  {
+   "id": "dep_general2027_merchant_subject_to",
+   "from": "perplexity_general_terms_2027_01_01",
+   "to": "merchant_terms_of_sale_standin",
+   "relation": "subject_to",
+   "relation_text": "subject_to (2027 counterpart of dep_general2026_merchant_subject_to)",
+   "evidence": "\"Additional terms and conditions from Merchants will apply to any purchases you make using Shop, and you are responsible for reviewing and complying with such additional terms and conditions.\"",
+   "pinpoint": "2027 General Terms s 10(a), item 1 (as labelled in the extracted text). Same caveat as the 2026 row: \"Shop\" is Perplexity's own checkout (2026: \"ProShop\"), not Comet acting on a merchant's store. Note the new 2027 s 10(a), item 3: \"Agentic Actions related to Shop are subject to these Terms, including the Agentic Actions provisions in Section 1 and the disclaimers and limitations of liability in Section 8.\"",
+   "confirmed": false,
+   "edge_class": "express",
+   "counterpart_of": "dep_general2026_merchant_subject_to",
+   "not_confirmed_because": "2027 counterpart of the held-back ProShop row; B2: \"Same caveat as the 2026 row\". Left unconfirmed for the human reviewer."
+  },
+  {
+   "id": "dep_ucta_overrides_california_choice_2027",
+   "from": "sg_ucta_1977",
+   "to": "california_law",
+   "relation": "overrides",
+   "relation_text": "overrides (2027 counterpart of dep_ucta_overrides_california_choice)",
+   "evidence": "UCTA words as in the 2026 row (s 27(2)(b)). The 2027 term it acts on: \"These Terms are governed by the laws of the State of California, without regard to conflict of laws rules\"",
+   "pinpoint": "UCTA s 27(2)(b); 2027 General Terms s 11.7. Conditional: see adv_ucta_choice_of_law.",
+   "confirmed": true,
+   "edge_class": "by_law",
+   "counterpart_of": "dep_ucta_overrides_california_choice"
+  },
+  {
+   "id": "dep_ucta_controls_general_exclusions_2027",
+   "from": "perplexity_general_terms_2027_01_01",
+   "to": "sg_ucta_1977",
+   "relation": "implied_by_law",
+   "relation_text": "implied_by_law (2027 counterpart of dep_ucta_controls_general_exclusions)",
+   "evidence": "UCTA words as in the 2026 row (s 11(1); s 3). The 2027 term it acts on (s 8.2) now also refers to non-excludable law: \"NOTWITHSTANDING ANYTHING ELSE IN THESE TERMS, NOTHING IN THESE TERMS EXCLUDES OR LIMITS LIABILITY FOR THE COMPANY ENTITIES’ FRAUD, GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, OR ANY LIABILITY OR CONSUMER RIGHTS THAT CANNOT LAWFULLY BE EXCLUDED OR LIMITED.\"",
+   "pinpoint": "UCTA ss 3, 11, 12 (conditional on s 27); 2027 General Terms s 8.2",
+   "confirmed": true,
+   "edge_class": "by_law",
+   "counterpart_of": "dep_ucta_controls_general_exclusions"
+  }
+ ],
+ "advisories": [
+  {
+   "id": "adv_floating_incorporation",
+   "affects": [
+    "perplexity_comet_tos",
+    "perplexity_general_terms_2026_01_23",
+    "perplexity_general_terms_2027_01_01"
+   ],
+   "source_id": "S19 (Lufthansa [34]); captures of the General Terms URL (research-notes §2)",
+   "issue": "The Comet Terms incorporate the General Terms by URL, not by version, so the incorporated text changes when Perplexity posts a new version (next on 1 Jan 2027).",
+   "state": "affected",
+   "proposed_state": "affected",
+   "justification": "Incorporation is a question of construction (S19 [34]). The page itself says the 2027 version takes effect on 1 Jan 2027 and calls the 23 Jan 2026 version \"current\". The LBOM must pin the in-force version and flag the scheduled change."
+  },
+  {
+   "id": "adv_agentic_exclusions_2027",
+   "affects": [
+    "perplexity_general_terms_2027_01_01"
+   ],
+   "source_id": "the 2027 General Terms ss 1.3, 8.1, 8.2, 8.3; S5 (version modelling)",
+   "issue": "From 1 Jan 2027 the user bears the \"results or consequences of Agentic Actions\", and the liability exclusions expressly extend to agentic actions \"OUTSIDE THE SCOPE OF YOUR AUTHORIZATION\".",
+   "state": "not_affected",
+   "proposed_state": "not_affected (as at 10 Dec 2026); becomes affected on 1 Jan 2027",
+   "justification": "The version is not yet in force on the as-at date. This is the diff demonstration. Note that s 8.2 adds a carve-out for fraud, gross negligence, wilful misconduct and non-excludable consumer rights."
+  },
+  {
+   "id": "adv_ucta_choice_of_law",
+   "affects": [
+    "perplexity_general_terms_2026_01_23",
+    "california_law"
+   ],
+   "source_id": "UCTA s 27(2)(b), ss 3, 11, 12 (component sg_ucta_1977)",
+   "issue": "Whether UCTA applies despite the California choice of law depends on whether a Singapore-resident consumer \"dealt as consumer\" and took the \"essential steps\" in Singapore when accepting Perplexity's terms.",
+   "state": "under_investigation",
+   "proposed_state": "under_investigation",
+   "justification": "The consumer limb of s 27(2)(b) appears satisfied on the facts, but it has not been tested for online terms accepted in Singapore with a foreign provider. If UCTA applies, the US$100 cap must pass s 11 reasonableness (s 11(4): resources and insurance; s 11(5): burden on the party relying on it)."
+  },
+  {
+   "id": "adv_arbitration_not_exclusion",
+   "affects": [
+    "perplexity_general_terms_2026_01_23"
+   ],
+   "source_id": "UCTA s 13(2)",
+   "issue": "The JAMS arbitration clause is not itself an exclusion or restriction of liability for UCTA purposes.",
+   "state": "not_affected",
+   "proposed_state": "not_affected",
+   "justification": "s 13(2) expressly excludes written arbitration agreements from treatment as exclusion clauses. The separate question of enforceability against a consumer is not analysed here."
+  },
+  {
+   "id": "adv_cpfta_unconscionable_terms",
+   "affects": [
+    "perplexity_general_terms_2026_01_23",
+    "merchant_terms_of_sale_standin"
+   ],
+   "source_id": "CPFTA s 4(d), Second Schedule paras 11, 13 (component sg_cpfta_2003)",
+   "issue": "One-sided terms, or terms that misstate a consumer's rights and remedies, may be an unfair practice by a \"supplier\".",
+   "state": "under_investigation",
+   "proposed_state": "under_investigation",
+   "justification": "It is unclear whether Perplexity is a \"supplier\" in relation to a free service and a third-party sale. The merchant terms are a stand-in. The current text of s 4 is not verified (Gaps)."
+  },
+  {
+   "id": "adv_eta_no_attribution",
+   "affects": [
+    "sg_eta_2010"
+   ],
+   "source_id": "ETA 2010 Part 2 (arrangement; no attribution section); S21 (HC [92], on the 1999 Act's s 13)",
+   "issue": "The 2010 Act has no statutory rule attributing an automated message system's communications to a party, unlike the 1999 Act described in *Chwee Kin Keong*. Attribution of the agent's acts therefore rests on common-law agency and contract.",
+   "state": "affected",
+   "proposed_state": "affected",
+   "justification": "This is a gap in the law layer that bears directly on agent purchases. It is verified against the 1 Feb 2023 consolidation; the 2025 amendment is unread (Gaps)."
+  },
+  {
+   "id": "adv_eta_input_error_natural_person",
+   "affects": [
+    "sg_eta_2010",
+    "merchant_terms_of_sale_standin"
+   ],
+   "source_id": "ETA 2010 s 16(1)–(3)",
+   "issue": "The input-error withdrawal right is framed for \"a natural person\" who makes an input error and has no opportunity to correct it, so it may not cover an error generated by the user's own AI agent.",
+   "state": "under_investigation",
+   "proposed_state": "under_investigation",
+   "justification": "Whether an agent's erroneous instruction counts as the user's \"input error\" is a question of construction with no authority found. The merchant can also vary or exclude s 16 by agreement (s 5(3))."
+  },
+  {
+   "id": "adv_quoine_deterministic_only",
+   "affects": [
+    "sg_eta_2010",
+    "merchant_terms_of_sale_standin"
+   ],
+   "source_id": "S24 (Quoine [97]–[98], [103])",
+   "issue": "Quoine fixes relevant knowledge, for unilateral mistake, at the programmer's state of mind for *deterministic* algorithms. An LLM agent is non-deterministic.",
+   "state": "under_investigation",
+   "proposed_state": "under_investigation",
+   "justification": "The court limited its reasoning to deterministic algorithms ([15], [97]–[98]). The dissent anticipates adaptation for AI. Its application to Comet is open."
+  },
+  {
+   "id": "adv_chwee_kin_keong_mistake",
+   "affects": [
+    "merchant_terms_of_sale_standin"
+   ],
+   "source_id": "S21 (HC [91]–[96]; CA [2005] SGCA 2 not read)",
+   "issue": "Unilateral mistake can avoid an online contract where the buyer knew or should have known of a pricing error, and this raises the question whose knowledge counts when an agent buys.",
+   "state": "under_investigation",
+   "proposed_state": "under_investigation",
+   "justification": "The principle applies, but the agent's knowledge raises the Quoine question above. The CA reasoning is not verified."
+  },
+  {
+   "id": "adv_amazon_tool_not_person",
+   "affects": [
+    "perplexity_comet_tos"
+   ],
+   "source_id": "S23 (slip op 15, 17, 19, 21 n 5)",
+   "issue": "A US appellate court treats the Comet Assistant as the user's tool, so that the user is the one who acts, which supports attributing the agent's purchases to the user.",
+   "state": "under_investigation",
+   "proposed_state": "under_investigation",
+   "justification": "The decision is persuasive only in Singapore and limited to the CFAA context. The court expressly declined to set a regime for agentic AI (17). It aligns with the Comet Terms' \"virtual agent to act on your behalf\" wording."
+  },
+  {
+   "id": "adv_mas_eupg_cards",
+   "affects": [
+    "mas_eupg"
+   ],
+   "source_id": "MAS EUPG para 1.2 fn 3; paras 4.1, 5.1",
+   "issue": "The EUPG's liability rules for unauthorised transactions do not apply to Singapore-issued credit, charge or debit cards. Those cards fall under the ABS Credit Card Code.",
+   "state": "not_affected",
+   "proposed_state": "not_affected",
+   "justification": "This rests on express scope exclusions (fn 3; para 5.1). Justification in CycloneDX terms: `requires_environment` (applies only if payment is by a non-card e-payment).",
+   "cdx_justification": "requires_environment"
+  },
+  {
+   "id": "adv_mas_eupg_authorised",
+   "affects": [
+    "mas_eupg",
+    "abs_credit_card_code"
+   ],
+   "source_id": "MAS EUPG definition of \"unauthorised transaction\"; para 5.3; fn 4",
+   "issue": "A purchase that the user's agent initiates on the user's instruction is likely an *authorised* transaction (made with the account user's knowledge and consent), so unauthorised-transaction protection would not help with agent error.",
+   "state": "under_investigation",
+   "proposed_state": "under_investigation",
+   "justification": "The definition turns on \"actual or imputed knowledge and implied or express consent\". Agent-initiated transactions outside the user's instructions are untested. The ABS Code text was not retrieved."
+  },
+  {
+   "id": "adv_shopify_agent_notice",
+   "affects": [
+    "shopify_storefront_agent_policy",
+    "perplexity_comet_tos"
+   ],
+   "source_id": "S20 (Beltran [131], [137]); S23 (21 n 5)",
+   "issue": "Shopify storefront files instruct agents to identify themselves and not use \"scripted form fills\", while Comet operates by browsing pages, and this notice may or may not bind anyone.",
+   "state": "under_investigation",
+   "proposed_state": "under_investigation",
+   "justification": "It is a browsewrap-type notice addressed to software. Notice is fact-centric (S20 [137]). Private terms may regulate access (S23 21 n 5). Whether it is the default on all stores is unverified."
+  },
+  {
+   "id": "adv_aup_incorporation_2026",
+   "affects": [
+    "perplexity_aup_current",
+    "perplexity_general_terms_2026_01_23"
+   ],
+   "source_id": "S19 (Lufthansa [34])",
+   "issue": "The AUP claims to be incorporated into the user's agreement, but the in-force 2026 General Terms contain no express reference incorporating it.",
+   "state": "under_investigation",
+   "proposed_state": "under_investigation",
+   "justification": "Incorporation depends on the words of the contract (S19). A text search of the 23 Jan 2026 capture finds no occurrence of \"Acceptable Use\" or \"/aup\". Express incorporation comes only with the 2027 version."
+  },
+  {
+   "id": "adv_soga_non_excludable",
+   "affects": [
+    "merchant_terms_of_sale_standin",
+    "sg_soga_1979"
+   ],
+   "source_id": "UCTA s 6(2); SOGA s 14",
+   "issue": "The merchant cannot exclude the implied terms of satisfactory quality and fitness for purpose against a consumer.",
+   "state": "affected",
+   "proposed_state": "affected",
+   "justification": "This is a mandatory rule (UCTA s 6(2)). It applies to every merchant whatever its stand-in terms say."
+  }
+ ]
+}

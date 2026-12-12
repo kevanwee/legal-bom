@@ -1,0 +1,681 @@
+{
+ "old_total": 46,
+ "new_total": 92,
+ "in_both": 19,
+ "only_in_old": [
+  {
+   "id": "perplexity_general_terms_2026_01_23:c001",
+   "kind": "incorporation",
+   "match": "governed by the",
+   "target": null,
+   "snippet": "These Terms do not govern use of the Company’s APIs (which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service) or Perplexity Pro for Enterprise (which is governed by the Perplexity Pro for Enterprise Terms located her..."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c002",
+   "kind": "link",
+   "match": "https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service",
+   "target": "https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service",
+   "snippet": "These Terms do not govern use of the Company’s APIs (which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service) or Perplexity Pro for Enterprise (which is governed by the Perplexity Pro for Enterprise Terms located here: (https://www.perplexity.ai/hub/legal/enterprise-terms-of-service)."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c003",
+   "kind": "incorporation",
+   "match": "governed by the",
+   "target": null,
+   "snippet": "...Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service) or Perplexity Pro for Enterprise (which is governed by the Perplexity Pro for Enterprise Terms located here: (https://www.perplexity.ai/hub/legal/enterprise-terms-of-service)."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c004",
+   "kind": "link",
+   "match": "https://www.perplexity.ai/hub/legal/enterprise-terms-of-service",
+   "target": "https://www.perplexity.ai/hub/legal/enterprise-terms-of-service",
+   "snippet": "These Terms do not govern use of the Company’s APIs (which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service) or Perplexity Pro for Enterprise (which is governed by the Perplexity Pro for Enterprise Terms located here: (https://www.perplexity.ai/hub/legal/enterprise-terms-of-service)."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c007",
+   "kind": "governing_law",
+   "match": "CLASS ACTION WAIVER",
+   "target": null,
+   "snippet": "YOU HAVE THE RIGHT TO OPT-OUT OF THE ARBITRATION CLAUSE AND THE CLASS ACTION WAIVER AS EXPLAINED IN SECTION 9."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c008",
+   "kind": "section_ref",
+   "match": "SECTION 9",
+   "target": null,
+   "snippet": "YOU HAVE THE RIGHT TO OPT-OUT OF THE ARBITRATION CLAUSE AND THE CLASS ACTION WAIVER AS EXPLAINED IN SECTION 9."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c010",
+   "kind": "incorporation",
+   "match": "subject to",
+   "target": null,
+   "snippet": "Free trials may be subject to additional terms and conditions, are non-transferrable, and have no monetary value."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c012",
+   "kind": "link",
+   "match": "https://www.perplexity.ai/hub/legal/privacy-policy",
+   "target": "https://www.perplexity.ai/hub/legal/privacy-policy.",
+   "snippet": "For an explanation of our privacy practices, please visit our Privacy Policy located at https://www.perplexity.ai/hub/legal/privacy-policy."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c019",
+   "kind": "section_ref",
+   "match": "SECTION 8.2",
+   "target": null,
+   "snippet": "8.1.3 THE LAWS OF CERTAIN JURISDICTIONS, INCLUDING THE STATE OF NEW JERSEY, DO NOT ALLOW LIMITATIONS ON IMPLIED WARRANTIES OR THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES AS SET FORTH IN SECTION 8.2 BELOW."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c023",
+   "kind": "governing_law",
+   "match": "Arbitration Agreement",
+   "target": null,
+   "snippet": "9.3 Arbitration Agreement and Class Action Waiver."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c024",
+   "kind": "governing_law",
+   "match": "Class Action Waiver",
+   "target": null,
+   "snippet": "9.3 Arbitration Agreement and Class Action Waiver."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c025",
+   "kind": "governing_law",
+   "match": "binding arbitration",
+   "target": null,
+   "snippet": "You and the Company agree that any Claim will be settled by final and binding arbitration, using the English language, administered by JAMS under its Comprehensive Arbitration Rules and Procedures (the “JAMS Rules”) then in effect (those rules are deemed to be incorporated by reference into this sec..."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c026",
+   "kind": "governing_law",
+   "match": "Arbitration Rules",
+   "target": null,
+   "snippet": "...ree that any Claim will be settled by final and binding arbitration, using the English language, administered by JAMS under its Comprehensive Arbitration Rules and Procedures (the “JAMS Rules”) then in effect (those rules are deemed to be incorporated by reference into this section, and as of the da..."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c027",
+   "kind": "incorporation",
+   "match": "incorporated by reference",
+   "target": null,
+   "snippet": "...nistered by JAMS under its Comprehensive Arbitration Rules and Procedures (the “JAMS Rules”) then in effect (those rules are deemed to be incorporated by reference into this section, and as of the date of these Terms)."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c028",
+   "kind": "governing_law",
+   "match": "Arbitration Agreement",
+   "target": null,
+   "snippet": "Because your contract with the Company, these Terms, and this Arbitration Agreement concern interstate commerce, the Federal Arbitration Act (“FAA”) governs the arbitrability of all disputes."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c029",
+   "kind": "statutory_ref",
+   "match": "Federal Arbitration Act",
+   "target": null,
+   "snippet": "Because your contract with the Company, these Terms, and this Arbitration Agreement concern interstate commerce, the Federal Arbitration Act (“FAA”) governs the arbitrability of all disputes."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c030",
+   "kind": "incorporation",
+   "match": "governed by the",
+   "target": null,
+   "snippet": "Payment of all filing, administration, and arbitrator costs and expenses will be governed by the JAMS Rules, except that if you demonstrate that any such costs and expenses owed by you under those rules would be prohibitively more expensive than a court proceeding, the Company will pay the amount of..."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c032",
+   "kind": "incorporation",
+   "match": "governed by the",
+   "target": null,
+   "snippet": "If the arbitrator finds that either the substance of your Claim or the relief sought in the demand is frivolous or brought for an improper purpose (as measured by the standards set forth in Federal Rule of Civil Procedure 11(b)), then the payment of all fees will be governed by the JAMS Rules."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c033",
+   "kind": "governing_law",
+   "match": "Class Action waiver",
+   "target": null,
+   "snippet": "If you opt out of only the arbitration provisions, and not also the Class Action waiver, the Class Action waiver still applies."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c034",
+   "kind": "governing_law",
+   "match": "Class Action waiver",
+   "target": null,
+   "snippet": "You may not opt out of only the Class Action waiver and not also the arbitration provisions."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c035",
+   "kind": "incorporation",
+   "match": "SUBJECT TO",
+   "target": null,
+   "snippet": "IF THE DISPUTE IS SUBJECT TO ARBITRATION, THE ARBITRATOR WILL NOT HAVE THE AUTHORITY TO COMBINE OR AGGREGATE CLAIMS, CONDUCT A CLASS ACTION, OR MAKE AN AWARD TO ANY PERSON OR ENTITY NOT A PARTY TO THE ARBITRATION."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c036",
+   "kind": "governing_law",
+   "match": "CLASS ACTION WAIVER",
+   "target": null,
+   "snippet": "IF THIS CLASS ACTION WAIVER IS LIMITED, VOIDED, OR FOUND UNENFORCEABLE, THEN, UNLESS THE PARTIES MUTUALLY AGREE OTHERWISE, THE PARTIES’ AGREEMENT TO ARBITRATE SHALL BE NULL AND VOID WITH RESPECT TO SUCH PROCEEDING SO LONG AS THE PROCEEDING IS PERMITTED TO PROCEED AS A CLASS ACTION."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c037",
+   "kind": "section_ref",
+   "match": "Section 10.1",
+   "target": null,
+   "snippet": "Company may send you text messages in connection with your order, and you consent to receiving such text messages in accordance with Section 10.1 above, [provided that, if you do not provide or opt-out of such consent, you will be unable to make any purchases using ProShop]; and Company may send you..."
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c038",
+   "kind": "section_ref",
+   "match": "Section 10.1",
+   "target": null,
+   "snippet": "...Shop]; and Company may send you text messages in connection with your order, and you consent to receiving such text messages in accordance with Section 10.1 above, [provided that, if you do not provide or opt-out of such consent, you will be unable to make any purchases using ProShop]"
+  },
+  {
+   "id": "perplexity_general_terms_2026_01_23:c039",
+   "kind": "section_ref",
+   "match": "Section 10.1",
+   "target": null,
+   "snippet": "10.1.3 Company may send you text messages in connection with your order, and you consent to receiving such text messages in accordance with Section 10.1 above, [provided that, if you do not provide or opt-out of such consent, you will be unable to make any purchases using ProShop]; and"
+  }
+ ],
+ "only_in_new": [
+  {
+   "id": "perplexity_general_terms_2027_01_01:c001",
+   "kind": "link",
+   "match": "current Terms",
+   "target": "https://www.perplexity.ai/hub/legal/terms-of-service-prior-2026-01-23",
+   "snippet": "Read the current Terms"
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c002",
+   "kind": "incorporation",
+   "match": "governed by the",
+   "target": null,
+   "snippet": "These Terms do not govern use of the Company’s APIs (which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service) or Perplexity Enterprise (which is governed by the Perplexity Enterprise Terms and Conditions located here..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c003",
+   "kind": "link",
+   "match": "https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service",
+   "target": "https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service",
+   "snippet": "These Terms do not govern use of the Company’s APIs (which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service) or Perplexity Enterprise (which is governed by the Perplexity Enterprise Terms and Conditions located here: https://www.perplexity.ai/hub/legal/enterprise-terms-of-service)."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c004",
+   "kind": "incorporation",
+   "match": "governed by the",
+   "target": null,
+   "snippet": "...ity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service) or Perplexity Enterprise (which is governed by the Perplexity Enterprise Terms and Conditions located here: https://www.perplexity.ai/hub/legal/enterprise-terms-of-service)."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c005",
+   "kind": "link",
+   "match": "https://www.perplexity.ai/hub/legal/enterprise-terms-of-service",
+   "target": "https://www.perplexity.ai/hub/legal/enterprise-terms-of-service",
+   "snippet": "These Terms do not govern use of the Company’s APIs (which are governed by the Perplexity API Terms of Service located here: https://www.perplexity.ai/hub/legal/perplexity-api-terms-of-service) or Perplexity Enterprise (which is governed by the Perplexity Enterprise Terms and Conditions located here: https://www.perplexity.ai/hub/legal/enterprise-terms-of-service)."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c006",
+   "kind": "link",
+   "match": "Acceptable Use Policy",
+   "target": "https://www.perplexity.ai/hub/legal/aup",
+   "snippet": "The Perplexity Acceptable Use Policy forms part of these Terms."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c007",
+   "kind": "incorporation",
+   "match": "forms part of",
+   "target": null,
+   "snippet": "The Perplexity Acceptable Use Policy forms part of these Terms."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c010",
+   "kind": "governing_law",
+   "match": "CLASS ACTION WAIVER",
+   "target": null,
+   "snippet": "YOU HAVE THE RIGHT TO OPT OUT OF THE ARBITRATION CLAUSE AND THE CLASS ACTION WAIVER AS EXPLAINED IN SECTION 9."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c011",
+   "kind": "section_ref",
+   "match": "SECTION 9",
+   "target": null,
+   "snippet": "YOU HAVE THE RIGHT TO OPT OUT OF THE ARBITRATION CLAUSE AND THE CLASS ACTION WAIVER AS EXPLAINED IN SECTION 9."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c013",
+   "kind": "section_ref",
+   "match": "Section 8",
+   "target": null,
+   "snippet": "The disclaimers and limitations of liability in Section 8 apply to Agentic Actions."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c014",
+   "kind": "link",
+   "match": "Refunds Policy",
+   "target": "https://www.perplexity.ai/help-center/en/articles/10354288-refunds",
+   "snippet": "The Perplexity Refunds Policy forms part of these Terms."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c015",
+   "kind": "incorporation",
+   "match": "forms part of",
+   "target": null,
+   "snippet": "The Perplexity Refunds Policy forms part of these Terms."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c016",
+   "kind": "incorporation",
+   "match": "subject to",
+   "target": null,
+   "snippet": "Free trials may be subject to additional terms and conditions, are non-transferrable, may only be used once per user, and have no monetary value."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c018",
+   "kind": "link",
+   "match": "https://www.perplexity.ai/hub/legal/privacy-notice",
+   "target": "https://www.perplexity.ai/hub/legal/privacy-notice",
+   "snippet": "For an explanation of our privacy practices, please visit our Privacy Notice located at https://www.perplexity.ai/hub/legal/privacy-notice."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c019",
+   "kind": "link",
+   "match": "https://www.perplexity.ai/hub/legal/aup",
+   "target": "https://www.perplexity.ai/hub/legal/aup",
+   "snippet": "We hereby permit you to use the Services for purposes that comply with these Terms and our Acceptable Use Policy located at https://www.perplexity.ai/hub/legal/aup."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c020",
+   "kind": "incorporation",
+   "match": "In addition to",
+   "target": null,
+   "snippet": "In addition to our Acceptable Use Policy located at https://www.perplexity.ai/hub/legal/aup, you may not do any of the following in connection with your use of the Services (including Agentic Actions), unless applicable laws or regulations prohibit these restrictions or you have our written permissi..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c021",
+   "kind": "incorporation",
+   "match": "subject to",
+   "target": null,
+   "snippet": "If you are in a location subject to the EU Digital Services Act, Perplexity will apply these Terms (including the Acceptable Use Policy) in a diligent, objective and proportionate manner."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c022",
+   "kind": "statutory_ref",
+   "match": "EU Digital Services Act",
+   "target": null,
+   "snippet": "If you are in a location subject to the EU Digital Services Act, Perplexity will apply these Terms (including the Acceptable Use Policy) in a diligent, objective and proportionate manner."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c024",
+   "kind": "incorporation",
+   "match": "in addition to",
+   "target": null,
+   "snippet": "If we reasonably determine you have violated this Section, we may, in addition to our other rights, warn you, close or consolidate your requests, limit how or how often you may contact us, require you to use a specific channel, or suspend or block your access to some or all Support Channels, tempora..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c025",
+   "kind": "section_ref",
+   "match": "Section 9",
+   "target": null,
+   "snippet": "Restricting your access to Support Channels will not affect your ability to cancel a subscription, exercise your rights under our Privacy Notice or applicable law, or send notices under Section 9 or Section 11.8."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c026",
+   "kind": "section_ref",
+   "match": "Section 11.8",
+   "target": null,
+   "snippet": "Restricting your access to Support Channels will not affect your ability to cancel a subscription, exercise your rights under our Privacy Notice or applicable law, or send notices under Section 9 or Section 11.8."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c027",
+   "kind": "incorporation",
+   "match": "subject to",
+   "target": null,
+   "snippet": "To the fullest extent permitted by applicable law, and subject to these Terms, the Company may in our sole discretion remove, screen, edit, or delete any of Your Content."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c033",
+   "kind": "section_ref",
+   "match": "SECTION 8.2",
+   "target": null,
+   "snippet": "THE LAWS OF CERTAIN JURISDICTIONS, INCLUDING THE STATE OF NEW JERSEY, DO NOT ALLOW LIMITATIONS ON IMPLIED WARRANTIES OR THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES AS SET FORTH IN SECTION 8.2 BELOW."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c037",
+   "kind": "incorporation",
+   "match": "Subject to",
+   "target": null,
+   "snippet": "9.2 Claims Subject to Arbitration."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c038",
+   "kind": "section_ref",
+   "match": "Section 9",
+   "target": null,
+   "snippet": "You and the Company agree to arbitration of all disputes, controversies, or claims arising from or relating in any way to the Services and any use of, access, or lack of access therefore (hereafter, “Claim”), pursuant to the procedure outlined in this Section 9."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c039",
+   "kind": "section_ref",
+   "match": "Section 9",
+   "target": null,
+   "snippet": "Notwithstanding this Section 9, you and the Company agree that the following types of claims will be resolved in a court of proper jurisdiction:"
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c040",
+   "kind": "incorporation",
+   "match": "subject to",
+   "target": null,
+   "snippet": "You and the Company agree that in the event of any dispute (regardless of whether the dispute is subject to arbitration under Section 9.2), either party will first contact the other party and make a good faith effort to resolve the dispute before resorting to more formal means of resolution, includi..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c041",
+   "kind": "section_ref",
+   "match": "Section 9.2",
+   "target": null,
+   "snippet": "You and the Company agree that in the event of any dispute (regardless of whether the dispute is subject to arbitration under Section 9.2), either party will first contact the other party and make a good faith effort to resolve the dispute before resorting to more formal means of resolution, includi..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c042",
+   "kind": "governing_law",
+   "match": "Arbitration Agreement",
+   "target": null,
+   "snippet": "9.4 Arbitration Agreement and Class Action Waiver."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c043",
+   "kind": "governing_law",
+   "match": "Class Action Waiver",
+   "target": null,
+   "snippet": "9.4 Arbitration Agreement and Class Action Waiver."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c044",
+   "kind": "section_ref",
+   "match": "Section 9.3",
+   "target": null,
+   "snippet": "Neither you nor the Company may commence an arbitration against the other until after the Informal Resolution Period has ended and the pre-arbitration requirements described in Section 9.3 have been satisfied."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c045",
+   "kind": "section_ref",
+   "match": "Section 9.3",
+   "target": null,
+   "snippet": "A court will have authority to enforce the requirements described in Section 9.3, including the power to enjoin the filing or prosecution of an arbitration where the claimant did not provide a complete Notice of Dispute and/or did not personally participate in a timely requested Informal Settlement ..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c046",
+   "kind": "section_ref",
+   "match": "Section 9.3",
+   "target": null,
+   "snippet": "The court also may enjoin the assessment or collection of arbitration fees incurred as a result of an arbitration initiated without first satisfying the requirements described in Section 9.3."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c047",
+   "kind": "section_ref",
+   "match": "Section 9.3",
+   "target": null,
+   "snippet": "During any court challenge about whether a claimant has satisfied the requirements described in Section 9.3, the arbitration will be automatically stayed."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c048",
+   "kind": "section_ref",
+   "match": "Section 9.3",
+   "target": null,
+   "snippet": "...in connection with an arbitration unless the claimant has complied with the Notice of Dispute and Informal Settlement Conference requirements of Section 9.3."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c049",
+   "kind": "section_ref",
+   "match": "Section 9.3",
+   "target": null,
+   "snippet": "You and the Company agree that after attempting informal resolution as outlined in Section 9.3, any remaining Claim will be resolved by final and binding arbitration."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c050",
+   "kind": "governing_law",
+   "match": "binding arbitration",
+   "target": null,
+   "snippet": "You and the Company agree that after attempting informal resolution as outlined in Section 9.3, any remaining Claim will be resolved by final and binding arbitration."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c051",
+   "kind": "governing_law",
+   "match": "Arbitration Rules",
+   "target": null,
+   "snippet": "Any arbitration initiated pursuant to this section will be administered by JAMS in the English language under its Comprehensive Arbitration Rules and Procedures and, where applicable, the JAMS Policy on Consumer Arbitrations Pursuant to Pre-Dispute Clauses Minimum Standards of Procedural Fairness (t..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c052",
+   "kind": "incorporation",
+   "match": "incorporated by reference",
+   "target": null,
+   "snippet": "The JAMS Rules are incorporated by reference into this Section 9."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c053",
+   "kind": "section_ref",
+   "match": "Section 9",
+   "target": null,
+   "snippet": "The JAMS Rules are incorporated by reference into this Section 9."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c054",
+   "kind": "section_ref",
+   "match": "Section 9.8",
+   "target": null,
+   "snippet": "If a Mass Arbitration (as defined in Section 9.8) is filed, the JAMS Mass Arbitration Procedures and Guidelines will apply as provided in Section 9.8."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c055",
+   "kind": "section_ref",
+   "match": "Section 9.8",
+   "target": null,
+   "snippet": "(If a Demand is part of a mass arbitration, Section 9.8 contains additional requirements for commencing arbitration.) The claimant must send a copy of the Demand for Arbitration to the other party."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c056",
+   "kind": "governing_law",
+   "match": "Arbitration Agreement",
+   "target": null,
+   "snippet": "Because your contract with the Company, these Terms, and this Arbitration Agreement concern interstate commerce, the substantive and procedural provisions of the Federal Arbitration Act (“FAA”) govern the interpretation and enforcement of this arbitration provision."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c057",
+   "kind": "statutory_ref",
+   "match": "Federal Arbitration Act",
+   "target": null,
+   "snippet": "Because your contract with the Company, these Terms, and this Arbitration Agreement concern interstate commerce, the substantive and procedural provisions of the Federal Arbitration Act (“FAA”) govern the interpretation and enforcement of this arbitration provision."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c058",
+   "kind": "section_ref",
+   "match": "Section 9",
+   "target": null,
+   "snippet": "Disputes over the scope and enforceability of this Section 9, or whether a dispute can or must be arbitrated, including whether a third-party to this agreement can enforce this arbitration provision, shall be submitted to the arbitrator in the first instance."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c059",
+   "kind": "section_ref",
+   "match": "section 9.8",
+   "target": null,
+   "snippet": "For purposes of this section, the administration of a mass arbitration conducted pursuant to section 9.8 is not a Class Action."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c060",
+   "kind": "incorporation",
+   "match": "subject to",
+   "target": null,
+   "snippet": "If a Claim is subject to arbitration, the arbitrator may award relief (including damages, restitution, and declaratory relief) only in favor of the individual party seeking relief and only to the extent necessary to provide relief warranted by that party’s individual claim."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c061",
+   "kind": "section_ref",
+   "match": "Section 9.8",
+   "target": null,
+   "snippet": "Further, except as specified in Section 9.8, unless both you and we agree otherwise, the arbitrator may not consolidate the claims of more than one person (except for the claims of multiple people using the same account), and the arbitrator may not otherwise preside over any form of a representative..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c062",
+   "kind": "governing_law",
+   "match": "class action waiver",
+   "target": null,
+   "snippet": "If this class action waiver is limited, voided, or found unenforceable, then, unless the parties mutually agree otherwise, the parties’ agreement to arbitrate shall be null and void with respect to such proceeding so long as the proceeding is permitted to proceed as a Class Action; this arbitration ..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c063",
+   "kind": "governing_law",
+   "match": "arbitration agreement",
+   "target": null,
+   "snippet": "... arbitrate shall be null and void with respect to such proceeding so long as the proceeding is permitted to proceed as a Class Action; this arbitration agreement shall remain enforceable as to individual disputes not brought on a class or representative basis."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c064",
+   "kind": "incorporation",
+   "match": "governed by the",
+   "target": null,
+   "snippet": "Payment of all filing, administration, and arbitrator costs and expenses will be governed by the JAMS Rules (and, in a Mass Arbitration, by the JAMS Mass Arbitration Procedures and Guidelines and the JAMS Mass Arbitration Procedures Fee Schedule, allocated consistent with the JAMS Rules), except tha..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c066",
+   "kind": "incorporation",
+   "match": "governed by the",
+   "target": null,
+   "snippet": "... improper purpose (as measured by the standards set forth in Federal Rule of Civil Procedure 11(b)), then: (a) the payment of all fees will be governed by the JAMS Comprehensive Arbitration Rules and Procedures, without regard for these Terms or the JAMS Consumer Minimum Standards that would otherwi..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c067",
+   "kind": "governing_law",
+   "match": "Arbitration Rules",
+   "target": null,
+   "snippet": "...e standards set forth in Federal Rule of Civil Procedure 11(b)), then: (a) the payment of all fees will be governed by the JAMS Comprehensive Arbitration Rules and Procedures, without regard for these Terms or the JAMS Consumer Minimum Standards that would otherwise limit a party’s share; and (b) th..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c068",
+   "kind": "section_ref",
+   "match": "Section 9",
+   "target": null,
+   "snippet": "You have the right to opt out and not be bound by Section 9 by sending written notice of your decision to opt out to Perplexity AI, Inc., via submission of the following form online: https://perplexity.typeform.com/arb-opt-out."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c069",
+   "kind": "incorporation",
+   "match": "in addition to",
+   "target": null,
+   "snippet": "...by individual claimants represented by the same law firm or by law firms or organizations acting in coordination (a “Mass Arbitration”), then, in addition to the JAMS Rules, the Mass Arbitration will be administered under the JAMS Mass Arbitration Procedures and Guidelines and the JAMS Mass Arbitrat..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c070",
+   "kind": "section_ref",
+   "match": "Section 9.8",
+   "target": null,
+   "snippet": "You and the Company agree that this Section 9.8 is their written agreement to apply the JAMS Mass Arbitration Procedures under Procedure 1(a) of those Procedures, and that the number stated in this subsection is the number of Demands specified in the parties’ agreement under Procedure 1(c) of those ..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c071",
+   "kind": "section_ref",
+   "match": "Section 9.4",
+   "target": null,
+   "snippet": "Those requirements include a separate Demand for each claimant that complies with Section 9.4, accompanied by a sworn declaration from claimant’s counsel that the information in the Demand is true and correct to the best of counsel’s knowledge."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c072",
+   "kind": "section_ref",
+   "match": "Section 9.3",
+   "target": null,
+   "snippet": "Each Demand must also show that a Notice of Dispute was sent for that claimant under Section 9.3 and that the claimant participated in an Informal Settlement Conference pursuant to Section 9.3 if one was timely requested."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c073",
+   "kind": "section_ref",
+   "match": "Section 9.8",
+   "target": null,
+   "snippet": "Grouping or consolidating Demands under this Section 9.8 is solely for efficient administration and is not a Class Action."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c074",
+   "kind": "section_ref",
+   "match": "Section 9.8",
+   "target": null,
+   "snippet": "This Section 9.8 is intended to be severable from the rest of this arbitration provision."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c075",
+   "kind": "section_ref",
+   "match": "Section 9.8",
+   "target": null,
+   "snippet": "If a court or arbitrator of competent jurisdiction finds this Section 9.8, or any part of this Section 9.8, or the JAMS Mass Arbitration Procedures unenforceable as applied to a Mass Arbitration, that unenforceable part will be severed and all of the cases resolved as efficiently as possible, using ..."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c076",
+   "kind": "section_ref",
+   "match": "Section 9.8",
+   "target": null,
+   "snippet": "A finding that some or all of Section 9.8 is unenforceable will not by itself make the arbitration agreement void, and it will not trigger the final paragraph of Section 9.5."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c077",
+   "kind": "governing_law",
+   "match": "arbitration agreement",
+   "target": null,
+   "snippet": "A finding that some or all of Section 9.8 is unenforceable will not by itself make the arbitration agreement void, and it will not trigger the final paragraph of Section 9.5."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c078",
+   "kind": "section_ref",
+   "match": "Section 9.5",
+   "target": null,
+   "snippet": "A finding that some or all of Section 9.8 is unenforceable will not by itself make the arbitration agreement void, and it will not trigger the final paragraph of Section 9.5."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c079",
+   "kind": "incorporation",
+   "match": "incorporated into this agreement by reference",
+   "target": null,
+   "snippet": "JAMS shall administer the appeal consistent with its Optional Arbitration Appeal Procedures, which are incorporated into this agreement by reference."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c080",
+   "kind": "section_ref",
+   "match": "Section 11.1",
+   "target": null,
+   "snippet": "Company may send you text messages in connection with your order, and you consent to receiving such text messages in accordance with Section 11.1 below."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c081",
+   "kind": "incorporation",
+   "match": "subject to",
+   "target": null,
+   "snippet": "Agentic Actions related to Shop are subject to these Terms, including the Agentic Actions provisions in Section 1 and the disclaimers and limitations of liability in Section 8."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c082",
+   "kind": "section_ref",
+   "match": "Section 1",
+   "target": null,
+   "snippet": "Agentic Actions related to Shop are subject to these Terms, including the Agentic Actions provisions in Section 1 and the disclaimers and limitations of liability in Section 8."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c083",
+   "kind": "section_ref",
+   "match": "Section 8",
+   "target": null,
+   "snippet": "Agentic Actions related to Shop are subject to these Terms, including the Agentic Actions provisions in Section 1 and the disclaimers and limitations of liability in Section 8."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c085",
+   "kind": "incorporation",
+   "match": "subject to",
+   "target": null,
+   "snippet": "Additionally, and subject to these Terms, the Company may in our sole discretion suspend, disable, or delete your Account and/or the Services (or any part of the foregoing, including your access to Support Channels)."
+  },
+  {
+   "id": "perplexity_general_terms_2027_01_01:c087",
+   "kind": "incorporation",
+   "match": "subject to",
+   "target": null,
+   "snippet": "...t be used, exported, re-exported, transferred, or otherwise provided to any person (a) located, operating, or resident in a country or territory subject to comprehensive U.S. economic sanctions (including Cuba, Iran, North Korea, and the following regions of Ukraine: Crimea, the so-called Donetsk Pe..."
+  }
+ ]
+}

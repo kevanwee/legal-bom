@@ -1,0 +1,76 @@
+{
+ "name": "Singapore consumer buys a physical product from a Shopify-hosted merchant using Perplexity Comet (as at 10 December 2026)",
+ "as_of": "2026-12-10T00:00:00Z",
+ "layers": {
+  "perplexity_comet_tos": "agent",
+  "perplexity_general_terms_2026_01_23": "agent",
+  "perplexity_general_terms_2027_01_01": "agent",
+  "perplexity_aup_2027_01_01": "agent",
+  "perplexity_aup_current": "agent",
+  "perplexity_refunds_policy": "agent",
+  "perplexity_comet_privacy_notice": "agent",
+  "jams_rules": "agent",
+  "california_law": "law",
+  "merchant_terms_of_sale_standin": "merchant",
+  "shopify_terms_of_service": "merchant",
+  "shopify_storefront_agent_policy": "merchant",
+  "sg_eta_2010": "law",
+  "sg_ucta_1977": "law",
+  "sg_cpfta_2003": "law",
+  "sg_soga_1979": "law",
+  "mas_eupg": "law",
+  "abs_credit_card_code": "law"
+ },
+ "versions": {
+  "perplexity_comet_tos": "Last updated July 8, 2025",
+  "perplexity_general_terms_2026_01_23": "Last updated January 23, 2026",
+  "perplexity_general_terms_2027_01_01": "Effective: January 1, 2027",
+  "perplexity_aup_2027_01_01": "Effective: January 1, 2027",
+  "perplexity_aup_current": "unverified",
+  "perplexity_refunds_policy": "unknown",
+  "perplexity_comet_privacy_notice": "unknown",
+  "jams_rules": "then in effect",
+  "california_law": "as in force from time to time",
+  "merchant_terms_of_sale_standin": "n/a (stand-in)",
+  "shopify_terms_of_service": "Last updated on: October 20, 2026",
+  "shopify_storefront_agent_policy": "retrieved 10 Dec 2026",
+  "sg_eta_2010": "2020 RevEd; consolidation in force from 1 Feb 2023",
+  "sg_ucta_1977": "2020 RevEd; in operation 31 Dec 2021",
+  "sg_cpfta_2003": "2020 RevEd; s 4 as at 31 Dec 2021",
+  "sg_soga_1979": "2020 RevEd; version of 1 Apr 2022",
+  "mas_eupg": "with effect from 16 Dec 2024",
+  "abs_credit_card_code": "unknown"
+ },
+ "captures": {
+  "perplexity_comet_tos": "data/captures/perplexity_comet_tos_20261206102344.json",
+  "perplexity_general_terms_2026_01_23": "data/captures/perplexity_general_terms_2026_01_23_20261205073059.json",
+  "perplexity_general_terms_2027_01_01": "data/captures/perplexity_general_terms_2027_01_01_20261205073102.json",
+  "perplexity_aup_2027_01_01": "data/captures/perplexity_aup_2027_01_01_20261205215752.json",
+  "shopify_terms_of_service": "data/captures/shopify_terms_of_service_file.json",
+  "shopify_storefront_agent_policy": "data/captures/shopify_storefront_agent_policy_file.json",
+  "sg_eta_2010": "data/captures/sg_eta_2010_20240716170948.json",
+  "sg_ucta_1977": "data/captures/sg_ucta_1977_20240914005234.json",
+  "sg_cpfta_2003": "data/captures/sg_cpfta_2003_20240811190541.json",
+  "sg_soga_1979": "data/captures/sg_soga_1979_20251206184310.json",
+  "mas_eupg": "data/captures/mas_eupg_20241123080123.json"
+ },
+ "hold_back": {
+  "dep_general2026_merchant_subject_to": "B2 caveat: the clause applies to ProShop, not to Comet acting on a third-party store, and the Researcher says to include it only with that caveat or omit it. Left unconfirmed for the human reviewer.",
+  "dep_general2027_merchant_subject_to": "2027 counterpart of the held-back ProShop row; B2: \"Same caveat as the 2026 row\". Left unconfirmed for the human reviewer."
+ },
+ "edge_class_review": {
+  "dep_comet_overrides_general_privacy": "Class set by the relation rule (overrides -> by_law), but the evidencing words are a clause of the Comet ToS itself (\"Notwithstanding any reference to a separate privacy policy in the General Terms\"). For human decision.",
+  "dep_payment_abs_code": "Class set by the relation rule (subject_to -> express), but the evidencing words are a footnote in MAS guidelines, not contract language; B2 labels the relation \"subject_to (deferral)\". For human decision.",
+  "dep_payment_mas_eupg": "Class set by the relation rule (implied_by_law -> by_law), but the target is MAS guidelines, not a statute; B2 labels the relation \"implied_by_law (regulatory overlay on the payment leg)\". For human decision.",
+  "dep_comet_overrides_general_privacy_2027": "Class set by the relation rule (overrides -> by_law), but the evidencing words are a clause of the Comet ToS itself (\"Notwithstanding any reference to a separate privacy policy in the General Terms\"). Same as its 2026 row. For human decision."
+ },
+ "bill_2027": {
+  "name": "The same purchase as at 1 January 2027: B2 rows marked \"2027 counterpart of\" replace the rows they name (sources.md B2, Round 4 note)",
+  "as_of": "2027-01-01T00:00:00Z"
+ },
+ "entry": [
+  "perplexity_comet_tos",
+  "merchant_terms_of_sale_standin"
+ ],
+ "entry_note": "sources.md B1: the Comet Terms are 'the root agreement for using the Comet agent'; the sale contract is between the consumer and the merchant."
+}

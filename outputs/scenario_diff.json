@@ -1,0 +1,40 @@
+{
+ "changed": [],
+ "added": [],
+ "removed": [],
+ "rewired": {
+  "perplexity_comet_tos": {
+   "added": [
+    "perplexity_general_terms_2027_01_01"
+   ],
+   "removed": [
+    "perplexity_general_terms_2026_01_23"
+   ]
+  },
+  "perplexity_general_terms_2026_01_23": {
+   "added": [],
+   "removed": [
+    "sg_ucta_1977"
+   ]
+  },
+  "perplexity_general_terms_2027_01_01": {
+   "added": [
+    "sg_ucta_1977"
+   ],
+   "removed": []
+  }
+ },
+ "now_reachable": [
+  "perplexity_aup_2027_01_01",
+  "perplexity_general_terms_2027_01_01",
+  "perplexity_refunds_policy"
+ ],
+ "no_longer_reachable": [
+  "perplexity_general_terms_2026_01_23"
+ ],
+ "impacted": {
+  "perplexity_aup_2027_01_01": "perplexity_general_terms_2027_01_01 <- perplexity_aup_2027_01_01",
+  "perplexity_comet_tos": "perplexity_general_terms_2026_01_23 <- perplexity_comet_tos",
+  "scenario": "perplexity_comet_tos <- scenario"
+ }
+}

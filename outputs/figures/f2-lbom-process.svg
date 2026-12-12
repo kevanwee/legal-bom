@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 605 374" width="605" height="374">
+<rect width="605" height="374" fill="#fff"/>
+<rect x="14.0" y="24.0" width="180.0" height="150.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
+<circle cx="14.0" cy="24.0" r="10" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="14.0" y="28.5" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">1</text>
+<text x="104.0" y="45.0" font-family="Times New Roman, Times, serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">Capture</text>
+<line x1="26" y1="53" x2="182" y2="53" stroke="#000" stroke-width="0.75"/>
+<text x="23.0" y="70.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Fetch a live page or Wayback</text>
+<text x="30.0" y="83.5" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">raw copy; cache it</text>
+<text x="23.0" y="100.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Extract and normalise the text</text>
+<text x="23.0" y="116.5" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Record URL, UTC time, text</text>
+<text x="30.0" y="130.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">SHA-256 and stated date</text>
+<rect x="22.0" y="148.0" width="164.0" height="18.0" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<text x="104.0" y="161.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="middle" fill="#000">capture record</text>
+<rect x="218.0" y="24.0" width="180.0" height="150.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
+<circle cx="218.0" cy="24.0" r="10" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="218.0" y="28.5" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">2</text>
+<text x="308.0" y="45.0" font-family="Times New Roman, Times, serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">Candidate Dependencies</text>
+<line x1="230" y1="53" x2="386" y2="53" stroke="#000" stroke-width="0.75"/>
+<text x="227.0" y="70.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Pattern scan, no LLM</text>
+<text x="227.0" y="86.5" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Links, incorporation, governing</text>
+<text x="234.0" y="100.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">law, statutory references</text>
+<text x="227.0" y="116.5" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Exact sentence kept as evidence</text>
+<rect x="226.0" y="148.0" width="164.0" height="18.0" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<text x="308.0" y="161.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="middle" fill="#000">candidates, confirmed: false</text>
+<line x1="422.0" y1="24.0" x2="426.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="429.0" y1="24.0" x2="433.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="436.0" y1="24.0" x2="440.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="443.0" y1="24.0" x2="447.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="450.0" y1="24.0" x2="454.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="457.0" y1="24.0" x2="461.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="464.0" y1="24.0" x2="468.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="471.0" y1="24.0" x2="475.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="478.0" y1="24.0" x2="482.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="485.0" y1="24.0" x2="489.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="492.0" y1="24.0" x2="496.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="499.0" y1="24.0" x2="503.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="506.0" y1="24.0" x2="510.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="513.0" y1="24.0" x2="517.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="520.0" y1="24.0" x2="524.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="527.0" y1="24.0" x2="531.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="534.0" y1="24.0" x2="538.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="541.0" y1="24.0" x2="545.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="548.0" y1="24.0" x2="552.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="555.0" y1="24.0" x2="559.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="562.0" y1="24.0" x2="566.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="569.0" y1="24.0" x2="573.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="576.0" y1="24.0" x2="580.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="583.0" y1="24.0" x2="587.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="590.0" y1="24.0" x2="594.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="597.0" y1="24.0" x2="601.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="24.0" x2="602.0" y2="28.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="31.0" x2="602.0" y2="35.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="38.0" x2="602.0" y2="42.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="45.0" x2="602.0" y2="49.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="52.0" x2="602.0" y2="56.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="59.0" x2="602.0" y2="63.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="66.0" x2="602.0" y2="70.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="73.0" x2="602.0" y2="77.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="80.0" x2="602.0" y2="84.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="87.0" x2="602.0" y2="91.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="94.0" x2="602.0" y2="98.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="101.0" x2="602.0" y2="105.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="108.0" x2="602.0" y2="112.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="115.0" x2="602.0" y2="119.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="122.0" x2="602.0" y2="126.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="129.0" x2="602.0" y2="133.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="136.0" x2="602.0" y2="140.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="143.0" x2="602.0" y2="147.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="150.0" x2="602.0" y2="154.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="157.0" x2="602.0" y2="161.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="164.0" x2="602.0" y2="168.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="171.0" x2="602.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="602.0" y1="174.0" x2="598.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="595.0" y1="174.0" x2="591.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="588.0" y1="174.0" x2="584.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="581.0" y1="174.0" x2="577.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="574.0" y1="174.0" x2="570.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="567.0" y1="174.0" x2="563.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="560.0" y1="174.0" x2="556.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="553.0" y1="174.0" x2="549.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="546.0" y1="174.0" x2="542.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="539.0" y1="174.0" x2="535.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="532.0" y1="174.0" x2="528.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="525.0" y1="174.0" x2="521.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="518.0" y1="174.0" x2="514.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="511.0" y1="174.0" x2="507.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="504.0" y1="174.0" x2="500.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="497.0" y1="174.0" x2="493.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="490.0" y1="174.0" x2="486.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="483.0" y1="174.0" x2="479.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="476.0" y1="174.0" x2="472.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="469.0" y1="174.0" x2="465.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="462.0" y1="174.0" x2="458.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="455.0" y1="174.0" x2="451.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="448.0" y1="174.0" x2="444.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="441.0" y1="174.0" x2="437.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="434.0" y1="174.0" x2="430.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="427.0" y1="174.0" x2="423.0" y2="174.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="174.0" x2="422.0" y2="170.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="167.0" x2="422.0" y2="163.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="160.0" x2="422.0" y2="156.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="153.0" x2="422.0" y2="149.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="146.0" x2="422.0" y2="142.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="139.0" x2="422.0" y2="135.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="132.0" x2="422.0" y2="128.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="125.0" x2="422.0" y2="121.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="118.0" x2="422.0" y2="114.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="111.0" x2="422.0" y2="107.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="104.0" x2="422.0" y2="100.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="97.0" x2="422.0" y2="93.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="90.0" x2="422.0" y2="86.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="83.0" x2="422.0" y2="79.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="76.0" x2="422.0" y2="72.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="69.0" x2="422.0" y2="65.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="62.0" x2="422.0" y2="58.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="55.0" x2="422.0" y2="51.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="48.0" x2="422.0" y2="44.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="41.0" x2="422.0" y2="37.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="34.0" x2="422.0" y2="30.0" stroke="#000" stroke-width="1.0"/>
+<line x1="422.0" y1="27.0" x2="422.0" y2="24.0" stroke="#000" stroke-width="1.0"/>
+<circle cx="422.0" cy="24.0" r="10" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="422.0" y="28.5" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">3</text>
+<text x="512.0" y="45.0" font-family="Times New Roman, Times, serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">Human Confirmation</text>
+<line x1="434" y1="53" x2="590" y2="53" stroke="#000" stroke-width="0.75"/>
+<text x="431.0" y="70.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Reviewer reads each candidate</text>
+<text x="438.0" y="83.5" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">and its evidence</text>
+<text x="431.0" y="100.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Sets confirmed: true</text>
+<text x="431.0" y="116.5" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Unconfirmed candidates stay out</text>
+<text x="438.0" y="130.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">of the BOM</text>
+<rect x="430.0" y="148.0" width="164.0" height="18.0" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<text x="512.0" y="161.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="middle" fill="#000">confirmed dependencies</text>
+<rect x="422.0" y="214.0" width="180.0" height="150.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
+<circle cx="422.0" cy="214.0" r="10" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="422.0" y="218.5" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">4</text>
+<text x="512.0" y="235.0" font-family="Times New Roman, Times, serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">Advisories</text>
+<line x1="434" y1="243" x2="590" y2="243" stroke="#000" stroke-width="0.75"/>
+<text x="431.0" y="260.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Known issues from the cited</text>
+<text x="438.0" y="273.5" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">sources</text>
+<text x="431.0" y="290.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Each with source, affected</text>
+<text x="438.0" y="303.5" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">documents, analysis state and</text>
+<text x="438.0" y="317.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">justification</text>
+<rect x="430.0" y="338.0" width="164.0" height="18.0" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<text x="512.0" y="351.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="middle" fill="#000">VEX-style advisories</text>
+<rect x="218.0" y="214.0" width="180.0" height="150.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
+<circle cx="218.0" cy="214.0" r="10" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="218.0" y="218.5" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">5</text>
+<text x="308.0" y="235.0" font-family="Times New Roman, Times, serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">CycloneDX 1.6 BOM</text>
+<line x1="230" y1="243" x2="386" y2="243" stroke="#000" stroke-width="0.75"/>
+<text x="227.0" y="260.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Components, dependencies,</text>
+<text x="234.0" y="273.5" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">vulnerabilities</text>
+<text x="227.0" y="290.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Validated against the 1.6</text>
+<text x="234.0" y="303.5" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">schema</text>
+<text x="227.0" y="320.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">• Diff, graph and table</text>
+<rect x="226.0" y="338.0" width="164.0" height="18.0" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<text x="308.0" y="351.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="middle" fill="#000">scenario.cdx.json</text>
+<polyline points="196.0,99.0 216.0,99.0" fill="none" stroke="#000" stroke-width="1.0"/>
+<polygon points="216.0,99.0 210.6,96.4 210.6,101.6" fill="#000"/>
+<polyline points="400.0,99.0 420.0,99.0" fill="none" stroke="#000" stroke-width="1.0"/>
+<polygon points="420.0,99.0 414.6,96.4 414.6,101.6" fill="#000"/>
+<polyline points="512.0,176.0 512.0,202.0" fill="none" stroke="#000" stroke-width="1.0"/>
+<polygon points="512.0,202.0 514.6,196.6 509.4,196.6" fill="#000"/>
+<polyline points="420.0,289.0 400.0,289.0" fill="none" stroke="#000" stroke-width="1.0"/>
+<polygon points="400.0,289.0 405.4,291.6 405.4,286.4" fill="#000"/>
+<rect x="18.0" y="234.0" width="24.0" height="12.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
+<text x="50.0" y="244.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">automated step (lbom)</text>
+<line x1="18.0" y1="258.0" x2="22.0" y2="258.0" stroke="#000" stroke-width="1.0"/>
+<line x1="25.0" y1="258.0" x2="29.0" y2="258.0" stroke="#000" stroke-width="1.0"/>
+<line x1="32.0" y1="258.0" x2="36.0" y2="258.0" stroke="#000" stroke-width="1.0"/>
+<line x1="39.0" y1="258.0" x2="42.0" y2="258.0" stroke="#000" stroke-width="1.0"/>
+<line x1="42.0" y1="258.0" x2="42.0" y2="262.0" stroke="#000" stroke-width="1.0"/>
+<line x1="42.0" y1="265.0" x2="42.0" y2="269.0" stroke="#000" stroke-width="1.0"/>
+<line x1="42.0" y1="270.0" x2="38.0" y2="270.0" stroke="#000" stroke-width="1.0"/>
+<line x1="35.0" y1="270.0" x2="31.0" y2="270.0" stroke="#000" stroke-width="1.0"/>
+<line x1="28.0" y1="270.0" x2="24.0" y2="270.0" stroke="#000" stroke-width="1.0"/>
+<line x1="21.0" y1="270.0" x2="18.0" y2="270.0" stroke="#000" stroke-width="1.0"/>
+<line x1="18.0" y1="270.0" x2="18.0" y2="266.0" stroke="#000" stroke-width="1.0"/>
+<line x1="18.0" y1="263.0" x2="18.0" y2="259.0" stroke="#000" stroke-width="1.0"/>
+<text x="50.0" y="268.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">human step</text>
+<rect x="18.0" y="282.0" width="24.0" height="12.0" fill="#e6e6e6" stroke="none" stroke-width="0"/>
+<text x="50.0" y="292.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">artefact the stage produces</text>
+</svg>

@@ -1,0 +1,7 @@
+# Third-party texts re-downloaded by `lbom.py refetch` are not redistributed.
+data/captures/
+data/raw/refetch/
+data/raw/manifest.csv
+outputs/figures/*.md
+__pycache__/
+.venv/

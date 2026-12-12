@@ -1,0 +1,85 @@
+graph LR
+  scenario["Singapore consumer buys a physical product from a Shopify-hosted merchant using Perplexity Comet (as at 10 December 2026)"]
+  subgraph agent_layer["agent layer"]
+    perplexity_comet_tos["Comet Terms of Service ('Browser Terms')<br/>Last updated July 8, 2025"]
+    perplexity_general_terms_2026_01_23["Perplexity Terms of Service (General Terms), version of 23 Jan 2026<br/>Last updated January 23, 2026"]
+    perplexity_general_terms_2027_01_01["Perplexity Terms of Service (General Terms), version effective 1 Jan 2027<br/>Effective: January 1, 2027"]
+    perplexity_aup_2027_01_01["Perplexity Acceptable Use Policy (effective 1 Jan 2027)<br/>Effective: January 1, 2027"]
+    perplexity_aup_current["Perplexity Acceptable Use Policy (version currently in force) [referenced]<br/>unverified"]
+    perplexity_refunds_policy["Perplexity Refunds Policy [referenced]<br/>unknown"]
+    perplexity_comet_privacy_notice["Comet Privacy Notice [referenced]<br/>unknown"]
+    jams_rules["JAMS Comprehensive Arbitration Rules & Procedures (and Streamlined Rules, as applicable) [referenced]<br/>then in effect"]
+  end
+  subgraph law_layer["law layer"]
+    california_law["Law of the State of California (governing law) [referenced]<br/>as in force from time to time"]
+    sg_eta_2010["Electronic Transactions Act 2010<br/>2020 RevEd; consolidation in force from 1 Feb 2023"]
+    sg_ucta_1977["Unfair Contract Terms Act 1977<br/>2020 RevEd; in operation 31 Dec 2021"]
+    sg_cpfta_2003["Consumer Protection (Fair Trading) Act 2003<br/>2020 RevEd; s 4 as at 31 Dec 2021"]
+    sg_soga_1979["Sale of Goods Act 1979<br/>2020 RevEd; version of 1 Apr 2022"]
+    mas_eupg["MAS E-Payments User Protection Guidelines<br/>with effect from 16 Dec 2024"]
+    abs_credit_card_code["ABS Code of Practice for Banks – Credit Cards [referenced]<br/>unknown"]
+  end
+  subgraph merchant_layer["merchant layer"]
+    merchant_terms_of_sale_standin["Merchant storefront terms of service and refund policy (STAND-IN) [stand_in]<br/>n/a (stand-in)"]
+    shopify_terms_of_service["Shopify Terms of Service (merchant-facing)<br/>Last updated on: October 20, 2026"]
+    shopify_storefront_agent_policy["Shopify storefront agent instructions (robots.txt / agents.md)<br/>retrieved 10 Dec 2026"]
+  end
+  scenario --> perplexity_comet_tos
+  scenario --> merchant_terms_of_sale_standin
+  perplexity_comet_tos -->|incorporates, overrides, incorporates| perplexity_general_terms_2026_01_23
+  perplexity_comet_tos -->|incorporates| perplexity_comet_privacy_notice
+  perplexity_comet_tos -->|subject_to| merchant_terms_of_sale_standin
+  perplexity_comet_tos -->|implied_by_law| mas_eupg
+  perplexity_general_terms_2026_01_23 -->|incorporates| jams_rules
+  perplexity_general_terms_2026_01_23 -->|governed_by| california_law
+  perplexity_general_terms_2026_01_23 -->|implied_by_law| sg_ucta_1977
+  perplexity_general_terms_2027_01_01 -->|incorporates| perplexity_aup_2027_01_01
+  perplexity_general_terms_2027_01_01 -->|incorporates| perplexity_refunds_policy
+  perplexity_general_terms_2027_01_01 -->|incorporates| jams_rules
+  perplexity_general_terms_2027_01_01 -->|governed_by| california_law
+  perplexity_aup_2027_01_01 -->|incorporates| perplexity_general_terms_2027_01_01
+  merchant_terms_of_sale_standin -->|implied_by_law| sg_soga_1979
+  merchant_terms_of_sale_standin -->|implied_by_law| sg_eta_2010
+  merchant_terms_of_sale_standin -->|implied_by_law| sg_cpfta_2003
+  sg_ucta_1977 -->|overrides| california_law
+  mas_eupg -->|subject_to| abs_credit_card_code
+  adv_floating_incorporation{{"adv_floating_incorporation: exploitable"}}
+  adv_floating_incorporation -.-> perplexity_comet_tos
+  adv_floating_incorporation -.-> perplexity_general_terms_2026_01_23
+  adv_floating_incorporation -.-> perplexity_general_terms_2027_01_01
+  adv_agentic_exclusions_2027{{"adv_agentic_exclusions_2027: not_affected"}}
+  adv_agentic_exclusions_2027 -.-> perplexity_general_terms_2027_01_01
+  adv_ucta_choice_of_law{{"adv_ucta_choice_of_law: in_triage"}}
+  adv_ucta_choice_of_law -.-> perplexity_general_terms_2026_01_23
+  adv_ucta_choice_of_law -.-> california_law
+  adv_arbitration_not_exclusion{{"adv_arbitration_not_exclusion: not_affected"}}
+  adv_arbitration_not_exclusion -.-> perplexity_general_terms_2026_01_23
+  adv_cpfta_unconscionable_terms{{"adv_cpfta_unconscionable_terms: in_triage"}}
+  adv_cpfta_unconscionable_terms -.-> perplexity_general_terms_2026_01_23
+  adv_cpfta_unconscionable_terms -.-> merchant_terms_of_sale_standin
+  adv_eta_no_attribution{{"adv_eta_no_attribution: exploitable"}}
+  adv_eta_no_attribution -.-> sg_eta_2010
+  adv_eta_input_error_natural_person{{"adv_eta_input_error_natural_person: in_triage"}}
+  adv_eta_input_error_natural_person -.-> sg_eta_2010
+  adv_eta_input_error_natural_person -.-> merchant_terms_of_sale_standin
+  adv_quoine_deterministic_only{{"adv_quoine_deterministic_only: in_triage"}}
+  adv_quoine_deterministic_only -.-> sg_eta_2010
+  adv_quoine_deterministic_only -.-> merchant_terms_of_sale_standin
+  adv_chwee_kin_keong_mistake{{"adv_chwee_kin_keong_mistake: in_triage"}}
+  adv_chwee_kin_keong_mistake -.-> merchant_terms_of_sale_standin
+  adv_amazon_tool_not_person{{"adv_amazon_tool_not_person: in_triage"}}
+  adv_amazon_tool_not_person -.-> perplexity_comet_tos
+  adv_mas_eupg_cards{{"adv_mas_eupg_cards: not_affected"}}
+  adv_mas_eupg_cards -.-> mas_eupg
+  adv_mas_eupg_authorised{{"adv_mas_eupg_authorised: in_triage"}}
+  adv_mas_eupg_authorised -.-> mas_eupg
+  adv_mas_eupg_authorised -.-> abs_credit_card_code
+  adv_shopify_agent_notice{{"adv_shopify_agent_notice: in_triage"}}
+  adv_shopify_agent_notice -.-> shopify_storefront_agent_policy
+  adv_shopify_agent_notice -.-> perplexity_comet_tos
+  adv_aup_incorporation_2026{{"adv_aup_incorporation_2026: in_triage"}}
+  adv_aup_incorporation_2026 -.-> perplexity_aup_current
+  adv_aup_incorporation_2026 -.-> perplexity_general_terms_2026_01_23
+  adv_soga_non_excludable{{"adv_soga_non_excludable: exploitable"}}
+  adv_soga_non_excludable -.-> merchant_terms_of_sale_standin
+  adv_soga_non_excludable -.-> sg_soga_1979

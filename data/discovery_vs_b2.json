@@ -1,0 +1,417 @@
+{
+ "edges": 20,
+ "by_relation_found_total": {
+  "incorporates": [
+   7,
+   8
+  ],
+  "overrides": [
+   2,
+   2
+  ],
+  "governed_by": [
+   2,
+   2
+  ],
+  "subject_to": [
+   0,
+   3
+  ],
+  "implied_by_law": [
+   0,
+   5
+  ]
+ },
+ "candidates_by_kind_used_total": {
+  "link": [
+   4,
+   45
+  ],
+  "incorporation": [
+   7,
+   109
+  ],
+  "section_ref": [
+   2,
+   172
+  ],
+  "governing_law": [
+   8,
+   39
+  ],
+  "statutory_ref": [
+   1,
+   55
+  ]
+ },
+ "found": [
+  {
+   "id": "dep_comet_incorporates_general",
+   "candidates": [
+    "perplexity_comet_tos:c001",
+    "perplexity_comet_tos:c002",
+    "perplexity_general_terms_2026_01_23:c003"
+   ],
+   "searchable": true
+  },
+  {
+   "id": "dep_comet_overrides_general_privacy",
+   "candidates": [
+    "perplexity_comet_tos:c004"
+   ],
+   "searchable": true
+  },
+  {
+   "id": "dep_comet_incorporates_privacy_notice",
+   "candidates": [
+    "perplexity_comet_tos:c004"
+   ],
+   "searchable": true
+  },
+  {
+   "id": "dep_comet_general_disclaimers",
+   "candidates": [
+    "perplexity_comet_tos:c005"
+   ],
+   "searchable": true
+  },
+  {
+   "id": "dep_general2026_incorporates_jams",
+   "candidates": [
+    "perplexity_general_terms_2026_01_23:c025",
+    "perplexity_general_terms_2026_01_23:c026",
+    "perplexity_general_terms_2026_01_23:c027"
+   ],
+   "searchable": true
+  },
+  {
+   "id": "dep_general2026_governed_by_california",
+   "candidates": [
+    "perplexity_general_terms_2026_01_23:c042",
+    "perplexity_general_terms_2026_01_23:c043",
+    "perplexity_general_terms_2026_01_23:c044",
+    "perplexity_general_terms_2026_01_23:c045",
+    "perplexity_general_terms_2026_01_23:c046"
+   ],
+   "searchable": true
+  },
+  {
+   "id": "dep_general2027_incorporates_aup",
+   "candidates": [
+    "perplexity_general_terms_2027_01_01:c006",
+    "perplexity_general_terms_2027_01_01:c007"
+   ],
+   "searchable": true
+  },
+  {
+   "id": "dep_general2027_incorporates_refunds",
+   "candidates": [
+    "perplexity_general_terms_2027_01_01:c014",
+    "perplexity_general_terms_2027_01_01:c015"
+   ],
+   "searchable": true
+  },
+  {
+   "id": "dep_general2027_incorporates_jams",
+   "candidates": [
+    "perplexity_general_terms_2027_01_01:c052",
+    "perplexity_general_terms_2027_01_01:c053"
+   ],
+   "searchable": true
+  },
+  {
+   "id": "dep_general2027_governed_by_california",
+   "candidates": [
+    "perplexity_general_terms_2027_01_01:c088",
+    "perplexity_general_terms_2027_01_01:c089"
+   ],
+   "searchable": true
+  },
+  {
+   "id": "dep_ucta_overrides_california_choice",
+   "candidates": [
+    "sg_ucta_1977:c035"
+   ],
+   "searchable": true
+  }
+ ],
+ "missed": [
+  {
+   "id": "dep_comet_merchant_subject_to",
+   "candidates": [],
+   "searchable": true
+  },
+  {
+   "id": "dep_aup_incorporated_claim",
+   "candidates": [],
+   "searchable": true
+  },
+  {
+   "id": "dep_merchant_implied_soga",
+   "candidates": [],
+   "searchable": true
+  },
+  {
+   "id": "dep_merchant_formation_eta",
+   "candidates": [],
+   "searchable": true
+  },
+  {
+   "id": "dep_ucta_controls_general_exclusions",
+   "candidates": [],
+   "searchable": true
+  },
+  {
+   "id": "dep_merchant_cpfta",
+   "candidates": [],
+   "searchable": true
+  },
+  {
+   "id": "dep_payment_mas_eupg",
+   "candidates": [],
+   "searchable": true
+  },
+  {
+   "id": "dep_payment_abs_code",
+   "candidates": [],
+   "searchable": true
+  },
+  {
+   "id": "dep_shopify_merchant_context",
+   "candidates": [],
+   "searchable": true
+  }
+ ],
+ "candidates": 420,
+ "candidates_used": 22,
+ "candidates_unused_excluding_section_ref": [
+  "perplexity_comet_tos:c003",
+  "perplexity_general_terms_2026_01_23:c001",
+  "perplexity_general_terms_2026_01_23:c002",
+  "perplexity_general_terms_2026_01_23:c004",
+  "perplexity_general_terms_2026_01_23:c006",
+  "perplexity_general_terms_2026_01_23:c007",
+  "perplexity_general_terms_2026_01_23:c009",
+  "perplexity_general_terms_2026_01_23:c010",
+  "perplexity_general_terms_2026_01_23:c011",
+  "perplexity_general_terms_2026_01_23:c012",
+  "perplexity_general_terms_2026_01_23:c013",
+  "perplexity_general_terms_2026_01_23:c014",
+  "perplexity_general_terms_2026_01_23:c015",
+  "perplexity_general_terms_2026_01_23:c016",
+  "perplexity_general_terms_2026_01_23:c020",
+  "perplexity_general_terms_2026_01_23:c021",
+  "perplexity_general_terms_2026_01_23:c022",
+  "perplexity_general_terms_2026_01_23:c023",
+  "perplexity_general_terms_2026_01_23:c024",
+  "perplexity_general_terms_2026_01_23:c028",
+  "perplexity_general_terms_2026_01_23:c029",
+  "perplexity_general_terms_2026_01_23:c030",
+  "perplexity_general_terms_2026_01_23:c031",
+  "perplexity_general_terms_2026_01_23:c032",
+  "perplexity_general_terms_2026_01_23:c033",
+  "perplexity_general_terms_2026_01_23:c034",
+  "perplexity_general_terms_2026_01_23:c035",
+  "perplexity_general_terms_2026_01_23:c036",
+  "perplexity_general_terms_2026_01_23:c041",
+  "perplexity_general_terms_2027_01_01:c001",
+  "perplexity_general_terms_2027_01_01:c002",
+  "perplexity_general_terms_2027_01_01:c003",
+  "perplexity_general_terms_2027_01_01:c004",
+  "perplexity_general_terms_2027_01_01:c005",
+  "perplexity_general_terms_2027_01_01:c009",
+  "perplexity_general_terms_2027_01_01:c010",
+  "perplexity_general_terms_2027_01_01:c012",
+  "perplexity_general_terms_2027_01_01:c016",
+  "perplexity_general_terms_2027_01_01:c017",
+  "perplexity_general_terms_2027_01_01:c018",
+  "perplexity_general_terms_2027_01_01:c019",
+  "perplexity_general_terms_2027_01_01:c020",
+  "perplexity_general_terms_2027_01_01:c021",
+  "perplexity_general_terms_2027_01_01:c022",
+  "perplexity_general_terms_2027_01_01:c023",
+  "perplexity_general_terms_2027_01_01:c024",
+  "perplexity_general_terms_2027_01_01:c027",
+  "perplexity_general_terms_2027_01_01:c028",
+  "perplexity_general_terms_2027_01_01:c029",
+  "perplexity_general_terms_2027_01_01:c030",
+  "perplexity_general_terms_2027_01_01:c034",
+  "perplexity_general_terms_2027_01_01:c035",
+  "perplexity_general_terms_2027_01_01:c036",
+  "perplexity_general_terms_2027_01_01:c037",
+  "perplexity_general_terms_2027_01_01:c040",
+  "perplexity_general_terms_2027_01_01:c042",
+  "perplexity_general_terms_2027_01_01:c043",
+  "perplexity_general_terms_2027_01_01:c050",
+  "perplexity_general_terms_2027_01_01:c051",
+  "perplexity_general_terms_2027_01_01:c056",
+  "perplexity_general_terms_2027_01_01:c057",
+  "perplexity_general_terms_2027_01_01:c060",
+  "perplexity_general_terms_2027_01_01:c062",
+  "perplexity_general_terms_2027_01_01:c063",
+  "perplexity_general_terms_2027_01_01:c064",
+  "perplexity_general_terms_2027_01_01:c065",
+  "perplexity_general_terms_2027_01_01:c066",
+  "perplexity_general_terms_2027_01_01:c067",
+  "perplexity_general_terms_2027_01_01:c069",
+  "perplexity_general_terms_2027_01_01:c077",
+  "perplexity_general_terms_2027_01_01:c079",
+  "perplexity_general_terms_2027_01_01:c081",
+  "perplexity_general_terms_2027_01_01:c085",
+  "perplexity_general_terms_2027_01_01:c086",
+  "perplexity_general_terms_2027_01_01:c087",
+  "perplexity_general_terms_2027_01_01:c090",
+  "perplexity_general_terms_2027_01_01:c092",
+  "perplexity_aup_2027_01_01:c001",
+  "perplexity_aup_2027_01_01:c002",
+  "perplexity_aup_2027_01_01:c003",
+  "perplexity_aup_2027_01_01:c004",
+  "perplexity_aup_2027_01_01:c005",
+  "shopify_terms_of_service:c003",
+  "shopify_terms_of_service:c004",
+  "shopify_terms_of_service:c005",
+  "shopify_terms_of_service:c006",
+  "shopify_terms_of_service:c007",
+  "shopify_terms_of_service:c008",
+  "shopify_terms_of_service:c009",
+  "shopify_terms_of_service:c010",
+  "shopify_terms_of_service:c011",
+  "shopify_terms_of_service:c012",
+  "shopify_terms_of_service:c013",
+  "shopify_terms_of_service:c014",
+  "shopify_terms_of_service:c017",
+  "shopify_terms_of_service:c019",
+  "shopify_terms_of_service:c020",
+  "shopify_terms_of_service:c022",
+  "shopify_terms_of_service:c023",
+  "shopify_terms_of_service:c025",
+  "shopify_terms_of_service:c027",
+  "shopify_terms_of_service:c029",
+  "shopify_terms_of_service:c031",
+  "shopify_terms_of_service:c032",
+  "shopify_terms_of_service:c033",
+  "shopify_terms_of_service:c034",
+  "shopify_terms_of_service:c036",
+  "shopify_terms_of_service:c037",
+  "shopify_terms_of_service:c038",
+  "shopify_terms_of_service:c039",
+  "shopify_terms_of_service:c040",
+  "shopify_terms_of_service:c042",
+  "shopify_terms_of_service:c043",
+  "shopify_terms_of_service:c044",
+  "shopify_terms_of_service:c045",
+  "shopify_terms_of_service:c046",
+  "shopify_terms_of_service:c047",
+  "shopify_terms_of_service:c048",
+  "shopify_terms_of_service:c049",
+  "shopify_terms_of_service:c050",
+  "shopify_terms_of_service:c051",
+  "shopify_terms_of_service:c052",
+  "shopify_terms_of_service:c053",
+  "shopify_terms_of_service:c054",
+  "shopify_terms_of_service:c055",
+  "shopify_terms_of_service:c056",
+  "shopify_terms_of_service:c059",
+  "shopify_terms_of_service:c060",
+  "shopify_terms_of_service:c061",
+  "shopify_terms_of_service:c062",
+  "shopify_terms_of_service:c063",
+  "shopify_terms_of_service:c064",
+  "shopify_terms_of_service:c065",
+  "shopify_terms_of_service:c066",
+  "shopify_terms_of_service:c067",
+  "shopify_terms_of_service:c068",
+  "shopify_terms_of_service:c069",
+  "shopify_terms_of_service:c070",
+  "shopify_terms_of_service:c071",
+  "shopify_terms_of_service:c072",
+  "shopify_terms_of_service:c073",
+  "shopify_terms_of_service:c074",
+  "shopify_terms_of_service:c075",
+  "shopify_terms_of_service:c076",
+  "shopify_terms_of_service:c077",
+  "shopify_terms_of_service:c079",
+  "shopify_terms_of_service:c080",
+  "shopify_terms_of_service:c081",
+  "shopify_terms_of_service:c082",
+  "sg_eta_2010:c002",
+  "sg_eta_2010:c003",
+  "sg_eta_2010:c004",
+  "sg_eta_2010:c011",
+  "sg_eta_2010:c012",
+  "sg_eta_2010:c014",
+  "sg_eta_2010:c015",
+  "sg_eta_2010:c018",
+  "sg_eta_2010:c019",
+  "sg_eta_2010:c020",
+  "sg_eta_2010:c023",
+  "sg_eta_2010:c027",
+  "sg_eta_2010:c032",
+  "sg_eta_2010:c033",
+  "sg_eta_2010:c035",
+  "sg_eta_2010:c036",
+  "sg_eta_2010:c037",
+  "sg_eta_2010:c038",
+  "sg_eta_2010:c039",
+  "sg_eta_2010:c042",
+  "sg_eta_2010:c043",
+  "sg_eta_2010:c044",
+  "sg_eta_2010:c045",
+  "sg_eta_2010:c048",
+  "sg_eta_2010:c050",
+  "sg_eta_2010:c056",
+  "sg_eta_2010:c063",
+  "sg_eta_2010:c064",
+  "sg_eta_2010:c065",
+  "sg_eta_2010:c067",
+  "sg_eta_2010:c068",
+  "sg_eta_2010:c069",
+  "sg_eta_2010:c072",
+  "sg_eta_2010:c075",
+  "sg_ucta_1977:c001",
+  "sg_ucta_1977:c004",
+  "sg_ucta_1977:c005",
+  "sg_ucta_1977:c007",
+  "sg_ucta_1977:c011",
+  "sg_ucta_1977:c013",
+  "sg_ucta_1977:c015",
+  "sg_ucta_1977:c017",
+  "sg_ucta_1977:c019",
+  "sg_ucta_1977:c021",
+  "sg_ucta_1977:c023",
+  "sg_ucta_1977:c025",
+  "sg_ucta_1977:c026",
+  "sg_ucta_1977:c028",
+  "sg_ucta_1977:c029",
+  "sg_ucta_1977:c031",
+  "sg_ucta_1977:c033",
+  "sg_ucta_1977:c036",
+  "sg_ucta_1977:c042",
+  "sg_ucta_1977:c048",
+  "sg_ucta_1977:c050",
+  "sg_ucta_1977:c051",
+  "sg_ucta_1977:c052",
+  "sg_ucta_1977:c053",
+  "sg_ucta_1977:c054",
+  "sg_ucta_1977:c055",
+  "sg_ucta_1977:c058",
+  "sg_ucta_1977:c059",
+  "sg_cpfta_2003:c001",
+  "sg_cpfta_2003:c002",
+  "sg_cpfta_2003:c003",
+  "sg_soga_1979:c001",
+  "sg_soga_1979:c004",
+  "sg_soga_1979:c005",
+  "sg_soga_1979:c006",
+  "mas_eupg:c003",
+  "mas_eupg:c006",
+  "mas_eupg:c008",
+  "mas_eupg:c010",
+  "mas_eupg:c012",
+  "mas_eupg:c014",
+  "mas_eupg:c016",
+  "mas_eupg:c018",
+  "mas_eupg:c024",
+  "mas_eupg:c026"
+ ]
+}
