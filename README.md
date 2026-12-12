@@ -23,10 +23,10 @@ This is research code and data, not legal advice.
 | `code/figures.py` | Figures F1 to F3 (SVG and 300 dpi PNG) and tables T1 and T2 |
 | `code/test_lbom.py` | Tests |
 | `data/scenario_config.json` | Engineering settings: layers, short version labels, capture files, hold-backs, the 2027 bill |
-| `data/scenario.json` | The 2026 bill's input: 18 components, the reviewer's dependency list, 15 advisories |
+| `data/scenario.json` | The 2026 bill's input: 18 components, the reference set of evidenced dependencies (B2), 15 advisories |
 | `data/scenario_2027-01-01.json` | The 2027 bill's input, derived from `scenario.json` by one rule (below) |
 | `data/candidates_*.json` | Candidate dependencies proposed by discovery (unconfirmed) |
-| `data/discovery_vs_b2.json` | Discovery scored against the reviewer's list |
+| `data/discovery_vs_b2.json` | Discovery scored against the reference set (B2) |
 | `data/raw/cyclonedx/` | Local copies of the CycloneDX 1.6 schema (Apache-2.0), for offline validation |
 | `captures/MANIFEST.csv` | Each captured document: public source URL (a Wayback capture where one exists), retrieval time, raw-file SHA-256 and normalised-text SHA-256 |
 | `outputs/scenario.cdx.json`, `outputs/scenario_2027-01-01.cdx.json` | The two bills (CycloneDX 1.6, schema-valid) |
@@ -96,8 +96,9 @@ change at any time, so its text hash may stop matching. The Wayback captures sho
     Rules, California law, ABS Code of Practice).
   - 1 is a labelled stand-in: the merchant's terms of sale.
 - **Dependencies.** Each bill has 19 dependencies plus 1 annotation.
-  - A dependency is a relation the reviewer confirmed with quoted evidencing words: incorporates,
-    subject_to, governed_by, implied_by_law or overrides.
+  - A dependency is a relation in the reference set (B2) with quoted evidencing words: incorporates,
+    subject_to, governed_by, implied_by_law or overrides. Its "confirmed" flag was set from that set,
+    which an AI research assistant compiled (see Evaluation Protocol).
   - Each has an edge class: express (incorporates, subject_to, governed_by) or by_law
     (implied_by_law, overrides). The count is express 12, by_law 7.
   - A relation that touches a document marked as context only (the Shopify Terms, which bind the
@@ -108,7 +109,7 @@ change at any time, so its text hash may stop matching. The Wayback captures sho
     poorly. They are left for a human decision.
 - **Advisories.** There are 15, with states affected, not_affected or under_investigation, mapped
   to CycloneDX `exploitable`, `not_affected` and `in_triage`.
-- **The 2027 bill.** It is built by one rule with no hand edits: every reviewer row marked "2027
+- **The 2027 bill.** It is built by one rule with no hand edits: every B2 row marked "2027
   counterpart of X" takes the place of row X. `outputs/scenario_diff.json` is the tool's unedited
   output.
 
@@ -116,13 +117,17 @@ change at any time, so its text hash may stop matching. The Wayback captures sho
 
 Discovery is deterministic and uses regular expressions only: links to legal documents,
 incorporation wording, governing law, named statutes and section references. It proposes
-candidates and never confirms them. It was scored against the reviewer's list of relations, "B2".
+candidates and never confirms them. It was scored against a reference set of evidenced
+dependencies, "B2".
 
-- **Order.** On 10 December 2026, B2 was written at 14:51 UTC by one reviewer, without sight of
-  any candidates. Discovery first ran on the scenario at 15:00 UTC. The patterns were last changed
+- **Who compiled B2.** An AI research assistant compiled B2: a large language model agent
+  (Anthropic's Claude) working from the captured texts. The "confirmed" flags were set from that
+  set. No human hand-coded or checked it, and there was no agreement measure.
+- **Order.** On 10 December 2026, the assistant wrote B2 at 14:51 UTC, without sight of any
+  candidates. Discovery first ran on the scenario at 15:00 UTC. The patterns were last changed
   at 14:16 UTC and were not tuned to B2 afterwards.
-- **What B2 is.** B2 is one reviewer's list, fixed in advance. It is not an independent gold
-  standard: it has a single coder and no agreement measure. The figures are indicative.
+- **What B2 is.** B2 is a single model-compiled set, fixed in advance. It is not an independent
+  gold standard: it has no human coder and no agreement measure. The figures are indicative.
 - **The match rule.** Both texts are normalised. A candidate matches a B2 relation when it comes
   from the relation's source or target document, and the first 50 characters of the candidate's
   snippet occur in a quoted stretch of the B2 evidence, or the reverse.
@@ -149,8 +154,10 @@ candidates and never confirms them. It was scored against the reviewer's list of
 
 - **The merchant's terms are a stand-in.** No real merchant's terms were captured. The edges from
   them are conditional.
-- **One reviewer.** One person compiled the components, the dependencies and the advisories, and
-  the evaluation measures discovery against that person's list.
+- **No human coder.** The same AI research assistant compiled the components, the dependencies
+  and the advisories. The evaluation measures discovery against that model-compiled set. No human
+  coded or checked the reference set, and there is no agreement measure. The next step is human
+  coding of the reference set, with an agreement check.
 - **The counts are specific to this scenario.** They are not a measure of how many documents agent
   transactions involve in general.
   - The 18 components count two versions of the Perplexity General Terms separately. Counted
@@ -165,6 +172,11 @@ candidates and never confirms them. It was scored against the reviewer's list of
   - The CPFTA capture joins s 4 (as at 31 Dec 2021) and the Second Schedule (as at 2025) into one
     hash.
   - The law is stated as at 10 December 2026.
+
+## AI Assistance
+
+AI agents (Anthropic's Claude) assisted, under the author's direction, with source retrieval,
+compiling the reference set, the code and drafting.
 
 ## Licence
 
