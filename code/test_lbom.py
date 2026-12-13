@@ -334,7 +334,7 @@ class RealScenario(unittest.TestCase):
     def test_annotation_and_conditional(self):
         """22 dependencies plus 1 annotation in both bills (round 10: two General Terms -> CPFTA edges dropped,
         the cardholder agreement edge added); the annotation is outside dependsOn; conditional: every edge
-        from the stand-in except the one cfg makes unconditional (CPFTA s 3), plus the General Terms CPFTA
+        from the stand-in, the CPFTA s 35 override into the stand-in (round 11), and the General Terms CPFTA
         override B2 states a condition for; the summary shows them."""
         import json
         home = REAL_BOM.parent.parent
@@ -346,14 +346,14 @@ class RealScenario(unittest.TestCase):
             deps = {d["ref"]: d["dependsOn"] for d in bom["dependencies"]}
             self.assertEqual(deps["shopify_terms_of_service"], [])
             stand = {c["bom-ref"] for c in bom["components"] if lbom.prop(c, "lbom:status") == "stand_in"}
-            uncond = {("merchant_terms_of_sale_standin", "sg_cpfta_2003", "regulated_by")}
             gt_cpfta = {e for e in lbom.edges(bom) if "sg_cpfta_2003" in e[:2] and "perplexity_general_terms" in e[0] + e[1]}
             self.assertEqual(len(gt_cpfta), 1)
-            self.assertEqual(set(lbom.conditional_edges(bom)), ({e for e in lbom.edges(bom) if e[0] in stand} - uncond) | gt_cpfta)
-            self.assertEqual(len(lbom.conditional_edges(bom)), 3)
+            into = {("sg_cpfta_2003", "merchant_terms_of_sale_standin", "overrides")}
+            self.assertEqual(set(lbom.conditional_edges(bom)), {e for e in lbom.edges(bom) if e[0] in stand} | gt_cpfta | into)
+            self.assertEqual(len(lbom.conditional_edges(bom)), 5)
             md = lbom.render_markdown(bom)
             self.assertIn("22 dependencies and 1 annotation(s)", md)
-            self.assertEqual(md.count("conditional)"), 3)
+            self.assertEqual(md.count("conditional)"), 5)
 
     @unittest.skipUnless(REAL_BOM.exists(), "outputs/scenario.cdx.json not built yet")
     def test_t2_three_states(self):
@@ -363,7 +363,7 @@ class RealScenario(unittest.TestCase):
             rows = list(csv.DictReader(f))
         self.assertEqual({r["proposed_state"] for r in rows}, {"affected", "not_affected", "under_investigation"})
         r = next(r for r in rows if r["id"] == "adv_agentic_exclusions_2027")
-        self.assertEqual((r["proposed_state"], r["state_as_at"], r["effective_from"]), ("not_affected", "2026-12-10", "2027-01-01"))
+        self.assertEqual((r["proposed_state"], r["state_as_at"], r["effective_from"]), ("under_investigation", "2026-12-10", "2027-01-01"))
         self.assertNotIn("becomes affected", r["issue"])
         self.assertEqual({x["effective_from"] for x in rows if x["id"] != r["id"]}, {""})
 
@@ -447,7 +447,7 @@ class Round9(unittest.TestCase):
         self.assertEqual((r["evidential_basis"], r["class_agrees"]), ("contract", False))
 
     def test_regulated_by(self):
-        """regulated_by is a by-law type: contract -> law, evidenced in the law, and set only by a cfg override."""
+        """regulated_by is a by-law type: contract -> law, evidenced in the law; B2 types the two round-10 edges with it."""
         self.assertEqual(lbom.EDGE_CLASS["regulated_by"], "by_law")
         r = lbom.basis_record({"id": "r", "from": "t", "to": "g", "relation": "regulated_by", "edge_class": "by_law"},
                               {"t": "contract_terms", "g": "regulatory_guidance"})
@@ -455,7 +455,6 @@ class Round9(unittest.TestCase):
         cur = {d["id"]: d for d in json_load(HOME / "data" / "scenario.json")["dependencies"]}
         for i, to in (("dep_merchant_cpfta", "sg_cpfta_2003"), ("dep_cardholder_agreement_mas_eupg", "mas_eupg")):
             self.assertEqual((cur[i]["relation"], cur[i]["edge_class"], cur[i]["to"]), ("regulated_by", "by_law", to))
-            self.assertIn("relation_override", cur[i])
 
     def test_quoted_segments_and_numbers(self):
         self.assertEqual(lbom.quoted_segments('s 14(2): "The Terms of Service (the "General Terms"), are incorporated here." (same)'),

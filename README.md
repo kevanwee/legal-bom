@@ -21,7 +21,7 @@ This is research code and data, not legal advice.
 |---|---|
 | `code/lbom.py` | The tool: capture, re-fetch, discovery, BOM build, diff, verifier, validation, rendering, tables, and `rebuild-all` |
 | `code/test_lbom.py` | Tests |
-| `data/scenario_config.json` | Engineering settings: layers, short version labels, capture files, hold-backs, the 2027 bill, and the recorded author decisions (an advisory override, an advisory's effective date, the conditional and unconditional marks, one evidence-as-row rule) |
+| `data/scenario_config.json` | Engineering settings: layers, short version labels, capture files, hold-backs, the 2027 bill, and the recorded author decisions (advisory overrides, an advisory's effective date, the conditional marks, one evidence-as-row rule) |
 | `data/scenario.json` | The 2026 bill's input: 19 components, the evidenced dependencies (B2 plus the added ones), 15 advisories |
 | `data/scenario_2027-01-01.json` | The 2027 bill's input, derived from `scenario.json` by one rule (below) |
 | `data/candidates_*.json` | Candidate dependencies proposed by discovery (unconfirmed) |
@@ -117,11 +117,10 @@ change at any time, so its text hash may stop matching. The Wayback captures sho
       (CPFTA Part 2, ss 3(a), 6(1) and 7(5));
     - the two General Terms → CPFTA edges added earlier were dropped;
     - one edge was added: the cardholder agreement is regulated by the MAS E-Payments User Protection
-      Guidelines (EUPG) (para 2.1, "account agreement", and paras 4.1–4.2). No captured contract
-      names the cardholder agreement; the EUPG presupposes it, and the bill records that note.
-    B2 types these two edges subject_to. The author's decision to retype them regulated_by is
-    recorded in `data/scenario_config.json` (`relation_overrides`) and in each edge's
-    `relation_override`.
+      Guidelines (EUPG) (para 2.1, "account agreement"; narrowed to the paragraphs the EUPG keeps
+      for cards, paras 4.2–4.6, 4.10–4.12 and 4.14–4.16). Liability apportionment for cards stays
+      with the EUPG → ABS Code edge (fn 3). No captured contract names the cardholder agreement; the
+      EUPG presupposes it, and the bill records that note.
   - Each has an edge class: express (incorporates, subject_to, governed_by) or by_law
     (implied_by_law, overrides, regulated_by). By type: incorporates 8, implied_by_law 4, overrides 4,
     subject_to 2, governed_by 2, regulated_by 2. By class: express 12, by_law 10.
@@ -137,20 +136,20 @@ change at any time, so its text hash may stop matching. The Wayback captures sho
     - the MAS reference to the ABS Code is class express, but its basis is regulatory.
   - A relation that touches a document marked as context only (the Shopify Terms, which bind the
     merchant, not the consumer) is recorded as an `lbom:annotation`, outside the dependency graph.
-  - Three dependencies in each bill are marked `conditional`:
-    - two whose source is the stand-in merchant terms. They have no evidencing words of their own;
-      their evidence is the statute's words.
+  - Five dependencies in each bill are marked `conditional`:
+    - the three whose source is the stand-in merchant terms (to the Sale of Goods Act, the
+      Electronic Transactions Act and the CPFTA);
+    - the CPFTA s 35(1) override into the stand-in. This one and the stand-in's CPFTA edge hold only
+      if Singapore law, or a Singapore court applying the Act, reaches the sale with a merchant
+      abroad (author decision, 13 December 2026), a question the paper does not pursue;
     - the s 35(1) override on the General Terms, for which B2 states a condition.
-
-    The stand-in's CPFTA edge is unconditional, because CPFTA s 3 makes it turn on residence, not on
-    the governing law.
   - Three dependencies in each bill carry an `edge_class_review` flag, where the class rule fits
     poorly. They are left for a human decision.
 - **Advisories.** There are 15, with states affected, not_affected or under_investigation, mapped
   to CycloneDX `exploitable`, `not_affected` and `in_triage`.
   - Each state is assessed as at 10 December 2026 (`lbom:state_as_at`).
-  - One advisory, on the 2027 agentic exclusions, also has an `lbom:effective_from` of 1 January
-    2027.
+  - One advisory, on the 2027 agentic exclusions, is under_investigation (author decision,
+    13 December 2026) and also has an `lbom:effective_from` of 1 January 2027.
 - **The 2027 bill.** It is built by one rule with no hand edits: every B2 row marked "2027
   counterpart of X" takes the place of row X. `outputs/scenario_diff.json` is the tool's unedited
   output.
@@ -194,7 +193,7 @@ dependencies, "B2".
 
 ## Limits
 
-- **The merchant's terms are a stand-in.** No real merchant's terms were captured. Two of the three
+- **The merchant's terms are a stand-in.** No real merchant's terms were captured. All three
   edges from them are conditional.
 - **B2 scores are frozen.** Every score against B2 uses `data/b2_frozen.json`, B2 as it stood
   before the 13 December 2026 revisions. Rows added or revised since are not scored, so the

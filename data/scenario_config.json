@@ -81,11 +81,15 @@
    "authority": "UCTA ss 6(2), 26; SOGA s 14 (S29 round 4; S65)",
    "basis": "Author decision, 13 Dec 2026: the merchant is outside Singapore and ships to Singapore. Replaces the B3 state 'affected'.",
    "justification": "The merchant is outside Singapore and ships to Singapore (author decision, 13 Dec 2026). UCTA s 26(1): \"The limits imposed by this Act on the extent to which a person may exclude or restrict liability by reference to a contract term do not apply to liability arising under such a contract as is described in subsection (3).\" The sale may fall within s 26(3)(b) (parties' places of business or habitual residences in different States) and s 26(4)(a) (goods carried from one State to another), so s 26 may lift the s 6(2) bar. The governing law of the merchant contract is undetermined. No authority applying s 26 to a consumer buyer was found (S65)."
+  },
+  "adv_agentic_exclusions_2027": {
+   "state": "under_investigation",
+   "authority": "the 2027 General Terms ss 1.3, 8.1, 8.2, 8.3; S5 (version modelling)",
+   "basis": "Author decision, 13 Dec 2026 (round 11): under_investigation, keeping effective_from 2027-01-01. Replaces the B3 state 'not_affected (as at 10 Dec 2026); becomes affected on 1 Jan 2027'.",
+   "justification": "The version is not yet in force on the as-at date. This is the diff demonstration. Note that s 8.2 adds a carve-out for fraud, gross negligence, wilful misconduct and non-excludable consumer rights."
   }
  },
- "unconditional": {
-  "dep_merchant_cpfta": "CPFTA s 3 (S70): Part 2 applies where the supplier or consumer is resident in Singapore, or the offer or acceptance is made in or sent from Singapore, so this edge does not depend on the governing law of the merchant contract (round 9, coordinator, 13 Dec 2026)."
- },
+ "unconditional": {},
  "advisory_effective_from": {
   "adv_agentic_exclusions_2027": "2027-01-01"
  },
@@ -94,13 +98,11 @@
  },
  "conditional": {
   "dep_cpfta_overrides_general": "B2 (round 9): depends on Perplexity being a \"supplier\" in a \"consumer transaction\" for a free service; see adv_cpfta_unconscionable_terms.",
-  "dep_cpfta_overrides_general_2027": "B2 (round 9): depends on Perplexity being a \"supplier\" in a \"consumer transaction\" for a free service; see adv_cpfta_unconscionable_terms."
+  "dep_cpfta_overrides_general_2027": "B2 (round 9): depends on Perplexity being a \"supplier\" in a \"consumer transaction\" for a free service; see adv_cpfta_unconscionable_terms.",
+  "dep_merchant_cpfta": "Coordinator, round 11 (13 Dec 2026): holds only if Singapore law, or a Singapore court applying the Act, reaches the sale with a merchant abroad; the paper leaves this \"not pursued here\".",
+  "dep_cpfta_overrides_merchant": "Coordinator, round 11 (13 Dec 2026): holds only if Singapore law, or a Singapore court applying the Act, reaches the sale with a merchant abroad; the paper leaves this \"not pursued here\"."
  },
  "basis_notes": {
-  "dep_cardholder_agreement_mas_eupg": "Presupposed, not named: no captured contract names the cardholder agreement. The MAS EUPG's definition of \"account agreement\" (para 2.1, p 3) and paras 4.1-4.2 presuppose it (B2, round 10)."
- },
- "relation_overrides": {
-  "dep_merchant_cpfta": "regulated_by",
-  "dep_cardholder_agreement_mas_eupg": "regulated_by"
+  "dep_cardholder_agreement_mas_eupg": "Presupposed, not named: no captured contract names the cardholder agreement. The MAS EUPG's definition of \"account agreement\" (para 2.1, p 3) and para 4.2 presuppose it. Narrowed in round 11 (B2): only EUPG paras 4.2-4.6, 4.10-4.12 and 4.14-4.16 apply to cards (para 4.1, p 15); liability apportionment stays with dep_payment_abs_code (fn 3)."
  }
 }

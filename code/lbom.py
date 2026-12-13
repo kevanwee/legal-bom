@@ -389,7 +389,7 @@ def build(scn, base=HOME):
                 deps[d["from"]].append(d["to"])
             props_by.setdefault(d["from"], []).append(_prop("lbom:dependency", json.dumps(
                 {k: d.get(k) for k in ("id", "relation", "edge_class", "edge_class_review", "conditional",
-                                                    "unconditional_basis", "relation_override", "to", "evidence", "pinpoint", "added_by")
+                                                    "unconditional_basis", "to", "evidence", "pinpoint", "added_by")
                  if d.get(k)},
                 ensure_ascii=False)))
             if d.get("edge_class") and d["from"] in kinds and d["to"] in kinds and kinds[evidenced_in(d, no_text)] in BASIS_OF_KIND:
@@ -508,7 +508,7 @@ def prop(comp, name):
 # ------------------------------------------------- scenario from sources.md (Part B)
 
 # regulated_by (round 10): a statute or regulator governs the contract or its performance without writing
-# terms into it. It runs contract -> law, like implied_by_law. B2 has no such type; cfg relation_overrides sets it.
+# terms into it. It runs contract -> law, like implied_by_law.
 RELATIONS = ("incorporates", "subject_to", "governed_by", "implied_by_law", "overrides", "regulated_by")
 # Edge class per relation (TASKS.md Revision 3 B). A B2 row touching a B1 "CONTEXT ONLY" component, or whose
 # relation text says "context", is not a dependency: it is recorded as an annotation (review-v3 A5).
@@ -589,8 +589,7 @@ def scenario_from_sources(md, cfg):
         prev_evidence = evidence
         held = cfg.get("hold_back", {}).get(r["id"]) or (
             "B2: dropped in round 10" if "DROPPED" in r["pinpoint"] else None)
-        retype = cfg.get("relation_overrides", {}).get(r["id"])  # an author decision on the type (cfg)
-        d = {"id": r["id"], "from": ends[0], "to": ends[1], "relation": (retype or rel.group(1)) if rel else None,
+        d = {"id": r["id"], "from": ends[0], "to": ends[1], "relation": rel.group(1) if rel else None,
              "relation_text": r["relation"], "evidence": evidence, "pinpoint": r["pinpoint"],
              "confirmed": bool(rel) and '"' in evidence and not held}
         if rel:
@@ -598,18 +597,16 @@ def scenario_from_sources(md, cfg):
                 d["annotation"] = True
             else:
                 d["edge_class"] = EDGE_CLASS[d["relation"]]
-                if retype:
-                    d["relation_override"] = f"B2 type {rel.group(1)}; set to {retype} by author decision (cfg)"
             if r["id"] in cfg.get("basis_notes", {}):
                 d["basis_note"] = cfg["basis_notes"][r["id"]]
             if r["id"] in cfg.get("edge_class_review", {}):
                 d["edge_class_review"] = cfg["edge_class_review"][r["id"]]
-            if ends[0] in stand_ins and r["id"] in cfg.get("unconditional", {}):
+            if r["id"] in cfg.get("conditional", {}):  # a condition stated in words (B2 or an author decision; cfg)
+                d["conditional"] = cfg["conditional"][r["id"]]
+            elif ends[0] in stand_ins and r["id"] in cfg.get("unconditional", {}):
                 d["unconditional_basis"] = cfg["unconditional"][r["id"]]
             elif ends[0] in stand_ins:
                 d["conditional"] = "source is a stand-in: no text, so no evidencing words of its own"
-            elif r["id"] in cfg.get("conditional", {}):  # a condition B2 states in words (cfg records it)
-                d["conditional"] = cfg["conditional"][r["id"]]
             added = re.search(r"Added in round \d+", r["pinpoint"])
             if added:  # not part of B2 as scored (data/b2_frozen.json)
                 d["added_by"] = f"B2 row marked \"{added.group(0)}\""
