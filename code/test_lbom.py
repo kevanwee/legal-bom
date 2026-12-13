@@ -155,46 +155,6 @@ class Render(unittest.TestCase):
         self.assertEqual(sum(l.startswith("|") for l in lbom.render_markdown(bom).splitlines()), 2 + 4)
 
 
-class Figure(unittest.TestCase):
-    def test_f2_svg_parses_and_has_stage_labels(self):
-        import xml.etree.ElementTree as ET
-        import figures
-        texts = self._safe_texts(figures.build_svg())
-        for label, *_ in figures.STAGES:
-            self.assertIn(label, texts)
-        self.assertEqual(len(figures.STAGES), 5)
-
-    def _safe_texts(self, svg):
-        """Renderer-safe (no <marker>, no stroke-dasharray: PyMuPDF drops both) and print-scale
-        (viewBox <= 605 wide, every font-size >= 11, every stroke-width either 0 or >= 0.75)."""
-        import re, xml.etree.ElementTree as ET
-        self.assertNotIn("<marker", svg)
-        self.assertNotIn("stroke-dasharray", svg)
-        root = ET.fromstring(svg)
-        self.assertLessEqual(float(root.get("viewBox").split()[2]), 605)
-        sizes = [float(x) for x in re.findall(r'font-size="([\d.]+)"', svg)]
-        self.assertTrue(sizes and min(sizes) >= 11, min(sizes or [0]))
-        widths = [float(x) for x in re.findall(r'stroke-width="([\d.]+)"', svg)]
-        self.assertTrue(all(w == 0 or w >= 0.75 for w in widths), sorted(set(widths)))
-        return {t.text for t in root.iter("{http://www.w3.org/2000/svg}text")}
-
-    def test_f1_svg(self):
-        import figures
-        texts = self._safe_texts(figures.build_f1_svg())
-        for left, _ in figures.MAPPING:
-            self.assertIn(left.split()[0], " ".join(texts))
-
-    @unittest.skipUnless(REAL_BOM.exists(), "outputs/scenario.cdx.json not built yet")
-    def test_f3_svg_has_every_component(self):
-        import figures, json
-        bom = json.loads(REAL_BOM.read_text(encoding="utf-8"))
-        joined = " ".join(self._safe_texts(figures.build_f3_svg(bom)))
-        for c in bom["components"]:  # labels may wrap over two lines
-            self.assertIn(" ".join(figures.SHORT[c["bom-ref"]].split()[:2]), joined)
-
-
-# --------------------------------------------------------------------------- Phase 2
-
 SOURCES_FIXTURE = """# Part B
 ## B1. Components
 | id | title | kind | issuer | official URL | version / effective date | status | why in the stack |
@@ -371,8 +331,8 @@ class RealScenario(unittest.TestCase):
     @unittest.skipUnless(REAL_BOM.exists(), "outputs/scenario.cdx.json not built yet")
     def test_annotation_and_conditional(self):
         """19 dependencies plus 1 annotation in both bills; the annotation is outside dependsOn; every edge
-        from the stand-in, and only those, is conditional; both show in the summary and in F3."""
-        import json, figures
+        from the stand-in, and only those, is conditional; both show in the summary."""
+        import json
         home = REAL_BOM.parent.parent
         for path in (REAL_BOM, home / "outputs" / "scenario_2027-01-01.cdx.json"):
             bom = json.loads(path.read_text(encoding="utf-8"))
@@ -387,19 +347,6 @@ class RealScenario(unittest.TestCase):
             md = lbom.render_markdown(bom)
             self.assertIn("19 dependencies and 1 annotation(s)", md)
             self.assertEqual(md.count("conditional)"), 3)
-        svg = figures.build_f3_svg(json.loads(REAL_BOM.read_text(encoding="utf-8")))
-        self.assertEqual(svg.count(">law*<"), 3)
-        self.assertIn("annotation, not a dependency", svg)
-
-    def test_t2_three_states(self):
-        import csv, figures
-        figures.write_tables(json_load(REAL_BOM))
-        with (REAL_BOM.parent / "tables" / "t2-advisories.csv").open(encoding="utf-8") as f:
-            rows = list(csv.DictReader(f))
-        self.assertEqual({r["proposed_state"] for r in rows}, {"affected", "not_affected", "under_investigation"})
-        r = next(r for r in rows if r["id"] == "adv_agentic_exclusions_2027")
-        self.assertIn("becomes affected on 1 Jan 2027", r["issue"])
-
 
 class Pilot(unittest.TestCase):
     def test_fabricated_quote_check(self):

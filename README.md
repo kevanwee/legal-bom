@@ -20,7 +20,6 @@ This is research code and data, not legal advice.
 | Path | What it is |
 |---|---|
 | `code/lbom.py` | The tool: capture, re-fetch, discovery, BOM build, diff, validation, rendering |
-| `code/figures.py` | Figures F1 to F3 (SVG and 300 dpi PNG) and tables T1 and T2 |
 | `code/test_lbom.py` | Tests |
 | `data/scenario_config.json` | Engineering settings: layers, short version labels, capture files, hold-backs, the 2027 bill |
 | `data/scenario.json` | The 2026 bill's input: 18 components, the reference set of evidenced dependencies (B2), 15 advisories |
@@ -35,7 +34,6 @@ This is research code and data, not legal advice.
 | `outputs/lbom-summary*.md`, `outputs/lbom-graph*.mmd` | Markdown table and Mermaid graph of each bill |
 | `outputs/figures/` | F1 (SBOM to LBOM mapping), F2 (how a bill is built), F3 (the worked example) |
 | `outputs/tables/` | T1 (components) and T2 (advisories) |
-| `PILOT_PLAN.md` | Preregistration of the local-model pilot, with its amendments and deviations |
 | `code/pilot.py`, `code/pilot_prompt.txt`, `code/pilot_labelsheet.py` | The pilot: model runs and scoring, the one fixed prompt, the label-sheet builder |
 | `data/pilot/` | Reference set H (`label_sheet.csv`, `by_law_sheet.csv`), the frozen first cut (`*_claude.csv`), the model pulls (`pull_log.txt`), and the cached raw model outputs (`raw/`) |
 | `outputs/pilot/` | Pilot results (`results.json`, `results.md`) and each model's parsed candidates |
@@ -81,7 +79,6 @@ $L discover data/captures/perplexity_general_terms_2026_01_23_20261205073059.jso
 $L discover data/captures/perplexity_general_terms_2027_01_01_20261205073102.json --out data/candidates_general_2027.json
 $L candiff data/candidates_general_2026.json data/candidates_general_2027.json --out outputs/discovery_general_2026_vs_2027.json
 $L validate outputs/scenario.cdx.json
-python -I code/figures.py       # F1-F3 (SVG, PNG, caption sidecar) and T1-T2
 ```
 
 `data/scenario.json` was parsed from the author's research tables by `lbom.py scenario`. Those
@@ -180,9 +177,7 @@ dependencies, "B2".
 ## Local-Model Pilot
 
 The pilot asks whether locally run language models, from model families independent of the
-assistant that compiled B2, find dependencies that the regex discovery missed. It was
-preregistered in `PILOT_PLAN.md` before any model output was seen, and it is reported whatever
-it shows.
+assistant that compiled B2, find dependencies that the regex discovery missed.
 
 **Models.** All four run locally through Ollama. No hosted API is called.
 
