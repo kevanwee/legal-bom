@@ -658,11 +658,13 @@
     "merchant_terms_of_sale_standin",
     "sg_soga_1979"
    ],
-   "source_id": "UCTA s 6(2); SOGA s 14",
+   "source_id": "UCTA ss 6(2), 26; SOGA s 14 (S29 round 4; S65)",
    "issue": "The merchant cannot exclude the implied terms of satisfactory quality and fitness for purpose against a consumer.",
-   "state": "affected",
-   "proposed_state": "affected",
-   "justification": "This is a mandatory rule (UCTA s 6(2)). It applies to every merchant whatever its stand-in terms say."
+   "state": "under_investigation",
+   "proposed_state": "under_investigation",
+   "justification": "The merchant is outside Singapore and ships to Singapore (author decision, 13 Dec 2026). UCTA s 26(1): \"The limits imposed by this Act on the extent to which a person may exclude or restrict liability by reference to a contract term do not apply to liability arising under such a contract as is described in subsection (3).\" The sale may fall within s 26(3)(b) (parties' places of business or habitual residences in different States) and s 26(4)(a) (goods carried from one State to another), so s 26 may lift the s 6(2) bar. The governing law of the merchant contract is undetermined. No authority applying s 26 to a consumer buyer was found (S65).",
+   "b3_state": "affected",
+   "override_basis": "Author decision, 13 Dec 2026: the merchant is outside Singapore and ships to Singapore. Replaces the B3 state 'affected'."
   }
  ]
 }

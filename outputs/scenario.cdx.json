@@ -1,7 +1,7 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:91c6e8a9-9fa5-5964-b61d-cdaae041983b",
+  "serialNumber": "urn:uuid:00cf7daf-de67-5884-9260-d3c7d725442e",
   "version": 1,
   "metadata": {
     "timestamp": "2026-12-10T00:00:00Z",
@@ -1359,12 +1359,12 @@
       "bom-ref": "adv_soga_non_excludable",
       "id": "adv_soga_non_excludable",
       "source": {
-        "name": "UCTA s 6(2); SOGA s 14"
+        "name": "UCTA ss 6(2), 26; SOGA s 14 (S29 round 4; S65)"
       },
       "description": "The merchant cannot exclude the implied terms of satisfactory quality and fitness for purpose against a consumer.",
       "analysis": {
-        "state": "exploitable",
-        "detail": "This is a mandatory rule (UCTA s 6(2)). It applies to every merchant whatever its stand-in terms say."
+        "state": "in_triage",
+        "detail": "The merchant is outside Singapore and ships to Singapore (author decision, 13 Dec 2026). UCTA s 26(1): \"The limits imposed by this Act on the extent to which a person may exclude or restrict liability by reference to a contract term do not apply to liability arising under such a contract as is described in subsection (3).\" The sale may fall within s 26(3)(b) (parties' places of business or habitual residences in different States) and s 26(4)(a) (goods carried from one State to another), so s 26 may lift the s 6(2) bar. The governing law of the merchant contract is undetermined. No authority applying s 26 to a consumer buyer was found (S65)."
       },
       "affects": [
         {
@@ -1377,7 +1377,7 @@
       "properties": [
         {
           "name": "lbom:proposed_state",
-          "value": "affected"
+          "value": "under_investigation"
         }
       ]
     }

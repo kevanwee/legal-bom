@@ -586,6 +586,11 @@ def scenario_from_sources(md, cfg):
                      "source_id": r["authority (source ID)"], "issue": r["issue (one sentence)"],
                      "state": state, "proposed_state": r["proposed state"], "justification": r["justification"],
                      **({"cdx_justification": just.group(1)} if just else {})})
+    for a in advs:  # an author decision recorded in cfg replaces a B3 state and justification; B3's state is kept
+        o = cfg.get("advisory_overrides", {}).get(a["id"])
+        if o:
+            a.update(b3_state=a["state"], state=o["state"], proposed_state=o["state"], source_id=o["authority"],
+                     justification=o["justification"], override_basis=o["basis"])
     # The base bill (cfg as_of) leaves out the rows that are later-version counterparts; see counterpart_bill.
     return {"name": cfg["name"], "as_of": cfg["as_of"], "entry": cfg.get("entry"), "components": comps,
             "dependencies": [d for d in deps if not d.get("counterpart_of")],
