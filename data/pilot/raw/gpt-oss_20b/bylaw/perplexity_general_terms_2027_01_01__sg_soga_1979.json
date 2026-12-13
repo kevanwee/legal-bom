@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_general_terms_2027_01_01__sg_soga_1979",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "ff91479fc26231ab4d16b586c95dbfa84d182aa8ce2f7ccac6ba85f57c89c14e",
+ "response": "{\"applies\":\"Y\",\"reason\":\"The Sale of Goods Act 1979 applies to the sale of a physical product between the consumer and the independent merchant, regardless of Perplexity’s terms of service.\"}",
+ "thinking_chars": 351,
+ "done_reason": "stop",
+ "error": null
+}

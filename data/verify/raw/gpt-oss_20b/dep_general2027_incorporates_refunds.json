@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_general2027_incorporates_refunds",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "8b9d92059a7d8cd100ec9d8e614fd2d80232e14a1e76ffa03cbc8749f28a0ef5",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The wording \\\"forms part of these Terms\\\" is ambiguous and does not explicitly state that the Refunds Policy is incorporated into the General Terms; it could merely be a referenced document. Without a clear statement that the policy is incorporated by reference, the relation type \\\"incorporates\\\" is unsupported, making the entry potentially incorrect.\"}",
+ "thinking_chars": 1202,
+ "done_reason": "stop",
+ "error": null
+}

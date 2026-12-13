@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_ucta_controls_general_exclusions",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "3587687235c2f3e3e839d742f78d82316cdd8f162dc8eb5acbc1e3f6ff6ae9fc",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The Perplexity Terms of Service are a commercial contract between a business and another business, not a consumer contract; UCTA only applies to contracts where one party is a consumer or to written standard terms in consumer contracts, so the law does not implicitly apply to these terms.\"}",
+ "thinking_chars": 458,
+ "done_reason": "stop",
+ "error": null
+}

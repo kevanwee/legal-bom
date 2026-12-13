@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_refunds_policy__sg_eta_2010",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "66baa5faa07db85854687e7ecfbf2be325db09bca137e4af3433c4bc96b81964",
+ "response": "{\"applies\":\"Y\",\"reason\":\"The Electronic Transactions Act 2010 applies to electronic contracts and their terms, and the Perplexity Refunds Policy is an electronic contract term governing the transaction.\"}",
+ "thinking_chars": 484,
+ "done_reason": "stop",
+ "error": null
+}

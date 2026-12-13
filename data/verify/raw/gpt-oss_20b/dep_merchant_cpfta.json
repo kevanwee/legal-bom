@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_merchant_cpfta",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "ee4dce0f1591ea03b7a0dbc1e38d011ee84c067d53c5d5fc2a8bb1452c8ecebf",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The CPFTA does not imply that a merchant’s storefront terms of service are a source of law; rather, it applies to consumer contracts and can invalidate unconscionable terms, but it does not create a legal source that the merchant terms incorporate. The direction should be subject_to, not implied_by_law, and the evidence cited refers to the effect of the law on contracts, not to the merchant terms themselves.\"}",
+ "thinking_chars": 488,
+ "done_reason": "stop",
+ "error": null
+}

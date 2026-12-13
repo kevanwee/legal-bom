@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "shopify_storefront_agent_policy__california_law",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "0ccd8d8bab8a932f53b6aed565ee93b901966b2a864f49827f85af58a8e96d16",
+ "response": "{\"applies\":\"N\",\"reason\":\"California law does not apply by force of law to a consumer contract executed in Singapore for a physical product purchased through an independent merchant’s Shopify store.\"}",
+ "thinking_chars": 407,
+ "done_reason": "stop",
+ "error": null
+}

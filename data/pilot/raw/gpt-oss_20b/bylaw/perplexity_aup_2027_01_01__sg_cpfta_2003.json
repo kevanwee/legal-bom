@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_aup_2027_01_01__sg_cpfta_2003",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "b9f37b0562831ebee9da1fc98d8f123e8022b4bdeeec1eda037e0ebb4adc3c2b",
+ "response": "{\"applies\":\"Y\",\"reason\":\"The Consumer Protection (Fair Trading) Act 2003 applies to contracts between a consumer and a trader for goods or services, and Perplexity’s Acceptable Use Policy is a contract between the consumer and the trader (Perplexity), so the law applies by force of law.\"}",
+ "thinking_chars": 399,
+ "done_reason": "stop",
+ "error": null
+}

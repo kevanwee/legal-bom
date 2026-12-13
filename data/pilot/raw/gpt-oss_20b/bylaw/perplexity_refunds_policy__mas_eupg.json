@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_refunds_policy__mas_eupg",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "e56bdca1a76da9678eeceed40f20cb739e563c230e2cceb1ed5da0aaa409b4c7",
+ "response": "{\"applies\":\"N\",\"reason\":\"MAS E-Payments User Protection Guidelines apply to e-payment service providers, not to a browser’s refund policy for a merchant transaction.\"}",
+ "thinking_chars": 429,
+ "done_reason": "stop",
+ "error": null
+}

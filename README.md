@@ -19,10 +19,10 @@ This is research code and data, not legal advice.
 
 | Path | What it is |
 |---|---|
-| `code/lbom.py` | The tool: capture, re-fetch, discovery, BOM build, diff, validation, rendering |
+| `code/lbom.py` | The tool: capture, re-fetch, discovery, BOM build, diff, verifier, validation, rendering, tables, and `rebuild-all` |
 | `code/test_lbom.py` | Tests |
-| `data/scenario_config.json` | Engineering settings: layers, short version labels, capture files, hold-backs, the 2027 bill |
-| `data/scenario.json` | The 2026 bill's input: 18 components, the reference set of evidenced dependencies (B2), 15 advisories |
+| `data/scenario_config.json` | Engineering settings: layers, short version labels, capture files, hold-backs, the 2027 bill, and the recorded author decisions (an advisory override, an advisory's effective date, the conditional and unconditional marks, one evidence-as-row rule) |
+| `data/scenario.json` | The 2026 bill's input: 18 components, the evidenced dependencies (B2 plus the added ones), 15 advisories |
 | `data/scenario_2027-01-01.json` | The 2027 bill's input, derived from `scenario.json` by one rule (below) |
 | `data/candidates_*.json` | Candidate dependencies proposed by discovery (unconfirmed) |
 | `data/discovery_vs_b2.json` | Discovery scored against the reference set (B2) |
@@ -35,8 +35,11 @@ This is research code and data, not legal advice.
 | `outputs/figures/` | F1 (SBOM to LBOM mapping), F2 (how a bill is built), F3 (the worked example) |
 | `outputs/tables/` | T1 (components) and T2 (advisories) |
 | `code/pilot.py`, `code/pilot_prompt.txt`, `code/pilot_labelsheet.py` | The pilot: model runs and scoring, the one fixed prompt, the label-sheet builder |
-| `data/pilot/` | Reference set H (`label_sheet.csv`, `by_law_sheet.csv`), the frozen first cut (`*_claude.csv`), the model pulls (`pull_log.txt`), and the cached raw model outputs (`raw/`) |
+| `code/gptoss.py`, `code/refset_prompt_passage.txt`, `code/refset_prompt_bylaw.txt`, `code/verifier_prompt.txt` | gpt-oss:20b: the second reference set and the adversarial verifier, each with its one fixed prompt |
+| `data/pilot/` | The Claude-drafted label sheets (`*_claude.csv`; `label_sheet.csv` and `by_law_sheet.csv` are identical copies), the gpt-oss labels of the same rows (`*_gptoss.csv`), the model pulls (`pull_log*.txt`), and the cached raw model outputs (`raw/`) |
+| `data/verify/raw/` | The adversarial verifier's cached raw outputs |
 | `outputs/pilot/` | Pilot results (`results.json`, `results.md`) and each model's parsed candidates |
+| `outputs/verify/` | The deterministic verifier (`verifier.json`) and the adversarial verifier (`adversary.json`) |
 
 The full texts of the captured documents are **not** included, because they are third-party
 material. `captures/MANIFEST.csv` and the `refetch` command let anyone download them again from
@@ -66,24 +69,25 @@ python -I code/lbom.py refetch captures/MANIFEST.csv
 python -I code/test_lbom.py
 ```
 
-To regenerate the outputs once the captures are present:
+To regenerate everything once the captures are present, run one command:
 
 ```sh
-L="python -I code/lbom.py"
-$L build data/scenario.json --out outputs/scenario.cdx.json --mmd outputs/lbom-graph.mmd --md outputs/lbom-summary.md
-$L build data/scenario_2027-01-01.json --out outputs/scenario_2027-01-01.cdx.json --mmd outputs/lbom-graph_2027-01-01.mmd --md outputs/lbom-summary_2027-01-01.md
-$L diff outputs/scenario.cdx.json outputs/scenario_2027-01-01.cdx.json > outputs/scenario_diff.json
-$L discover data/captures/perplexity_comet_tos_20261206102344.json data/captures/perplexity_general_terms_2026_01_23_20261205073059.json data/captures/perplexity_general_terms_2027_01_01_20261205073102.json data/captures/perplexity_aup_2027_01_01_20261205215752.json data/captures/shopify_terms_of_service_file.json data/captures/shopify_storefront_agent_policy_file.json data/captures/sg_eta_2010_20240716170948.json data/captures/sg_ucta_1977_20240914005234.json data/captures/sg_cpfta_2003_20240811190541.json data/captures/sg_soga_1979_20251206184310.json data/captures/mas_eupg_20241123080123.json --out data/candidates_scenario.json
-$L match data/candidates_scenario.json data/scenario.json --out data/discovery_vs_b2.json
-$L discover data/captures/perplexity_general_terms_2026_01_23_20261205073059.json --out data/candidates_general_2026.json
-$L discover data/captures/perplexity_general_terms_2027_01_01_20261205073102.json --out data/candidates_general_2027.json
-$L candiff data/candidates_general_2026.json data/candidates_general_2027.json --out outputs/discovery_general_2026_vs_2027.json
-$L validate outputs/scenario.cdx.json
+python -I code/lbom.py rebuild-all
 ```
 
+From the stored captures and the cached model outputs, it rebuilds:
+- both bills, with their Markdown and Mermaid renders, and the diff between them;
+- discovery, and its match against B2;
+- the deterministic verifier and the adversarial verifier's record;
+- every pilot score (no model is queried);
+- Tables T1 and T2.
+
+It then validates both bills against the CycloneDX 1.6 schema, and exits non-zero if either fails
+or if the schema check could not run.
+
 `data/scenario.json` was parsed from the author's research tables by `lbom.py scenario`. Those
-tables are not part of this repository, so that one step cannot be rerun here. Every step after
-it can.
+tables are not part of this repository, so `rebuild-all` starts from the stored `data/scenario.json`
+here. Every step after that one can be rerun.
 
 When we re-downloaded the documents on 12 December 2026, all 11 reproduced their recorded text
 hash. The live Shopify Terms page served different raw bytes with the same text. A live page can
@@ -96,20 +100,46 @@ change at any time, so its text hash may stop matching. The Wayback captures sho
   - 6 are referenced but not captured (current AUP, Refunds Policy, Comet Privacy Notice, JAMS
     Rules, California law, ABS Code of Practice).
   - 1 is a labelled stand-in: the merchant's terms of sale.
-- **Dependencies.** Each bill has 19 dependencies plus 1 annotation.
-  - A dependency is a relation in the reference set (B2) with quoted evidencing words: incorporates,
-    subject_to, governed_by, implied_by_law or overrides. Its "confirmed" flag was set from that set,
-    which an AI research assistant compiled (see Evaluation Protocol).
+- **Dependencies.** Each bill has 22 dependencies plus 1 annotation.
+  - 19 are relations in the reference set (B2) with quoted evidencing words: incorporates,
+    subject_to, governed_by, implied_by_law or overrides. Their "confirmed" flag was set from that
+    set, which an AI research assistant compiled (see Evaluation Protocol).
+  - 3 were added on 13 December 2026, after the author's review of the Consumer Protection (Fair
+    Trading) Act 2003 (CPFTA):
+    - the Perplexity General Terms implied by law to the CPFTA;
+    - the CPFTA's anti-contracting-out provision (s 35) overriding the merchant terms;
+    - the same override on the General Terms.
+    They are rows in B2 marked "Added in round 9", with their 2027 counterparts, and carry
+    `added_by`. Every score against B2 leaves them out, so B2 stays the 19 edges it was.
   - Each has an edge class: express (incorporates, subject_to, governed_by) or by_law
-    (implied_by_law, overrides). The count is express 12, by_law 7.
+    (implied_by_law, overrides). The count is express 12, by_law 10 (it was 12 and 7 before the
+    three additions).
+  - Each also carries an `lbom:basis` property, which records two attributes separately:
+    - the relation type;
+    - the evidential basis: the kind of document whose words evidence the edge (contract,
+      legislation, regulatory or other).
+
+    The counts are contract 12, legislation 8 and regulatory 2. In two edges the basis and the class
+    disagree:
+    - the Comet privacy-notice override is class by_law, but its basis is contract;
+    - the MAS reference to the ABS Code is class express, but its basis is regulatory.
   - A relation that touches a document marked as context only (the Shopify Terms, which bind the
     merchant, not the consumer) is recorded as an `lbom:annotation`, outside the dependency graph.
-  - The three dependencies whose source is the stand-in merchant terms are marked `conditional`.
-    They have no evidencing words of their own; their evidence is the statute's words.
+  - Four dependencies in each bill are marked `conditional`:
+    - two whose source is the stand-in merchant terms. They have no evidencing words of their own;
+      their evidence is the statute's words.
+    - two between the General Terms and the CPFTA. They depend on whether Perplexity is a
+      "supplier" for a free service.
+
+    The stand-in's CPFTA edge is unconditional, because CPFTA s 3 makes it turn on residence, not on
+    the governing law.
   - Three dependencies in each bill carry an `edge_class_review` flag, where the class rule fits
     poorly. They are left for a human decision.
 - **Advisories.** There are 15, with states affected, not_affected or under_investigation, mapped
   to CycloneDX `exploitable`, `not_affected` and `in_triage`.
+  - Each state is assessed as at 10 December 2026 (`lbom:state_as_at`).
+  - One advisory, on the 2027 agentic exclusions, also has an `lbom:effective_from` of 1 January
+    2027.
 - **The 2027 bill.** It is built by one rule with no hand edits: every B2 row marked "2027
   counterpart of X" takes the place of row X. `outputs/scenario_diff.json` is the tool's unedited
   output.
@@ -134,11 +164,11 @@ dependencies, "B2".
   snippet occur in a quoted stretch of the B2 evidence, or the reverse.
   - The test is lexical. It does not check the candidate's target, and the matches were not each
     checked by hand.
-- **Recall.**
+- **Agreement with an agent-compiled reference set.** This is not recall against ground truth.
   - 11 of the 20 scored relations were found (55.0%). This is the figure set before the run.
-  - Leaving out the 5 implied-by-law relations, recall is 11/15 (73.3%). That exclusion was
+  - Leaving out the 5 implied-by-law relations, 11 of 15 (73.3%) were found. That exclusion was
     chosen after the results were seen.
-  - Scored on the 19 dependencies only, leaving out the annotation, recall is 11/19, or 11/14
+  - Scored on the 19 dependencies only, leaving out the annotation, the figures are 11/19, or 11/14
     without implied-by-law.
   - By relation: incorporates 7/8, overrides 2/2, governed_by 2/2, subject_to 0/3,
     implied_by_law 0/5.
@@ -153,12 +183,13 @@ dependencies, "B2".
 
 ## Limits
 
-- **The merchant's terms are a stand-in.** No real merchant's terms were captured. The edges from
-  them are conditional.
+- **The merchant's terms are a stand-in.** No real merchant's terms were captured. Two of the three
+  edges from them are conditional.
 - **No human coder.** The same AI research assistant compiled the components, the dependencies
-  and the advisories. The evaluation measures discovery against that model-compiled set. No human
-  coded or checked the reference set, and there is no agreement measure. The next step is human
-  coding of the reference set, with an agreement check.
+  and the advisories. The evaluation measures discovery against that model-compiled set, and
+  against two more sets compiled by language models (see Local-Model Pilot). Agreement between
+  those sets is measured, but no human coded or checked any of them. The next step is human coding,
+  with an agreement check.
 - **The counts are specific to this scenario.** They are not a measure of how many documents agent
   transactions involve in general.
   - The 18 components count two versions of the Perplexity General Terms separately. Counted
@@ -170,8 +201,8 @@ dependencies, "B2".
 - **Statute versions.**
   - Statutes were read from Wayback copies of Singapore Statutes Online. The versions are
     recorded in `data/scenario.json`.
-  - The CPFTA capture joins s 4 (as at 31 Dec 2021) and the Second Schedule (as at 2025) into one
-    hash.
+  - The CPFTA capture joins s 4 (as at 31 Dec 2021), the Second Schedule (as at 2025) and s 35
+    (from 1 Nov 2022) into one hash.
   - The law is stated as at 10 December 2026.
 
 ## Local-Model Pilot
@@ -204,56 +235,109 @@ them).
 ```sh
 python -I code/pilot.py run    # queries any model not yet cached in data/pilot/raw/, then scores
 python -I code/pilot.py        # scores from the cached outputs (Ollama not needed)
+python -I code/gptoss.py run   # gpt-oss:20b: second reference set and adversarial verifier (cached)
 ```
 
-The cached outputs are included, so scoring alone reproduces the table below. Do not run
+The cached outputs are included, so scoring alone (or `rebuild-all`) reproduces the tables below. Do not run
 `code/pilot_labelsheet.py` here. It was a one-time builder: it reads the superseded component
 sheet, which is not included, and it would overwrite the coded label sheets.
 
-**The reference sets.**
-- **B2** is the 19 dependencies described above.
-- **H** comes from a label sheet that a script cut with no language model: 380 passages from the
-  11 captured texts that pass a broad name filter (`code/pilot_labelsheet.py`).
-  - An AI research assistant (Anthropic's Claude), working blind to B2 and to all candidates,
-    drafted the labels. The frozen copies are `data/pilot/*_claude.csv`.
-  - The author then verified the labels. H is an author-verified answer key, not independent human coding.
-  - H has 33 express edges. It also has 23 implied-by-law edges, listed separately in
-    `by_law_sheet.csv`.
+**The reference sets.** Every score below is agreement with an agent-compiled reference set. None of
+them is recall against ground truth.
+- **B2** is the 19 dependencies described above, compiled by the AI research assistant.
+- **The Claude-drafted set.** A script cut a label sheet with no language model: 380 passages from
+  the 11 captured texts that pass a broad name filter (`code/pilot_labelsheet.py`), plus 70 pairs of
+  a contract and a body of law.
+  - A Claude agent, working blind to B2 and to every candidate, labelled both sheets
+    (`data/pilot/*_claude.csv`).
+  - The author's verification of these labels has been removed, so the set is the agent's draft.
+  - It holds 33 express edges and 23 implied-by-law pairs.
+- **The gpt-oss set.** gpt-oss:20b, a model family outside the pilot, labelled the same 380 passages
+  and 70 pairs locally (`code/gptoss.py`).
+  - It ran blind to B2 and to every candidate, with one fixed prompt for each sheet, at temperature
+    0 and seed 42, on the CPU, with low reasoning effort.
+  - Its tag and digest: `gpt-oss:20b`, `f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe`.
+  - It holds 51 express edges and 29 implied-by-law pairs.
 
-**Results** (from `outputs/pilot/results.md`):
+**Results** (from `outputs/pilot/results.md`; express edges matched / reference size):
 
-| Method | Candidates | Fabricated quotes | Recall vs B2 (19) | Precision lower bound vs B2 | Recall vs H (33 express) | Precision lower bound vs H |
-|---|---|---|---|---|---|---|
-| regex baseline | 420 | 0 | 11/19 (57.9%) | 22/420 (5.2%) | 23/33 (69.7%) | 43/420 (10.2%) |
-| qwen3:14b | 219 | 12 | 11/19 (57.9%) | 11/219 (5.0%) | 21/33 (63.6%) | 23/219 (10.5%) |
-| gemma3:12b | 418 | 32 | 12/19 (63.2%) | 13/418 (3.1%) | 25/33 (75.8%) | 36/418 (8.6%) |
-| llama3.1:8b | 286 | 33 | 11/19 (57.9%) | 10/286 (3.5%) | 23/33 (69.7%) | 23/286 (8.0%) |
-| mistral-nemo:12b | 323 | 72 | 11/19 (57.9%) | 10/323 (3.1%) | 20/33 (60.6%) | 25/323 (7.7%) |
+| Method | Candidates | Fabricated quotes | B2 (19) | Claude-drafted set (33) | gpt-oss set (51) |
+|---|---|---|---|---|---|
+| regex baseline | 420 | 0 | 11 (57.9%) | 23 (69.7%) | 29 (56.9%) |
+| qwen3:14b | 219 | 12 | 11 (57.9%) | 21 (63.6%) | 24 (47.1%) |
+| gemma3:12b | 418 | 32 | 12 (63.2%) | 25 (75.8%) | 33 (64.7%) |
+| llama3.1:8b | 286 | 33 | 11 (57.9%) | 23 (69.7%) | 25 (49.0%) |
+| mistral-nemo:12b | 323 | 72 | 11 (57.9%) | 20 (60.6%) | 24 (47.1%) |
 
-- **Overlap across the four models, against B2:** the union finds 13 of the 19 and the
-  intersection 10.
-- **Matches that rest only on fabricated quotes:** 2 B2 edges for qwen3, and 1 each for llama3.1
-  and mistral-nemo.
-- **Implied-by-law edges:** no method found any of H's 23. They have no evidencing text, so no
-  text-based discovery can be expected to find them.
-- **Agreement between H and B2:**
-  - Express edges: 10 of B2's 14 are also in H, with Cohen's kappa on type of 0.552 over those 10.
-  - Implied-by-law edges: 4 pairs appear in both (B2 has 5, H has 23).
+**The same, with matches through fabricated quotes removed.** A candidate whose quote is not
+verbatim cannot match.
+
+| Method | B2 (19) | Claude-drafted set (33) | gpt-oss set (51) |
+|---|---|---|---|
+| regex baseline | 11 | 23 | 29 |
+| qwen3:14b | 9 | 20 | 23 |
+| gemma3:12b | 12 | 25 | 33 |
+| llama3.1:8b | 10 | 22 | 24 |
+| mistral-nemo:12b | 10 | 18 | 21 |
+
+- **gemma3's gain survives.** None of its matches rests on a fabricated quote. It leads the regex by
+  1, 2 and 4 edges against the three sets.
+- **Precision lower bounds** are in `results.md`.
+- **Overlap across the four models:** against B2, the union is 13 and the intersection 10.
+- **Implied-by-law edges:** no method found any. They have no evidencing text.
+- **Agreement between the reference sets** (raw agreement, Cohen's kappa, n):
+  - Claude-drafted against gpt-oss:
+
+    | Measure | Raw | Kappa | n |
+    |---|---|---|---|
+    | Dependency Y/N | 0.792 | 0.527 | 380 |
+    | Target, where both said Y | 0.923 | 0.870 | 78 |
+    | Type, where both said Y | 0.590 | 0.356 | 78 |
+    | Implied-by-law Y/N | 0.629 | 0.211 | 70 |
+
+  - B2 against each set, on edge type: 10 of B2's 14 express edges are in each set.
+
+    | Set | Raw | Kappa | n |
+    |---|---|---|---|
+    | Claude-drafted | 0.700 | 0.552 | 10 |
+    | gpt-oss | 0.800 | 0.683 | 10 |
+
+    Implied-by-law pairs found in both B2 and the set: 4 for each set (B2 has 5).
+
+## Verifiers
+
+**Deterministic** (`outputs/verify/verifier.json`). It runs three checks on each confirmed dependency:
+- (a) the evidencing words appear verbatim in a hashed capture of the edge's documents. Only
+  whitespace is normalised, and the non-breaking hyphen is read as "-".
+- (b) that capture's hash matches the bill.
+- (c) each cited section number opens a line of the capture.
+
+| Bill | Edges | (a) pass / fail | (b) pass / fail | (c) pass / fail / no number cited |
+|---|---|---|---|---|
+| 10 Dec 2026 | 22 | 22 / 0 | 22 / 0 | 15 / 0 / 7 |
+| 1 Jan 2027 | 22 | 22 / 0 | 22 / 0 | 17 / 0 / 5 |
+
+The CPFTA capture includes s 35 (version from 1 November 2022), as a third raw file.
+
+**Adversarial** (`outputs/verify/adversary.json`). gpt-oss:20b argued against each of 29 distinct
+edges across both bills and disputed 24. Its arguments are recorded as data only. It decides
+nothing, and several of its arguments are plainly wrong.
 
 **Limits of the pilot.**
-- H is drawn only from passages that passed a regex name filter, which favours the regex
-  baseline.
-- Both reference sets began as Claude's work: B2 entirely, and H as a first cut that the author
-  verified.
-- The counts are small (19 and 33 edges), so the differences between methods are within a few
-  edges.
+- Both labelled sets are drawn only from passages that passed a regex name filter, which favours
+  the regex baseline.
+- All three reference sets were compiled by language-model agents; no human coded any of them.
+- The counts are small, so the differences between methods are within a few edges.
 - llama3.1 lost 18 of its 87 windows, and mistral-nemo 1, to output cut off at the 2,048-token
   limit. Those windows count as returning no candidates.
+- gpt-oss ran on the CPU because the GPU was busy; CPU and GPU arithmetic can differ, so a GPU
+  rerun may not give identical labels.
 
 ## AI Assistance
 
 AI agents (Anthropic's Claude) assisted, under the author's direction, with source retrieval,
-compiling the reference set, the code and drafting.
+compiling the reference set, the code and drafting. A locally run open-weight model (gpt-oss:20b)
+labelled the second reference set and acted as the adversarial verifier.
 
 ## Licence
 

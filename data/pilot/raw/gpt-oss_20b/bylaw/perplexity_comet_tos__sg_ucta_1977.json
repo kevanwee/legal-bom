@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_comet_tos__sg_ucta_1977",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "abd7fa9ace7107dc15e27d1292d2ba7900bcd19d96ec48e66db8cfb6be545e45",
+ "response": "{\"applies\":\"N\",\"reason\":\"The Unfair Contract Terms Act 1977 is UK legislation and does not apply to a contract governed by Singapore law.\"}",
+ "thinking_chars": 147,
+ "done_reason": "stop",
+ "error": null
+}

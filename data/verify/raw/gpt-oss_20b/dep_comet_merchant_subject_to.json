@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_comet_merchant_subject_to",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "d5d915b823cf81b60bde30062179f8d9cbe00700340337aed6ed2086f5aaaad5",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The cited clause merely limits Comet’s liability for third‑party interactions; it does not establish that the Comet ToS is governed by or subject to the merchant’s terms. Therefore the direction and type of relation are incorrect, making the entry materially incomplete.\"}",
+ "thinking_chars": 257,
+ "done_reason": "stop",
+ "error": null
+}

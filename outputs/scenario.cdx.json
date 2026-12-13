@@ -1,7 +1,7 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:00cf7daf-de67-5884-9260-d3c7d725442e",
+  "serialNumber": "urn:uuid:01068fec-474e-56df-b836-314b65ccd923",
   "version": 1,
   "metadata": {
     "timestamp": "2026-12-10T00:00:00Z",
@@ -79,24 +79,48 @@
           "value": "{\"id\": \"dep_comet_incorporates_general\", \"relation\": \"incorporates\", \"edge_class\": \"express\", \"to\": \"perplexity_general_terms_2026_01_23\", \"evidence\": \"\\\"The Perplexity Terms of Service located here: https://www.perplexity.ai/hub/legal/terms-of-service (the \\\"General Terms\\\"), are incorporated into these Browser Terms by reference, except as modified by these Browser Terms.\\\"\", \"pinpoint\": \"Comet ToS, opening paragraph\"}"
         },
         {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_comet_incorporates_general\", \"evidential_basis\": \"contract\", \"relation_type\": \"incorporates\", \"evidenced_in\": \"perplexity_comet_tos\", \"class_agrees\": true}"
+        },
+        {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_comet_overrides_general_privacy\", \"relation\": \"overrides\", \"edge_class\": \"by_law\", \"edge_class_review\": \"Class set by the relation rule (overrides -> by_law), but the evidencing words are a clause of the Comet ToS itself (\\\"Notwithstanding any reference to a separate privacy policy in the General Terms\\\"). For human decision.\", \"to\": \"perplexity_general_terms_2026_01_23\", \"evidence\": \"\\\"Notwithstanding any reference to a separate privacy policy in the General Terms, the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet.\\\"\", \"pinpoint\": \"Comet ToS, \\\"Privacy Notice\\\"\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_comet_overrides_general_privacy\", \"evidential_basis\": \"contract\", \"relation_type\": \"overrides\", \"evidenced_in\": \"perplexity_comet_tos\", \"class_agrees\": false}"
         },
         {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_comet_incorporates_privacy_notice\", \"relation\": \"incorporates\", \"edge_class\": \"express\", \"to\": \"perplexity_comet_privacy_notice\", \"evidence\": \"\\\"Notwithstanding any reference to a separate privacy policy in the General Terms, the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet.\\\"\", \"pinpoint\": \"Comet ToS, \\\"Privacy Notice\\\"\"}"
         },
         {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_comet_incorporates_privacy_notice\", \"evidential_basis\": \"contract\", \"relation_type\": \"incorporates\", \"evidenced_in\": \"perplexity_comet_tos\", \"class_agrees\": true}"
+        },
+        {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_comet_general_disclaimers\", \"relation\": \"incorporates\", \"edge_class\": \"express\", \"to\": \"perplexity_general_terms_2026_01_23\", \"evidence\": \"\\\"FOR CLARITY, ALL DISCLAIMERS AND LIABILITY LIMITATIONS SET FORTH IN THE GENERAL TERMS APPLY TO YOUR USE OF COMET, INCLUDING THE SOFTWARE.\\\"\", \"pinpoint\": \"Comet ToS, \\\"Disclaimers\\\"\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_comet_general_disclaimers\", \"evidential_basis\": \"contract\", \"relation_type\": \"incorporates\", \"evidenced_in\": \"perplexity_comet_tos\", \"class_agrees\": true}"
         },
         {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_comet_merchant_subject_to\", \"relation\": \"subject_to\", \"edge_class\": \"express\", \"to\": \"merchant_terms_of_sale_standin\", \"evidence\": \"\\\"Any exchange of data or other interaction between you and a third party provider and any purchase or use by you of any Third Party Service, is solely between you and such third party provider, and we will have no liability or obligation with respect to such exchange or interaction.\\\"\", \"pinpoint\": \"Comet ToS, \\\"Connections with Third Party Services\\\"\"}"
         },
         {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_comet_merchant_subject_to\", \"evidential_basis\": \"contract\", \"relation_type\": \"subject_to\", \"evidenced_in\": \"perplexity_comet_tos\", \"class_agrees\": true}"
+        },
+        {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_payment_mas_eupg\", \"relation\": \"implied_by_law\", \"edge_class\": \"by_law\", \"edge_class_review\": \"Class set by the relation rule (implied_by_law -> by_law), but the target is MAS guidelines, not a statute; B2 labels the relation \\\"implied_by_law (regulatory overlay on the payment leg)\\\". For human decision.\", \"to\": \"mas_eupg\", \"evidence\": \"\\\"the liability apportionment set out in the Guidelines do not apply to transactions on credit cards, charge cards and debit cards issued in Singapore\\\"\", \"pinpoint\": \"MAS EUPG para 1.2 fn 3; para 5.1. Record this edge with adv_mas_eupg_cards (not affected).\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_payment_mas_eupg\", \"evidential_basis\": \"regulatory\", \"relation_type\": \"implied_by_law\", \"evidenced_in\": \"mas_eupg\", \"class_agrees\": true}"
         }
       ]
     },
@@ -158,12 +182,32 @@
           "value": "{\"id\": \"dep_general2026_incorporates_jams\", \"relation\": \"incorporates\", \"edge_class\": \"express\", \"to\": \"jams_rules\", \"evidence\": \"\\\"(those rules are deemed to be incorporated by reference into this section, and as of the date of these Terms)\\\"\", \"pinpoint\": \"General Terms (23 Jan 2026) s 9.3\"}"
         },
         {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_general2026_incorporates_jams\", \"evidential_basis\": \"contract\", \"relation_type\": \"incorporates\", \"evidenced_in\": \"perplexity_general_terms_2026_01_23\", \"class_agrees\": true}"
+        },
+        {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_general2026_governed_by_california\", \"relation\": \"governed_by\", \"edge_class\": \"express\", \"to\": \"california_law\", \"evidence\": \"\\\"These Terms are governed by the laws of the State of California, without regard to conflict of laws rules, and the proper venue for any disputes arising out of or relating to any of the same will be the arbitration venue set forth in Section 9, or if arbitration does not apply, then the state and federal courts located in San Francisco, California.\\\"\", \"pinpoint\": \"General Terms (23 Jan 2026) s 11.7\"}"
         },
         {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_general2026_governed_by_california\", \"evidential_basis\": \"contract\", \"relation_type\": \"governed_by\", \"evidenced_in\": \"perplexity_general_terms_2026_01_23\", \"class_agrees\": true}"
+        },
+        {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_ucta_controls_general_exclusions\", \"relation\": \"implied_by_law\", \"edge_class\": \"by_law\", \"to\": \"sg_ucta_1977\", \"evidence\": \"s 11(1): \\\"the term shall have been a fair and reasonable one to be included having regard to the circumstances which were, or ought reasonably to have been, known to or in the contemplation of the parties when the contract was made\\\"; s 3 (dealing as consumer or on written standard terms)\", \"pinpoint\": \"UCTA ss 3, 11, 12 (conditional on s 27)\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_ucta_controls_general_exclusions\", \"evidential_basis\": \"legislation\", \"relation_type\": \"implied_by_law\", \"evidenced_in\": \"sg_ucta_1977\", \"class_agrees\": true}"
+        },
+        {
+          "name": "lbom:dependency",
+          "value": "{\"id\": \"dep_general2026_cpfta\", \"relation\": \"implied_by_law\", \"edge_class\": \"by_law\", \"conditional\": \"B2 (round 9): depends on Perplexity being a \\\"supplier\\\" in a \\\"consumer transaction\\\" for a free service; see adv_cpfta_unconscionable_terms.\", \"to\": \"sg_cpfta_2003\", \"evidence\": \"Second Schedule para 13: \\\"Taking advantage of a consumer by including in an agreement terms or conditions that are harsh, oppressive or excessively one-sided so as to be unconscionable.\\\"\", \"pinpoint\": \"CPFTA s 4(d), Second Schedule para 13; connection rule s 3 (S70). **Added in round 9.** Whether Perplexity is a \\\"supplier\\\" in a \\\"consumer transaction\\\" for a free service is open (adv_cpfta_unconscionable_terms).\", \"added_by\": \"B2 row marked \\\"Added in round 9\\\"\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_general2026_cpfta\", \"evidential_basis\": \"legislation\", \"relation_type\": \"implied_by_law\", \"evidenced_in\": \"sg_cpfta_2003\", \"class_agrees\": true}"
         }
       ]
     },
@@ -225,16 +269,32 @@
           "value": "{\"id\": \"dep_general2027_incorporates_aup\", \"relation\": \"incorporates\", \"edge_class\": \"express\", \"to\": \"perplexity_aup_2027_01_01\", \"evidence\": \"\\\"The Perplexity Acceptable Use Policy forms part of these Terms.\\\"\", \"pinpoint\": \"General Terms (1 Jan 2027), opening paragraph\"}"
         },
         {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_general2027_incorporates_aup\", \"evidential_basis\": \"contract\", \"relation_type\": \"incorporates\", \"evidenced_in\": \"perplexity_general_terms_2027_01_01\", \"class_agrees\": true}"
+        },
+        {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_general2027_incorporates_refunds\", \"relation\": \"incorporates\", \"edge_class\": \"express\", \"to\": \"perplexity_refunds_policy\", \"evidence\": \"\\\"The Perplexity Refunds Policy forms part of these Terms.\\\"\", \"pinpoint\": \"General Terms (1 Jan 2027) s 2.3\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_general2027_incorporates_refunds\", \"evidential_basis\": \"contract\", \"relation_type\": \"incorporates\", \"evidenced_in\": \"perplexity_general_terms_2027_01_01\", \"class_agrees\": true}"
         },
         {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_general2027_incorporates_jams\", \"relation\": \"incorporates\", \"edge_class\": \"express\", \"to\": \"jams_rules\", \"evidence\": \"\\\"The JAMS Rules are incorporated by reference into this Section 9.\\\"\", \"pinpoint\": \"General Terms (1 Jan 2027) s 9.4\"}"
         },
         {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_general2027_incorporates_jams\", \"evidential_basis\": \"contract\", \"relation_type\": \"incorporates\", \"evidenced_in\": \"perplexity_general_terms_2027_01_01\", \"class_agrees\": true}"
+        },
+        {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_general2027_governed_by_california\", \"relation\": \"governed_by\", \"edge_class\": \"express\", \"to\": \"california_law\", \"evidence\": \"\\\"These Terms are governed by the laws of the State of California, without regard to conflict of laws rules\\\" (same clause as 2026)\", \"pinpoint\": \"General Terms (1 Jan 2027) s 11.7\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_general2027_governed_by_california\", \"evidential_basis\": \"contract\", \"relation_type\": \"governed_by\", \"evidenced_in\": \"perplexity_general_terms_2027_01_01\", \"class_agrees\": true}"
         }
       ]
     },
@@ -294,6 +354,10 @@
         {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_aup_incorporated_claim\", \"relation\": \"incorporates\", \"edge_class\": \"express\", \"to\": \"perplexity_general_terms_2027_01_01\", \"evidence\": \"\\\"Please note that this Policy is incorporated into the terms and conditions or other agreement that you have entered into with Perplexity\\\"\", \"pinpoint\": \"AUP (effective 1 Jan 2027), introduction. Record it as the policy's own claim; the operative words are in the 2027 General Terms.\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_aup_incorporated_claim\", \"evidential_basis\": \"contract\", \"relation_type\": \"incorporates\", \"evidenced_in\": \"perplexity_aup_2027_01_01\", \"class_agrees\": true}"
         }
       ]
     },
@@ -474,12 +538,24 @@
           "value": "{\"id\": \"dep_merchant_implied_soga\", \"relation\": \"implied_by_law\", \"edge_class\": \"by_law\", \"conditional\": \"source is a stand-in: no text, so no evidencing words of its own\", \"to\": \"sg_soga_1979\", \"evidence\": \"s 14(2): \\\"Where the seller sells goods in the course of a business, there is an implied condition that the goods supplied under the contract are of satisfactory quality.\\\"\", \"pinpoint\": \"Sale of Goods Act 1979 s 14(2), (3)\"}"
         },
         {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_merchant_implied_soga\", \"evidential_basis\": \"legislation\", \"relation_type\": \"implied_by_law\", \"evidenced_in\": \"sg_soga_1979\", \"class_agrees\": true}"
+        },
+        {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_merchant_formation_eta\", \"relation\": \"implied_by_law\", \"edge_class\": \"by_law\", \"conditional\": \"source is a stand-in: no text, so no evidencing words of its own\", \"to\": \"sg_eta_2010\", \"evidence\": \"\\\"A contract formed by the interaction of an automated message system and a natural person, or by the interaction of automated message systems, is not to be denied validity or enforceability solely on the ground that no natural person reviewed or intervened in each of the individual actions carried out by the automated message systems or the resulting contract.\\\"\", \"pinpoint\": \"ETA 2010 s 15\"}"
         },
         {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_merchant_formation_eta\", \"evidential_basis\": \"legislation\", \"relation_type\": \"implied_by_law\", \"evidenced_in\": \"sg_eta_2010\", \"class_agrees\": true}"
+        },
+        {
           "name": "lbom:dependency",
-          "value": "{\"id\": \"dep_merchant_cpfta\", \"relation\": \"implied_by_law\", \"edge_class\": \"by_law\", \"conditional\": \"source is a stand-in: no text, so no evidencing words of its own\", \"to\": \"sg_cpfta_2003\", \"evidence\": \"Second Schedule para 13: \\\"Taking advantage of a consumer by including in an agreement terms or conditions that are harsh, oppressive or excessively one-sided so as to be unconscionable.\\\"\", \"pinpoint\": \"CPFTA s 4(d), Second Schedule para 13\"}"
+          "value": "{\"id\": \"dep_merchant_cpfta\", \"relation\": \"implied_by_law\", \"edge_class\": \"by_law\", \"unconditional_basis\": \"CPFTA s 3 (S70): Part 2 applies where the supplier or consumer is resident in Singapore, or the offer or acceptance is made in or sent from Singapore, so this edge does not depend on the governing law of the merchant contract (round 9, coordinator, 13 Dec 2026).\", \"to\": \"sg_cpfta_2003\", \"evidence\": \"Second Schedule para 13: \\\"Taking advantage of a consumer by including in an agreement terms or conditions that are harsh, oppressive or excessively one-sided so as to be unconscionable.\\\"\", \"pinpoint\": \"CPFTA s 4(d), Second Schedule para 13; connection rule s 3 (S70). **Round 9: now unconditional.** Part 2 applies where \\\"the supplier or consumer is resident in Singapore\\\" (s 3(a)), so the edge holds whatever the governing law of the merchant contract.\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_merchant_cpfta\", \"evidential_basis\": \"legislation\", \"relation_type\": \"implied_by_law\", \"evidenced_in\": \"sg_cpfta_2003\", \"class_agrees\": true}"
         }
       ]
     },
@@ -695,6 +771,10 @@
         {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_ucta_overrides_california_choice\", \"relation\": \"overrides\", \"edge_class\": \"by_law\", \"to\": \"california_law\", \"evidence\": \"\\\"This Act has effect notwithstanding any contract term which applies or purports to apply the law of some country outside Singapore, where ... (b) in the making of the contract one of the parties dealt as consumer, and he was then habitually resident in Singapore, and the essential steps necessary for the making of the contract were taken there, whether by him or by others on his behalf.\\\"\", \"pinpoint\": \"UCTA s 27(2)(b). Conditional: see adv_ucta_choice_of_law (under investigation).\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_ucta_overrides_california_choice\", \"evidential_basis\": \"legislation\", \"relation_type\": \"overrides\", \"evidenced_in\": \"sg_ucta_1977\", \"class_agrees\": true}"
         }
       ]
     },
@@ -702,13 +782,13 @@
       "type": "data",
       "bom-ref": "sg_cpfta_2003",
       "name": "Consumer Protection (Fair Trading) Act 2003",
-      "version": "2020 RevEd; s 4 as at 31 Dec 2021",
+      "version": "2020 RevEd; s 4 as at 31 Dec 2021; s 35 as from 1 Nov 2022",
       "publisher": "Singapore",
       "description": "Unfair practices of suppliers (s 4). Second Schedule paras 11, 13 and 23.",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f7ff8923fb5c938fca6d535ddd935e9f75f9bf97a8f5ebecd36d105adce1c066"
+          "content": "fd2e249d2e4e782d4ccc4fdc1be4e54f0e5695fcbf2dca480212d9fb474898a1"
         }
       ],
       "externalReferences": [
@@ -724,6 +804,11 @@
         {
           "type": "evidence",
           "url": "https://web.archive.org/web/20250930014244id_/https://sso.agc.gov.sg/Act/CPFTA2003?ProvIds=Sc2-",
+          "comment": "captured copy"
+        },
+        {
+          "type": "evidence",
+          "url": "https://web.archive.org/web/20240722131054id_/https://sso.agc.gov.sg/Act/CPFTA2003?ValidDate=20221101&ProvIds=pr35-",
           "comment": "captured copy"
         }
       ],
@@ -755,6 +840,22 @@
         {
           "name": "lbom:raw_sha256",
           "value": "d8f110af89c5859d65dfba6c2e71bc7675d6d35fcdfb6fce5ccb7e9c56162c7c"
+        },
+        {
+          "name": "lbom:dependency",
+          "value": "{\"id\": \"dep_cpfta_overrides_merchant\", \"relation\": \"overrides\", \"edge_class\": \"by_law\", \"to\": \"merchant_terms_of_sale_standin\", \"evidence\": \"\\\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\\\"\", \"pinpoint\": \"CPFTA s 35(1) (S70). **Added in round 9.**\", \"added_by\": \"B2 row marked \\\"Added in round 9\\\"\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_cpfta_overrides_merchant\", \"evidential_basis\": \"legislation\", \"relation_type\": \"overrides\", \"evidenced_in\": \"sg_cpfta_2003\", \"class_agrees\": true}"
+        },
+        {
+          "name": "lbom:dependency",
+          "value": "{\"id\": \"dep_cpfta_overrides_general\", \"relation\": \"overrides\", \"edge_class\": \"by_law\", \"conditional\": \"B2 (round 9): depends on Perplexity being a \\\"supplier\\\" in a \\\"consumer transaction\\\" for a free service; see adv_cpfta_unconscionable_terms.\", \"to\": \"perplexity_general_terms_2026_01_23\", \"evidence\": \"\\\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\\\"\", \"pinpoint\": \"CPFTA s 35(1) (S70). **Added in round 9.** This is conditional on the CPFTA applying to the Perplexity relationship (see dep_general2026_cpfta).\", \"added_by\": \"B2 row marked \\\"Added in round 9\\\"\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_cpfta_overrides_general\", \"evidential_basis\": \"legislation\", \"relation_type\": \"overrides\", \"evidenced_in\": \"sg_cpfta_2003\", \"class_agrees\": true}"
         }
       ]
     },
@@ -869,6 +970,10 @@
         {
           "name": "lbom:dependency",
           "value": "{\"id\": \"dep_payment_abs_code\", \"relation\": \"subject_to\", \"edge_class\": \"express\", \"edge_class_review\": \"Class set by the relation rule (subject_to -> express), but the evidencing words are a footnote in MAS guidelines, not contract language; B2 labels the relation \\\"subject_to (deferral)\\\". For human decision.\", \"to\": \"abs_credit_card_code\", \"evidence\": \"fn 3 refers Singapore-issued cards to \\\"the ABS Code of Practice for Banks – Credit Cards\\\"\", \"pinpoint\": \"MAS EUPG fn 3\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_payment_abs_code\", \"evidential_basis\": \"regulatory\", \"relation_type\": \"subject_to\", \"evidenced_in\": \"mas_eupg\", \"class_agrees\": false}"
         }
       ]
     },
@@ -921,7 +1026,8 @@
       "dependsOn": [
         "jams_rules",
         "california_law",
-        "sg_ucta_1977"
+        "sg_ucta_1977",
+        "sg_cpfta_2003"
       ]
     },
     {
@@ -987,7 +1093,10 @@
     },
     {
       "ref": "sg_cpfta_2003",
-      "dependsOn": []
+      "dependsOn": [
+        "merchant_terms_of_sale_standin",
+        "perplexity_general_terms_2026_01_23"
+      ]
     },
     {
       "ref": "sg_soga_1979",
@@ -1031,6 +1140,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "affected"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     },
@@ -1054,6 +1167,14 @@
         {
           "name": "lbom:proposed_state",
           "value": "not_affected (as at 10 Dec 2026); becomes affected on 1 Jan 2027"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
+        },
+        {
+          "name": "lbom:effective_from",
+          "value": "2027-01-01"
         }
       ]
     },
@@ -1080,6 +1201,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "under_investigation"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     },
@@ -1103,6 +1228,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "not_affected"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     },
@@ -1129,6 +1258,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "under_investigation"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     },
@@ -1152,6 +1285,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "affected"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     },
@@ -1178,6 +1315,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "under_investigation"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     },
@@ -1204,6 +1345,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "under_investigation"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     },
@@ -1227,6 +1372,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "under_investigation"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     },
@@ -1250,6 +1399,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "under_investigation"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     },
@@ -1274,6 +1427,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "not_affected"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     },
@@ -1300,6 +1457,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "under_investigation"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     },
@@ -1326,6 +1487,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "under_investigation"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     },
@@ -1352,6 +1517,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "under_investigation"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     },
@@ -1378,6 +1547,10 @@
         {
           "name": "lbom:proposed_state",
           "value": "under_investigation"
+        },
+        {
+          "name": "lbom:state_as_at",
+          "value": "2026-12-10"
         }
       ]
     }

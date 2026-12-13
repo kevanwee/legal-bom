@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_aup_2027_01_01__sg_soga_1979",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "00bc7f018b2f1bff762c5cc55b04bb7744c2c9b329d19c49af1aa1b873d90810",
+ "response": "{\"applies\":\"N\",\"reason\":\"The Sale of Goods Act 1979 applies to contracts for the sale of goods, not to a website’s acceptable‑use policy, which is a separate agreement between the consumer and Perplexity.\"}",
+ "thinking_chars": 416,
+ "done_reason": "stop",
+ "error": null
+}

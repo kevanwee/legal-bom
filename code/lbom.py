@@ -378,6 +378,7 @@ def build(scn, base=HOME):
     JSON-valued lbom:dependency property on the depending component."""
     comps, props_by = [], {}
     deps = {c["id"]: [] for c in scn["components"]}
+    kinds = {c["id"]: c["kind"] for c in scn["components"]}
     for d in scn.get("dependencies", []):
         if d.get("confirmed") is True and d.get("annotation"):  # recorded, but not a dependency
             props_by.setdefault(d["from"], []).append(_prop("lbom:annotation", json.dumps(
@@ -386,10 +387,12 @@ def build(scn, base=HOME):
             if d["to"] not in deps[d["from"]]:  # dependsOn items must be unique
                 deps[d["from"]].append(d["to"])
             props_by.setdefault(d["from"], []).append(_prop("lbom:dependency", json.dumps(
-                {k: d.get(k) for k in ("id", "relation", "edge_class", "edge_class_review", "conditional", "to",
-                                                    "evidence", "pinpoint")
+                {k: d.get(k) for k in ("id", "relation", "edge_class", "edge_class_review", "conditional",
+                                                    "unconditional_basis", "to", "evidence", "pinpoint", "added_by")
                  if d.get(k)},
                 ensure_ascii=False)))
+            if d.get("edge_class") and d["from"] in kinds and d["to"] in kinds and kinds[evidenced_in(d)] in BASIS_OF_KIND:
+                props_by[d["from"]].append(_prop("lbom:basis", json.dumps(basis_record(d, kinds), ensure_ascii=False)))
     for c in scn["components"]:
         cap = json.loads((base / c["capture"]).read_text(encoding="utf-8")) if c.get("capture") else {}
         digest = c.get("sha256") or cap.get("text_sha256")
@@ -434,6 +437,10 @@ def build(scn, base=HOME):
              "affects": [{"ref": r} for r in a["affects"]]}
         if a.get("proposed_state"):
             v["properties"] = [_prop("lbom:proposed_state", a["proposed_state"])]
+        if a.get("state_as_at"):
+            v.setdefault("properties", []).append(_prop("lbom:state_as_at", a["state_as_at"]))
+        if a.get("effective_from"):
+            v.setdefault("properties", []).append(_prop("lbom:effective_from", a["effective_from"]))
         vulns.append(v)
     seed = json.dumps(scn, sort_keys=True)
     bom = {
@@ -470,7 +477,8 @@ def annotations(bom):
 
 
 def conditional_edges(bom):
-    """(from, to, relation) for every dependency marked conditional (its source is a stand-in)."""
+    """(from, to, relation) for every dependency marked conditional (its source is a stand-in, or B2 states
+    a condition)."""
     out = []
     for c in bom["components"]:
         for p in c.get("properties", []):
@@ -504,6 +512,24 @@ RELATIONS = ("incorporates", "subject_to", "governed_by", "implied_by_law", "ove
 EDGE_CLASS = {"incorporates": "express", "subject_to": "express", "governed_by": "express",
               "implied_by_law": "by_law", "overrides": "by_law"}
 STATES = ("not_affected", "under_investigation", "affected")  # longest first: "affected" is a suffix
+# Second attribute (round 9): the evidential basis of an edge is the kind of the document whose words
+# evidence it. The edge class above stays derived from the relation, so earlier counts stay comparable.
+BASIS_OF_KIND = {"contract_terms": "contract", "policy": "contract", "notice": "contract", "arbitral_rules": "contract",
+                 "statute": "legislation", "foreign_law": "legislation", "regulatory_guidance": "regulatory",
+                 "industry_code": "other"}
+CLASS_BASES = {"express": {"contract"}, "by_law": {"legislation", "regulatory"}}  # bases each class presumes
+
+
+def evidenced_in(d):
+    """The component whose words evidence an edge: the law for implied_by_law (the statute applies to the
+    contract), the source otherwise (the clause or provision that creates the relation)."""
+    return d["to"] if d["relation"] == "implied_by_law" else d["from"]
+
+
+def basis_record(d, kinds):
+    basis = BASIS_OF_KIND[kinds[evidenced_in(d)]]
+    return {"id": d["id"], "evidential_basis": basis, "relation_type": d["relation"], "evidenced_in": evidenced_in(d),
+            "class_agrees": basis in CLASS_BASES[d["edge_class"]]}
 
 
 def md_table(md, heading):
@@ -568,8 +594,14 @@ def scenario_from_sources(md, cfg):
                 d["edge_class"] = EDGE_CLASS[rel.group(1)]
             if r["id"] in cfg.get("edge_class_review", {}):
                 d["edge_class_review"] = cfg["edge_class_review"][r["id"]]
-            if ends[0] in stand_ins:
+            if ends[0] in stand_ins and r["id"] in cfg.get("unconditional", {}):
+                d["unconditional_basis"] = cfg["unconditional"][r["id"]]
+            elif ends[0] in stand_ins:
                 d["conditional"] = "source is a stand-in: no text, so no evidencing words of its own"
+            elif r["id"] in cfg.get("conditional", {}):  # a condition B2 states in words (cfg records it)
+                d["conditional"] = cfg["conditional"][r["id"]]
+            if "Added in round 9" in r["pinpoint"]:  # not part of B2 as scored: B2 scores stay on the 19 edges
+                d["added_by"] = "B2 row marked \"Added in round 9\""
             cp = re.search(r"2027 counterpart of (\w+)", r["relation"])
             if cp:
                 d["counterpart_of"] = cp.group(1)
@@ -578,6 +610,11 @@ def scenario_from_sources(md, cfg):
         elif held:
             d["not_confirmed_because"] = held
         deps.append(d)
+    by_id = {d["id"]: d for d in deps}
+    for rid, src in cfg.get("evidence_as_row", {}).items():  # a row whose B2 evidence says "as in" another row
+        d = by_id[rid]
+        d.update(b2_evidence=d["evidence"], b2_pinpoint=d["pinpoint"], evidence=by_id[src]["evidence"],
+                 pinpoint=by_id[src]["pinpoint"], evidence_as_row=src)
     advs = []
     for r in md_table(md, "## B3. Advisories"):
         state = next(s for s in STATES if r["proposed state"].strip().startswith(s))
@@ -586,6 +623,9 @@ def scenario_from_sources(md, cfg):
                      "source_id": r["authority (source ID)"], "issue": r["issue (one sentence)"],
                      "state": state, "proposed_state": r["proposed state"], "justification": r["justification"],
                      **({"cdx_justification": just.group(1)} if just else {})})
+    for a in advs:  # states are assessed at the bill's date; an advisory may take effect later (cfg)
+        a["state_as_at"] = cfg["as_of"][:10]
+        a["effective_from"] = cfg.get("advisory_effective_from", {}).get(a["id"])
     for a in advs:  # an author decision recorded in cfg replaces a B3 state and justification; B3's state is kept
         o = cfg.get("advisory_overrides", {}).get(a["id"])
         if o:
@@ -629,7 +669,7 @@ def match_b2(cands, scn, window=50):
         return any(sn[:window] in g or g[:window] in sn for g in segs)
 
     captured = {c["id"] for c in scn["components"] if c.get("capture")}
-    edges_ = [d for d in scn["dependencies"] if d["confirmed"]]
+    edges_ = [d for d in scn["dependencies"] if d["confirmed"] and not d.get("added_by")]  # B2 rows only
     found, missed, used = [], [], set()
     for d in edges_:
         segs = quoted(d["evidence"])
@@ -651,6 +691,73 @@ def match_b2(cands, scn, window=50):
             "candidates_by_kind_used_total": by_kind, "found": found, "missed": missed,
             "candidates": len(cands), "candidates_used": len(used),
             "candidates_unused_excluding_section_ref": unused}
+
+
+# ------------------------------------------------------------- verifier (deterministic)
+
+def quoted_segments(evidence, min_len=15):
+    """The quoted words of an evidence cell: text between straight double quotes (pieces either side of a
+    nested quotation count separately), split at ellipses; pieces under min_len characters are dropped."""
+    pieces = evidence.split('"')[1::2]
+    return [p.strip() for q in pieces for p in re.split(r"\.\.\.|…", q) if len(p.strip()) >= min_len]
+
+
+def cited_numbers(pinpoint):
+    """Section, paragraph and footnote numbers cited in a pinpoint ("s 14(2)", "ss 3, 11, 12", "para 1.2",
+    "fn 3"), as their base numbers. Years and other bare numbers are ignored."""
+    out = []
+    for m in re.finditer(r"\b(?:ss?|para|paras|fn|section)\.? ((?:\d+(?:\.\d+)*)(?:\([^)]*\))*(?:\s*(?:,|and|–|-)\s*\d+(?:\.\d+)*(?:\([^)]*\))*)*)", pinpoint):
+        out += re.findall(r"(?<![\d(.])\d+(?:\.\d+)*", re.sub(r"\([^)]*\)", "", m.group(1)))
+    return list(dict.fromkeys(out))
+
+
+def _number_in(num, text):
+    """A cited number counts as present when a line of the capture starts with it (a heading or a
+    numbered provision), not followed by another digit."""
+    return re.search(rf"(?m)^[ \t]*{re.escape(num)}(?![\d])", text) is not None
+
+
+def verify_edges(scn, bom, base=HOME):
+    """For every confirmed dependency: (a) each quoted segment of its evidence occurs verbatim, whitespace
+    normalised only, in a hashed capture of one of the edge's two documents (the evidencing document first;
+    a 2027 counterpart row quotes both ends); (b) each capture so used has the text hash the bill records;
+    (c) every number cited in the pinpoint opens a line of one of those captures. Each check is pass, fail,
+    or not_checkable (no capture of either end, no quoted words, no number cited)."""
+    comps = {c["id"]: c for c in scn["components"]}
+    bill_hash = {c["bom-ref"]: (c.get("hashes") or [{}])[0].get("content") for c in bom["components"]}
+    rows = []
+    for d in scn["dependencies"]:
+        if not d.get("confirmed") or d.get("annotation"):
+            continue
+        doc = evidenced_in(d)
+        r = {"id": d["id"], "evidenced_in": doc}
+        texts = {i: json.loads((base / comps[i]["capture"]).read_text(encoding="utf-8"))["text"]
+                 for i in dict.fromkeys([doc, d["to"] if doc == d["from"] else d["from"]]) if comps[i].get("capture")}
+        if not texts:
+            r.update(a="not_checkable", b="not_checkable", c="not_checkable", note="no capture of either end")
+            rows.append(r)
+            continue
+        # U+2011 (non-breaking hyphen) is read as "-"; nothing else is loosened
+        flat = {i: " ".join(t.replace("\u2011", "-").split()) for i, t in texts.items()}
+        segs = quoted_segments(d["evidence"])
+        where = {s_: next((i for i in flat if " ".join(s_.replace("\u2011", "-").split()) in flat[i]), None) for s_ in segs}
+        missing = [s_ for s_, i in where.items() if i is None]
+        r["a"] = "not_checkable" if not segs else "fail" if missing else "pass"
+        r["found_in"] = sorted({i for i in where.values() if i})
+        if missing:
+            typo = {i: f.translate(str.maketrans("\u201c\u201d\u2018\u2019\u2010", "\"\"''-")) for i, f in flat.items()}
+            r["a_missing"] = [{"segment": s_, "found_after_normalising_quote_marks_and_other_hyphens":
+                               any(" ".join(s_.split()) in t for t in typo.values())} for s_ in missing]
+        used = r["found_in"] or [next(iter(texts))]
+        r["b"] = "pass" if all(text_hash(texts[i]) == bill_hash.get(i) for i in used) else "fail"
+        nums = cited_numbers(d.get("pinpoint") or "")
+        absent = [n for n in nums if not any(_number_in(n, t) for t in texts.values())]
+        r["c"] = "not_checkable" if not nums else "fail" if absent else "pass"
+        if absent:
+            r["c_absent"] = absent
+        rows.append(r)
+    counts = {k: {s_: sum(x[k] == s_ for x in rows) for s_ in ("pass", "fail", "not_checkable")} for k in "abc"}
+    return {"edges": len(rows), "counts": counts, "rows": rows}
 
 
 def check_structure(bom):
@@ -822,7 +929,41 @@ def render_markdown(bom):
                     f"{', '.join(deps) or '-'} | {'; '.join(notes) or '-'} | {'; '.join(adv.get(c['bom-ref'], [])) or '-'} |")
     n_dep, n_ann = len(edges(bom)), len(annotations(bom))
     return "\n".join(rows) + f"\n\n{n_dep} dependencies and {n_ann} annotation(s). \"conditional\": the source is " \
-        "a stand-in, so the edge has no evidencing words of its own.\n"
+        "a stand-in, so the edge has no evidencing words of its own, or B2 states a condition (lbom:dependency).\n"
+
+
+# ---------------------------------------------------------------------- tables
+
+def write_tables(bom):
+    import csv
+    tdir = HOME / "outputs" / "tables"
+    tdir.mkdir(parents=True, exist_ok=True)
+    with (tdir / "t1-components.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["id", "title", "layer", "kind", "issuer", "status", "version", "sha256_text_prefix",
+                    "depends_on (edge class; conditional = from the stand-in, or a condition stated in B2)", "annotation (not a dependency)"])
+        labels = dep_labels(bom)
+        for c in bom["components"]:
+            deps, notes = labels.get(c["bom-ref"], ([], []))
+            w.writerow([c["bom-ref"], c["name"], prop(c, "lbom:layer"), prop(c, "lbom:kind"), c.get("publisher", ""),
+                        prop(c, "lbom:status"), c.get("version", ""),
+                        (c.get("hashes") or [{}])[0].get("content", "")[:12], "; ".join(deps), "; ".join(notes)])
+    with (tdir / "t2-advisories.csv").open("w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["id", "affects", "authority", "issue", "proposed_state", "state_as_at", "effective_from",
+                    "cyclonedx_state", "cyclonedx_justification", "justification"])
+        for v in bom.get("vulnerabilities", []):
+            # Three states only (review-v3 A8). A dated change of state is the effective_from column; any other
+            # qualifier after the state word moves into the issue text.
+            proposed = prop(v, "lbom:proposed_state")
+            state = next(st for st in STATES if proposed.startswith(st))
+            rest = proposed[len(state):].strip()
+            eff = prop(v, "lbom:effective_from") or ""
+            issue = v["description"] + (f" [State qualifier: {state} {rest}]" if rest and not eff else "")
+            w.writerow([v["id"], "; ".join(a["ref"] for a in v["affects"]), v["source"]["name"], issue,
+                        state, prop(v, "lbom:state_as_at") or "", eff, v["analysis"]["state"],
+                        v["analysis"].get("justification", ""), v["analysis"]["detail"]])
+    return tdir
 
 
 # ------------------------------------------------------------------------- CLI
@@ -836,6 +977,56 @@ def _write(p, s):
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(s, encoding="utf-8")
     return p
+
+
+def rebuild_all():
+    """One command, from the stored captures (data/captures; in the release, refetch them first) and the
+    cached model outputs: scenario (from sources.md where present, else the stored data/scenario.json),
+    both bills with renders, the diff, discovery and its match to B2, the deterministic verifier, the
+    adversarial verifier and the pilot scores (cache only, no model is queried), T1 and T2, then both
+    bills validated against the CycloneDX 1.6 schema. Returns 1 if either bill fails validation."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))  # explicit: this folder only (-I and -P leave it off)
+    import gptoss, pilot
+    cfg = _load("data/scenario_config.json")
+    caps = [HOME / p for p in cfg["captures"].values()]
+    missing = [str(p.relative_to(HOME)) for p in caps if not p.exists()]
+    if missing:
+        print("captures missing (run refetch first):", ", ".join(missing))
+        return 1
+    if (HOME / "sources.md").exists():
+        scn = scenario_from_sources((HOME / "sources.md").read_text(encoding="utf-8"), cfg)
+        _write("data/scenario.json", json.dumps(scn, indent=1, ensure_ascii=False))
+        _write("data/scenario_2027-01-01.json", json.dumps(counterpart_bill(scn, cfg["bill_2027"]), indent=1, ensure_ascii=False))
+    bills = {"": _load("data/scenario.json"), "_2027-01-01": _load("data/scenario_2027-01-01.json")}
+    boms = {}
+    for sfx, scn in bills.items():
+        boms[sfx] = bom = build(scn)
+        _write(f"outputs/scenario{sfx}.cdx.json", json.dumps(bom, indent=2, ensure_ascii=False))
+        _write(f"outputs/lbom-graph{sfx}.mmd", render_mermaid(bom))
+        _write(f"outputs/lbom-summary{sfx}.md", render_markdown(bom))
+    _write("outputs/scenario_diff.json", json.dumps(diff(boms[""], boms["_2027-01-01"]), indent=1))
+    cands = [c for p in caps for c in discover(json.loads(p.read_text(encoding="utf-8")))]
+    _write("data/candidates_scenario.json", json.dumps(cands, indent=1, ensure_ascii=False))
+    _write("data/discovery_vs_b2.json", json.dumps(match_b2(cands, bills[""]), indent=1, ensure_ascii=False))
+    gen = {}
+    for year, cid in (("2026", "perplexity_general_terms_2026_01_23"), ("2027", "perplexity_general_terms_2027_01_01")):
+        gen[year] = discover(_load(cfg["captures"][cid]))
+        _write(f"data/candidates_general_{year}.json", json.dumps(gen[year], indent=1, ensure_ascii=False))
+    _write("outputs/discovery_general_2026_vs_2027.json",
+           json.dumps(candidate_diff(gen["2026"], gen["2027"]), indent=1, ensure_ascii=False))
+    ver = {sfx or "_2026-12-10": verify_edges(bills[sfx], boms[sfx]) for sfx in bills}
+    _write("outputs/verify/verifier.json", json.dumps(ver, indent=1, ensure_ascii=False))
+    gptoss.main(["gptoss"])          # cache only: writes the gpt-oss sheets and outputs/verify/adversary.json
+    pilot.main(["pilot"])            # cache only: writes outputs/pilot/results.json and results.md
+    write_tables(boms[""])
+    status = 0
+    for sfx, bom in boms.items():
+        errs, how = validate(bom)
+        print(f"outputs/scenario{sfx}.cdx.json: {how}: {'OK' if not errs else errs}")
+        status |= bool(errs) or not how.startswith("schema")
+    for k, v in ver.items():
+        print(f"verifier {k}: {v['edges']} edges; " + "; ".join(f"({c}) {n}" for c, n in v["counts"].items()))
+    return int(status)
 
 
 def main(argv=None):
@@ -858,8 +1049,11 @@ def main(argv=None):
     a = sub.add_parser("candiff"); a.add_argument("old"); a.add_argument("new"); a.add_argument("--out", required=True)
     a = sub.add_parser("match"); a.add_argument("candidates"); a.add_argument("scenario")
     a.add_argument("--out", required=True)
+    sub.add_parser("rebuild-all", help="from the stored captures: both bills, all scores and tables, then schema validation")
     args = ap.parse_args(argv)
 
+    if args.cmd == "rebuild-all":
+        return rebuild_all()
     if args.cmd == "capture":
         cap, out = capture(args.id, args.url, args.wayback, args.from_file)
         print(json.dumps({k: cap[k] for k in ("id", "source_url", "retrieved_at", "raw_sha256", "text_sha256",

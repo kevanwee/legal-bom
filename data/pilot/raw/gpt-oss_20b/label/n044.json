@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "label",
+ "key": "n044",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "0494fcb7227e5698d52d93190904465e7181ffd6856a17e42e28c78a2bb213c0",
+ "response": "{\"dependency\":\"Y\",\"target\":\"california_law\",\"type\":\"implied_by_law\"}",
+ "thinking_chars": 310,
+ "done_reason": "stop",
+ "error": null
+}

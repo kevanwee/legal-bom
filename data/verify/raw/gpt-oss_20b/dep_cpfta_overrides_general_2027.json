@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_cpfta_overrides_general_2027",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "8730b17dfbdae955485201349f3288641e7c295caf0e92aa1f499186b9dfb9da",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The CPFTA does not unconditionally override a contract; it only applies where the contract’s terms are inconsistent with the Act. The evidence cites a general principle, but the pinpoint s 35(1) merely states that the Act prevails over inconsistent provisions, not that it overrides all terms of the service agreement. Thus the entry is incomplete and potentially incorrect.\"}",
+ "thinking_chars": 618,
+ "done_reason": "stop",
+ "error": null
+}

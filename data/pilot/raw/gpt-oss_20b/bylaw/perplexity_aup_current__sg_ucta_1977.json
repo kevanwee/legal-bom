@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_aup_current__sg_ucta_1977",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "a45fc25948cf3c0a778b9386e767531c81ae1a5937d232c434a0a64102508e8b",
+ "response": "{\"applies\":\"N\",\"reason\":\"The Perplexity Acceptable Use Policy is a terms‑of‑service agreement for using a browser, not a contract for sale of goods, so UCTA 1977 does not apply by force of law.\"}",
+ "thinking_chars": 331,
+ "done_reason": "stop",
+ "error": null
+}

@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_comet_tos__sg_soga_1979",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "88ae1fca4d9c5bf208b427dbf96e73abb2cc0152f84f9f702742132f92a0b67f",
+ "response": "{\"applies\":\"N\",\"reason\":\"The Sale of Goods Act 1979 applies to contracts for the sale of goods, which in this case is the contract between the consumer and the independent merchant, not to the browser’s terms of service.\"}",
+ "thinking_chars": 592,
+ "done_reason": "stop",
+ "error": null
+}

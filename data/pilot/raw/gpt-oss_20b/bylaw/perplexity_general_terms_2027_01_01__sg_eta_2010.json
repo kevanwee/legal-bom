@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_general_terms_2027_01_01__sg_eta_2010",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "80b2e8b0833d63f6914d08ea62b1bf076cc00be938e603a1b22e483386b75fb8",
+ "response": "{\"applies\":\"Y\",\"reason\":\"The contract is formed electronically via Perplexity’s browser, so the Electronic Transactions Act 2010 applies to the contract as a whole.\"}",
+ "thinking_chars": 407,
+ "done_reason": "stop",
+ "error": null
+}

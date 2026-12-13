@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_general2027_incorporates_jams",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "6ff9387fc1f70737a141826598db97f5434e3b844f6ca464a7270a7025122e76",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The wording \\\"incorporated by reference\\\" in §9.4 merely makes the JAMS Rules applicable to any arbitration arising under the Terms; it does not make the Rules a governing source of the Terms themselves.  Thus the correct relation is subject_to (or implied_by_law if applicable), not incorporates, and the entry is materially incomplete.\"}",
+ "thinking_chars": 1283,
+ "done_reason": "stop",
+ "error": null
+}

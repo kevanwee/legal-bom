@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "label",
+ "key": "n089",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "0c3da7e5e7150c007d3ca6566230e661fac8d290d8debb5b11e06ecd6220056d",
+ "response": "{\"dependency\":\"Y\",\"target\":\"jams_rules\",\"type\":\"subject_to\"}",
+ "thinking_chars": 294,
+ "done_reason": "stop",
+ "error": null
+}

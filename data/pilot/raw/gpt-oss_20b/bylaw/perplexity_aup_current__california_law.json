@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_aup_current__california_law",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "aaae30d23d32fb805abf5242b74c86d2be31b773602a167c15f091b2c4bf3379",
+ "response": "{\"applies\":\"Y\",\"reason\":\"Perplexity’s Acceptable Use Policy is governed by California law, so California law applies to the contract by force of law.\"}",
+ "thinking_chars": 381,
+ "done_reason": "stop",
+ "error": null
+}

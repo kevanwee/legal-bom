@@ -155,6 +155,8 @@ class Render(unittest.TestCase):
         self.assertEqual(sum(l.startswith("|") for l in lbom.render_markdown(bom).splitlines()), 2 + 4)
 
 
+# --------------------------------------------------------------------------- Phase 2
+
 SOURCES_FIXTURE = """# Part B
 ## B1. Components
 | id | title | kind | issuer | official URL | version / effective date | status | why in the stack |
@@ -330,23 +332,55 @@ class RealScenario(unittest.TestCase):
 
     @unittest.skipUnless(REAL_BOM.exists(), "outputs/scenario.cdx.json not built yet")
     def test_annotation_and_conditional(self):
-        """19 dependencies plus 1 annotation in both bills; the annotation is outside dependsOn; every edge
-        from the stand-in, and only those, is conditional; both show in the summary."""
+        """22 dependencies (19 B2, 3 marked "Added in round 9") plus 1 annotation in both bills; the annotation is
+        outside dependsOn; conditional: every edge from the stand-in except the one cfg makes unconditional
+        (CPFTA s 3), plus the General Terms CPFTA edges B2 states a condition for; the summary shows them."""
         import json
         home = REAL_BOM.parent.parent
         for path in (REAL_BOM, home / "outputs" / "scenario_2027-01-01.cdx.json"):
             bom = json.loads(path.read_text(encoding="utf-8"))
             ann = lbom.annotations(bom)
             self.assertEqual((len(lbom.edges(bom)), ann),
-                             (19, [("shopify_terms_of_service", "merchant_terms_of_sale_standin", "subject_to")]))
+                             (22, [("shopify_terms_of_service", "merchant_terms_of_sale_standin", "subject_to")]))
             deps = {d["ref"]: d["dependsOn"] for d in bom["dependencies"]}
             self.assertEqual(deps["shopify_terms_of_service"], [])
             stand = {c["bom-ref"] for c in bom["components"] if lbom.prop(c, "lbom:status") == "stand_in"}
-            self.assertEqual(set(lbom.conditional_edges(bom)), {e for e in lbom.edges(bom) if e[0] in stand})
-            self.assertEqual(len(lbom.conditional_edges(bom)), 3)
+            uncond = {("merchant_terms_of_sale_standin", "sg_cpfta_2003", "implied_by_law")}
+            gt_cpfta = {e for e in lbom.edges(bom) if "sg_cpfta_2003" in e[:2] and "perplexity_general_terms" in e[0] + e[1]}
+            self.assertEqual(len(gt_cpfta), 2)
+            self.assertEqual(set(lbom.conditional_edges(bom)), ({e for e in lbom.edges(bom) if e[0] in stand} - uncond) | gt_cpfta)
+            self.assertEqual(len(lbom.conditional_edges(bom)), 4)
             md = lbom.render_markdown(bom)
-            self.assertIn("19 dependencies and 1 annotation(s)", md)
-            self.assertEqual(md.count("conditional)"), 3)
+            self.assertIn("22 dependencies and 1 annotation(s)", md)
+            self.assertEqual(md.count("conditional)"), 4)
+
+    @unittest.skipUnless(REAL_BOM.exists(), "outputs/scenario.cdx.json not built yet")
+    def test_t2_three_states(self):
+        import csv
+        lbom.write_tables(json_load(REAL_BOM))
+        with (REAL_BOM.parent / "tables" / "t2-advisories.csv").open(encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        self.assertEqual({r["proposed_state"] for r in rows}, {"affected", "not_affected", "under_investigation"})
+        r = next(r for r in rows if r["id"] == "adv_agentic_exclusions_2027")
+        self.assertEqual((r["proposed_state"], r["state_as_at"], r["effective_from"]), ("not_affected", "2026-12-10", "2027-01-01"))
+        self.assertNotIn("becomes affected", r["issue"])
+        self.assertEqual({x["effective_from"] for x in rows if x["id"] != r["id"]}, {""})
+
+    @unittest.skipUnless(REAL_BOM.exists(), "outputs/scenario.cdx.json not built yet")
+    def test_basis_attribute(self):
+        """Round 9: every dependency carries lbom:basis; exactly the Comet privacy override and the MAS-to-ABS
+        reference disagree with their class, in both bills; class counts are unchanged in kind."""
+        import json
+        home = REAL_BOM.parent.parent
+        for path, privacy in ((REAL_BOM, "dep_comet_overrides_general_privacy"),
+                              (home / "outputs" / "scenario_2027-01-01.cdx.json", "dep_comet_overrides_general_privacy_2027")):
+            bom = json.loads(path.read_text(encoding="utf-8"))
+            recs = [json.loads(p["value"]) for c in bom["components"] for p in c["properties"] if p["name"] == "lbom:basis"]
+            self.assertEqual(len(recs), len(lbom.edges(bom)))
+            self.assertEqual({r["id"] for r in recs if not r["class_agrees"]}, {privacy, "dep_payment_abs_code"})
+            self.assertTrue({r["evidential_basis"] for r in recs} <= {"contract", "legislation", "regulatory", "other"})
+
+
 
 class Pilot(unittest.TestCase):
     def test_fabricated_quote_check(self):
@@ -396,6 +430,112 @@ class Pilot(unittest.TestCase):
             {"id": "d2", "from": "a", "to": "law", "relation": "implied_by_law", "evidence": '"x"', "confirmed": True}]}
         a = pilot.agreement(h, b2)
         self.assertEqual((a["express"]["b2_edges_also_in_h"], a["express"]["kappa_on_type"], a["by_law"]["both"]), (1, 1.0, 1))
+
+class Round9(unittest.TestCase):
+    def test_basis_record(self):
+        kinds = {"t": "contract_terms", "law": "statute", "g": "regulatory_guidance", "c": "industry_code"}
+        r = lbom.basis_record({"id": "x", "from": "t", "to": "law", "relation": "implied_by_law", "edge_class": "by_law"}, kinds)
+        self.assertEqual((r["evidential_basis"], r["evidenced_in"], r["class_agrees"]), ("legislation", "law", True))
+        r = lbom.basis_record({"id": "y", "from": "g", "to": "c", "relation": "subject_to", "edge_class": "express"}, kinds)
+        self.assertEqual((r["evidential_basis"], r["class_agrees"]), ("regulatory", False))
+        r = lbom.basis_record({"id": "z", "from": "t", "to": "law", "relation": "overrides", "edge_class": "by_law"}, kinds)
+        self.assertEqual((r["evidential_basis"], r["class_agrees"]), ("contract", False))
+
+    def test_quoted_segments_and_numbers(self):
+        self.assertEqual(lbom.quoted_segments('s 14(2): "The Terms of Service (the "General Terms"), are incorporated here." (same)'),
+                         ["The Terms of Service (the", "), are incorporated here."])
+        self.assertEqual(lbom.quoted_segments('"first part of it ... second part of it"'), ["first part of it", "second part of it"])
+        self.assertEqual(lbom.cited_numbers("Sale of Goods Act 1979 s 14(2), (3)"), ["14"])
+        self.assertEqual(lbom.cited_numbers("UCTA ss 3, 11, 12 (conditional on s 27)"), ["3", "11", "12", "27"])
+        self.assertEqual(lbom.cited_numbers("MAS EUPG para 1.2 fn 3; para 5.1"), ["1.2", "3", "5.1"])
+        self.assertEqual(lbom.cited_numbers("Comet ToS, opening paragraph"), [])
+
+    def test_verify_edges(self):
+        import json, tempfile
+        text = "Part 1\n14 Implied terms\nThe goods shall be of satisfactory quality, always.\n"
+        with tempfile.TemporaryDirectory() as d:
+            base = Path(d)
+            (base / "law.json").write_text(json.dumps({"text": text}), encoding="utf-8")
+            scn = {"components": [{"id": "k", "title": "K", "kind": "contract_terms"},
+                                  {"id": "law", "title": "Act", "kind": "statute", "capture": "law.json"}],
+                   "dependencies": [
+                       {"id": "ok", "from": "k", "to": "law", "relation": "implied_by_law", "confirmed": True,
+                        "evidence": 's 14: "The goods  shall be of\nsatisfactory quality"', "pinpoint": "s 14"},
+                       {"id": "bad", "from": "k", "to": "law", "relation": "implied_by_law", "confirmed": True,
+                        "evidence": '"The goods shall be of good quality"', "pinpoint": "s 15"},
+                       {"id": "none", "from": "k", "to": "k", "relation": "subject_to", "confirmed": True,
+                        "evidence": '"no capture of this one"', "pinpoint": ""}]}
+            bom = {"components": [{"bom-ref": "law", "hashes": [{"content": lbom.text_hash(text)}]}, {"bom-ref": "k"}]}
+            v = lbom.verify_edges(scn, bom, base)
+            bom["components"][0]["hashes"][0]["content"] = "0" * 64
+            v2 = lbom.verify_edges(scn, bom, base)
+        rows = {r["id"]: r for r in v["rows"]}
+        self.assertEqual((rows["ok"]["a"], rows["ok"]["b"], rows["ok"]["c"]), ("pass", "pass", "pass"))
+        self.assertEqual((rows["bad"]["a"], rows["bad"]["c"], rows["bad"]["c_absent"]), ("fail", "fail", ["15"]))
+        self.assertEqual(rows["none"]["a"], "not_checkable")
+        self.assertEqual(v["counts"]["a"], {"pass": 1, "fail": 1, "not_checkable": 1})
+        self.assertEqual(v2["counts"]["b"]["fail"], 2)
+
+    def test_round9_rows_conditions_and_effective_from(self):
+        rows = ('| d9 | m → a | overrides | "fixture words of the addition" | s 9. **Added in round 9.** |\n'
+                '| d8 | m → b | overrides | "fixture words of the addition" | s 9. **Added in round 9.** |\n'
+                '| d7 | a → b | subject_to | "fixture words on a stated condition" | s 7 |\n')
+        d5 = "| d5 | b → m | incorporates | no quoted words here | s 3 |\n"
+        md = SOURCES_FIXTURE.replace(d5, d5 + rows)
+        cfg = dict(FIXTURE_CFG, unconditional={"d9": "fixture reason"}, conditional={"d7": "fixture condition"},
+                   advisory_effective_from={"FAKE-1": "2027-01-01"})
+        scn = lbom.scenario_from_sources(md, cfg)
+        deps = {d["id"]: d for d in scn["dependencies"]}
+        self.assertEqual((deps["d9"]["confirmed"], deps["d9"]["edge_class"]), (True, "by_law"))
+        self.assertIn("Added in round 9", deps["d9"]["added_by"])
+        self.assertNotIn("added_by", deps["d7"])
+        self.assertNotIn("conditional", deps["d9"])
+        self.assertEqual(deps["d9"]["unconditional_basis"], "fixture reason")
+        self.assertIn("conditional", deps["d8"])           # a stand-in edge not listed stays conditional
+        self.assertEqual(deps["d7"]["conditional"], "fixture condition")
+        self.assertEqual(lbom.match_b2([], scn)["edges"], 3)  # d1, d2, d7: round-9 rows and held-back d3 left out
+        adv = {a["id"]: a for a in scn["advisories"]}
+        self.assertEqual((adv["FAKE-1"]["effective_from"], adv["FAKE-1"]["state_as_at"], adv["FAKE-2"]["effective_from"]),
+                         ("2027-01-01", "2026-12-10", None))
+
+    def test_score_without_fabricated_and_sheet_agreement(self):
+        import csv, os, pilot, tempfile
+        ref = {"components": [{"id": "a", "capture": "x"}], "dependencies": [
+            {"id": "e1", "from": "a", "to": "b", "relation": "incorporates", "confirmed": True,
+             "evidence": '"Policy B forms part of these Terms and applies to every purchase."'}]}
+        cands = [{"id": "c1", "source": "a", "kind": "incorporates", "fabricated": True,
+                  "snippet": "Policy B forms part of these Terms and applies to every purchase."}]
+        self.assertEqual(pilot.score(cands, ref)["matched"], 1)
+        s = pilot.score(cands, ref, drop_fabricated=True)
+        self.assertEqual((s["matched"], s["candidates"]), (0, 1))
+        with tempfile.TemporaryDirectory() as d:
+            def write(name, header, rows):
+                with open(os.path.join(d, name), "w", newline="", encoding="utf-8-sig") as f:
+                    csv.writer(f).writerows([header] + rows)
+                return os.path.join(d, name)
+            h = ["n", "document", "passage", "dependency_Y_N", "target", "type", "note"]
+            la = write("a.csv", h, [[1, "a", "p", "Y", "b", "incorporates", ""], [2, "a", "q", "N", "", "", ""],
+                                    [3, "a", "r", "Y", "b", "subject_to", ""], [4, "a", "s", "N", "", "", ""]])
+            lb = write("b.csv", h, [[1, "a", "p", "Y", "b", "incorporates", ""], [2, "a", "q", "Y", "other", "subject_to", ""],
+                                    [3, "a", "r", "Y", "b", "incorporates", ""], [4, "a", "s", "", "", "", ""]])
+            ba = write("ba.csv", ["contract", "law", "applies_Y_N", "note"], [["a", "l", "Y", ""], ["a", "m", "N", ""]])
+            bb = write("bb.csv", ["contract", "law", "applies_Y_N", "note"], [["a", "l", "Y", ""], ["a", "m", "Y", ""]])
+            g = pilot.sheet_agreement(la, ba, lb, bb)
+        self.assertEqual((g["dependency_Y_N"]["n"], g["dependency_Y_N"]["raw_agreement"]), (3, 0.667))  # row 4 uncoded in b
+        self.assertEqual((g["type_where_both_Y"]["n"], g["type_where_both_Y"]["raw_agreement"]), (2, 0.5))
+        self.assertEqual((g["by_law_Y_N"]["n"], g["by_law_Y_N"]["raw_agreement"], g["by_law_Y_N"]["kappa"]), (2, 0.5, 0.0))
+
+    def test_gptoss_parsing(self):
+        import gptoss
+        self.assertEqual(gptoss.parse_obj('thinking {"x": 1} answer {"dependency": "Y", "target": "b", "type": "incorporates"}'),
+                         {"dependency": "Y", "target": "b", "type": "incorporates"})
+        self.assertIsNone(gptoss.parse_obj("no json here"))
+        ids = {"a", "b"}
+        self.assertEqual(gptoss.label_row({"dependency": "y", "target": "zz", "type": "bogus"}, ids), ("Y", "other", ""))
+        self.assertEqual(gptoss.label_row({"dependency": "N", "target": "b"}, ids), ("N", "", ""))
+        self.assertEqual(gptoss.label_row(None, ids), ("", "", ""))
+        self.assertEqual(gptoss.fill("{a} and {b} {\"k\": 1}", a=1, b="x"), '1 and x {"k": 1}')
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

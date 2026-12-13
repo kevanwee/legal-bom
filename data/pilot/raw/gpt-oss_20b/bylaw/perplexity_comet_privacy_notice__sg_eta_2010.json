@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_comet_privacy_notice__sg_eta_2010",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "7819b673ff3da32e689a8062e8a4d174bc47911b232304803087777f94da646c",
+ "response": "{\"applies\":\"Y\",\"reason\":\"The Electronic Transactions Act 2010 applies to electronic contracts and electronic signatures in Singapore, and the privacy notice is an electronic contract between the consumer and Perplexity, so it is covered by the Act.\"}",
+ "thinking_chars": 638,
+ "done_reason": "stop",
+ "error": null
+}

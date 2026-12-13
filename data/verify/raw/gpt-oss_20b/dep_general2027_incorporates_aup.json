@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_general2027_incorporates_aup",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "2dfa8d0108c15052b6e9b7f2275c6e7d06b9be0534bc55b1bf05fa6b0cd5b225",
+ "response": "{\"dispute\":\"N\",\"argument\":\"The phrase \\\"The Perplexity Acceptable Use Policy forms part of these Terms\\\" clearly indicates that the AUP is incorporated into the General Terms, matching the direction and type of the entry; there is no evidence of a mis‑direction or missing condition.\"}",
+ "thinking_chars": 880,
+ "done_reason": "stop",
+ "error": null
+}

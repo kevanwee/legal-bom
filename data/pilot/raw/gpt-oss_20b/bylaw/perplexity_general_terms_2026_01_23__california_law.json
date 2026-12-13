@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_general_terms_2026_01_23__california_law",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "10bec447703c77812463ee5cddc070652dd6f938c6abbc726139d536d6770255",
+ "response": "{\"applies\":\"N\",\"reason\":\"California law does not apply by force of law to a contract governed by Perplexity’s own terms and involving a Singapore consumer and a non‑California merchant.\"}",
+ "thinking_chars": 292,
+ "done_reason": "stop",
+ "error": null
+}

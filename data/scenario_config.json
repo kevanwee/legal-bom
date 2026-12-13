@@ -36,7 +36,7 @@
   "shopify_storefront_agent_policy": "retrieved 10 Dec 2026",
   "sg_eta_2010": "2020 RevEd; consolidation in force from 1 Feb 2023",
   "sg_ucta_1977": "2020 RevEd; in operation 31 Dec 2021",
-  "sg_cpfta_2003": "2020 RevEd; s 4 as at 31 Dec 2021",
+  "sg_cpfta_2003": "2020 RevEd; s 4 as at 31 Dec 2021; s 35 as from 1 Nov 2022",
   "sg_soga_1979": "2020 RevEd; version of 1 Apr 2022",
   "mas_eupg": "with effect from 16 Dec 2024",
   "abs_credit_card_code": "unknown"
@@ -80,5 +80,20 @@
    "basis": "Author decision, 13 Dec 2026: the merchant is outside Singapore and ships to Singapore. Replaces the B3 state 'affected'.",
    "justification": "The merchant is outside Singapore and ships to Singapore (author decision, 13 Dec 2026). UCTA s 26(1): \"The limits imposed by this Act on the extent to which a person may exclude or restrict liability by reference to a contract term do not apply to liability arising under such a contract as is described in subsection (3).\" The sale may fall within s 26(3)(b) (parties' places of business or habitual residences in different States) and s 26(4)(a) (goods carried from one State to another), so s 26 may lift the s 6(2) bar. The governing law of the merchant contract is undetermined. No authority applying s 26 to a consumer buyer was found (S65)."
   }
+ },
+ "unconditional": {
+  "dep_merchant_cpfta": "CPFTA s 3 (S70): Part 2 applies where the supplier or consumer is resident in Singapore, or the offer or acceptance is made in or sent from Singapore, so this edge does not depend on the governing law of the merchant contract (round 9, coordinator, 13 Dec 2026)."
+ },
+ "advisory_effective_from": {
+  "adv_agentic_exclusions_2027": "2027-01-01"
+ },
+ "evidence_as_row": {
+  "dep_ucta_overrides_california_choice_2027": "dep_ucta_overrides_california_choice"
+ },
+ "conditional": {
+  "dep_general2026_cpfta": "B2 (round 9): depends on Perplexity being a \"supplier\" in a \"consumer transaction\" for a free service; see adv_cpfta_unconscionable_terms.",
+  "dep_general2027_cpfta": "B2 (round 9): depends on Perplexity being a \"supplier\" in a \"consumer transaction\" for a free service; see adv_cpfta_unconscionable_terms.",
+  "dep_cpfta_overrides_general": "B2 (round 9): depends on Perplexity being a \"supplier\" in a \"consumer transaction\" for a free service; see adv_cpfta_unconscionable_terms.",
+  "dep_cpfta_overrides_general_2027": "B2 (round 9): depends on Perplexity being a \"supplier\" in a \"consumer transaction\" for a free service; see adv_cpfta_unconscionable_terms."
  }
 }

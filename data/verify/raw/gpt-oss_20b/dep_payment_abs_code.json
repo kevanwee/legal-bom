@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_payment_abs_code",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "75f88179fd6354795399c3425f956e11392626291c165a31bf3d61e2d771dcf3",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The MAS E‑Payments User Protection Guidelines are a regulatory guideline, not a statutory instrument, and the wording in fn 3 merely references the ABS Code of Practice for Banks – Credit Cards as a source of guidance for Singapore‑issued cards; it does not establish that the MAS guidelines are subject to the ABS Code. Therefore the relation type should be ‘incorporates’ or ‘references’, not ‘subject_to’.\"}",
+ "thinking_chars": 525,
+ "done_reason": "stop",
+ "error": null
+}

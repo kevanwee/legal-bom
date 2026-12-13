@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_comet_general_disclaimers",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "2fd9a0912df45c6c2e0a47bfea1b25e6f182c4f935c8a1fae48c1c181e9f68e3",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The cited clause only states that the *disclaimers and liability limitations* in the General Terms apply to Comet, not that the entire General Terms are incorporated; thus the relation should be limited to those specific provisions rather than a blanket \\\"incorporates\\\" of the whole document.\"}",
+ "thinking_chars": 908,
+ "done_reason": "stop",
+ "error": null
+}

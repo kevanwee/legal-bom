@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_general2026_cpfta",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "280eb95a5d51977a4e9eea9da8803a546bbb2fb9779c23048037fc3ba0817d47",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The cited paragraph merely defines what is \\\"unconscionable\\\"; it does not impose a statutory prohibition on the specific terms of the Perplexity Terms of Service. Therefore the CPFTA does not *imply* a law‑based restriction on those terms, but rather *governs* or *subject‑to* them, making the implied_by_law relation incorrect.\"}",
+ "thinking_chars": 668,
+ "done_reason": "stop",
+ "error": null
+}

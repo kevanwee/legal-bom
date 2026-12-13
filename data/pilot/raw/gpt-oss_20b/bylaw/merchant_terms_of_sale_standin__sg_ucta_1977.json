@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "merchant_terms_of_sale_standin__sg_ucta_1977",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "78468fef40498eab037852c47b4852a7c7c711fdf224e30aae688d40be12d54f",
+ "response": "{\"applies\":\"N\",\"reason\":\"The Unfair Contract Terms Act 1977 is UK legislation and does not apply to a contract governed by Singapore law, such as the merchant’s terms of sale on a Shopify store accessed from Singapore.\"}",
+ "thinking_chars": 135,
+ "done_reason": "stop",
+ "error": null
+}

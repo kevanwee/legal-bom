@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_general2027_cpfta",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "106ebc7f9edc672927696f10a852af2820e6b50c0fa429a8ffbe4c24d8292107",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The cited paragraph merely defines what constitutes an unconscionable term; it does not state that the CPFTA applies to the Perplexity Terms of Service. Implied_by_law requires that the law directly governs the document, which is not established by a definition of harsh terms. Therefore the relation is unsupported and should be disputed.\"}",
+ "thinking_chars": 539,
+ "done_reason": "stop",
+ "error": null
+}

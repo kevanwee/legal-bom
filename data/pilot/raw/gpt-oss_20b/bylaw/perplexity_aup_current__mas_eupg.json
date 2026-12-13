@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_aup_current__mas_eupg",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "9c41cfe7c530b990d316fb392d86528d570dfa1bb242a2d3e12255a3c93b0be2",
+ "response": "{\"applies\":\"Y\",\"reason\":\"MAS E‑Payments User Protection Guidelines apply to e‑payment service providers, and Perplexity’s browser facilitates card payments, so the guidelines apply to the Perplexity AUP by force of law.\"}",
+ "thinking_chars": 579,
+ "done_reason": "stop",
+ "error": null
+}

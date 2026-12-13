@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "label",
+ "key": "n057",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "aea43593c24987d796f4c71113e735dfedcca6cddfb12a2528ab0ef27ec536b9",
+ "response": "{\"dependency\":\"Y\",\"target\":\"perplexity_refunds_policy\",\"type\":\"incorporates\"}",
+ "thinking_chars": 241,
+ "done_reason": "stop",
+ "error": null
+}

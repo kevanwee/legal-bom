@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "label",
+ "key": "n005",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "1017cf9d40e979490c4a5d82c26cebf4d911d2025c3507e03fbac1ee440c572f",
+ "response": "{\"dependency\":\"Y\",\"target\":\"perplexity_general_terms_2026_01_23\",\"type\":\"incorporates\"}",
+ "thinking_chars": 239,
+ "done_reason": "stop",
+ "error": null
+}

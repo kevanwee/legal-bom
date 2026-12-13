@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_ucta_overrides_california_choice_2027",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "a81b0b742dd7f57044180d10cbfde521235333dcfc1232f6908e13b204b38a1e",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The UCTA is a UK statute that applies only to contracts governed by UK law or involving UK parties; it cannot override a choice‑of‑law clause that expressly makes the contract governed by California law. The clause in 2027 General Terms is a valid choice‑of‑law provision, and UCTA s 27(2)(b) does not have the power to override it. Thus the entry incorrectly records an overrides relation.\"}",
+ "thinking_chars": 412,
+ "done_reason": "stop",
+ "error": null
+}

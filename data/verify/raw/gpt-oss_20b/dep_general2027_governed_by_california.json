@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_general2027_governed_by_california",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "e8c745eb4190635acba470cd55be10fc26141c929226364fe08cd1e24d2de301",
+ "response": "{\"dispute\":\"N\",\"argument\":\"The clause explicitly states that the Terms are governed by California law, which is a direct statement of governing law; thus the governed_by relation is accurate and complete.\"}",
+ "thinking_chars": 288,
+ "done_reason": "stop",
+ "error": null
+}

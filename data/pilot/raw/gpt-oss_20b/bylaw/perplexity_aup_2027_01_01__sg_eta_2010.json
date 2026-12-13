@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_aup_2027_01_01__sg_eta_2010",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "84b00321030d45a033793fd90735d9475dbf1e1a9c6e3892cdab3e6206da267a",
+ "response": "{\"applies\":\"Y\",\"reason\":\"The Electronic Transactions Act 2010 applies to contracts formed electronically in Singapore, and the Perplexity Acceptable Use Policy is a contract entered into electronically, so the law applies by force of law.\"}",
+ "thinking_chars": 496,
+ "done_reason": "stop",
+ "error": null
+}

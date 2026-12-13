@@ -137,8 +137,10 @@ def candidates(model, cfg):
 # ------------------------------------------------------------------ reference sets
 
 def b2_reference(scn):
-    """B2 as preregistered: the 19 confirmed dependencies, annotation excluded."""
-    return dict(scn, dependencies=[d for d in scn["dependencies"] if d["confirmed"] and not d.get("annotation")])
+    """B2 as preregistered: the 19 confirmed dependencies, annotation excluded. Rows marked "Added in round 9" in
+    B2 ("added_by") came after the pilot and are left out, so the 19 stay the 19."""
+    return dict(scn, dependencies=[d for d in scn["dependencies"]
+                                   if d["confirmed"] and not d.get("annotation") and not d.get("added_by")])
 
 
 def load_h(label_csv, by_law_csv, scn):
@@ -173,8 +175,11 @@ def score_h(cands, h, scn):
             "by_law": score_by_law(cands, h["by_law"], scn)}
 
 
-def score(cands, ref):
-    m = lbom.match_b2(cands, ref)
+def score(cands, ref, drop_fabricated=False):
+    """Matches under the 50-character rule. With drop_fabricated, candidates whose quote is not verbatim
+    cannot match (they still count in the precision denominator: the method proposed them)."""
+    m = lbom.match_b2([c for c in cands if not (drop_fabricated and c.get("fabricated"))], ref)
+    m["candidates"] = len(cands)
     fab = {c["id"] for c in cands if c.get("fabricated")}
     return {"found_only_via_fabricated_quotes": sorted(x["id"] for x in m["found"] if set(x["candidates"]) <= fab),
             "matched_candidates_fabricated": len({i for x in m["found"] for i in x["candidates"]} & fab),
@@ -196,6 +201,36 @@ def kappa(pairs):
     return round((po - pe) / (1 - pe), 3) if pe < 1 else 1.0
 
 
+def raw(pairs):
+    return round(sum(a == b for a, b in pairs) / len(pairs), 3) if pairs else None
+
+
+def read_sheet(path, cols):
+    with Path(path).open(encoding="utf-8-sig") as f:
+        return [{k: r[k].strip() for k in cols} for r in csv.DictReader(f)]
+
+
+def sheet_agreement(a_label, a_bylaw, b_label, b_bylaw):
+    """Two coders on the same sheets: raw agreement and Cohen's kappa, each with its n. Dependency and
+    by-law Y/N over rows both coded; target and type over rows both marked Y."""
+    la = read_sheet(a_label, ("n", "dependency_Y_N", "target", "type"))
+    lb = {r["n"]: r for r in read_sheet(b_label, ("n", "dependency_Y_N", "target", "type"))}
+    both = [(r, lb[r["n"]]) for r in la if r["dependency_Y_N"] and lb[r["n"]]["dependency_Y_N"]]
+    yy = [(x, y) for x, y in both if x["dependency_Y_N"].upper() == "Y" == y["dependency_Y_N"].upper()]
+    ba = {(r["contract"], r["law"]): r["applies_Y_N"].upper() for r in read_sheet(a_bylaw, ("contract", "law", "applies_Y_N"))}
+    bb = {(r["contract"], r["law"]): r["applies_Y_N"].upper() for r in read_sheet(b_bylaw, ("contract", "law", "applies_Y_N"))}
+    out = {}
+    for name, pairs in (("dependency_Y_N", [(x["dependency_Y_N"].upper(), y["dependency_Y_N"].upper()) for x, y in both]),
+                        ("target_where_both_Y", [(x["target"], y["target"]) for x, y in yy]),
+                        ("type_where_both_Y", [(x["type"], y["type"]) for x, y in yy]),
+                        ("by_law_Y_N", [(ba[k], bb[k]) for k in ba if ba[k] and bb.get(k)])):
+        out[name] = {"n": len(pairs), "raw_agreement": raw(pairs), "kappa": kappa(pairs)}
+    out["Y_counts"] = {"dependency": [sum(x["dependency_Y_N"].upper() == "Y" for x, _ in both),
+                                      sum(y["dependency_Y_N"].upper() == "Y" for _, y in both)],
+                       "by_law": [sum(v == "Y" for v in ba.values()), sum(v == "Y" for v in bb.values())]}
+    return out
+
+
 def agreement(h, b2):
     """H against B2. Express: dependency-level overlap under the same match rule, and kappa on type
     where both have the edge (each B2 edge paired with its first matching H row). By law: overlap of
@@ -208,11 +243,26 @@ def agreement(h, b2):
     pairs = [(rel_h[x["candidates"][0]], rel_b2[x["id"]]) for x in m["found"]]
     b2_law = {(d["from"], d["to"]) for d in b2["dependencies"] if d["relation"] == "implied_by_law"}
     return {"express": {"b2_size": len(b2x["dependencies"]), "h_size": len(hx), "b2_edges_also_in_h": len(m["found"]),
-                        "h_rows_matching_b2": m["candidates_used"], "kappa_on_type": kappa(pairs), "pairs": len(pairs)},
+                        "h_rows_matching_b2": m["candidates_used"], "kappa_on_type": kappa(pairs),
+                        "raw_agreement_on_type": raw(pairs), "pairs": len(pairs)},
             "by_law": {"b2_size": len(b2_law), "h_size": len(h["by_law"]), "both": len(b2_law & set(h["by_law"]))}}
 
 
 # ------------------------------------------------------------------ main
+
+# Reference sets besides B2 (round 9): the Claude-drafted sheets, kept as drafted, and gpt-oss:20b's labels
+# of the same passages and pairs (code/gptoss.py). The author's verification of the answer key was removed.
+REFSETS = {"claude": ("label_sheet_claude.csv", "by_law_sheet_claude.csv"),
+           "gptoss": ("label_sheet_gptoss.csv", "by_law_sheet_gptoss.csv")}
+
+
+def score_all(cands, b2, sets, scn):
+    out = {"b2": score(cands, b2), "b2_no_fabricated": score(cands, b2, True)}
+    for k, h in sets.items():
+        out[k] = score_h(cands, h, scn)
+        out[k + "_no_fabricated"] = score(cands, h["express"], True) if h["express"]["dependencies"] else None
+    return out
+
 
 def main(argv):
     cfg = json.loads((HOME / "data" / "scenario_config.json").read_text(encoding="utf-8"))
@@ -223,13 +273,16 @@ def main(argv):
             if info[m]:
                 run(m, cfg, scn)
     b2 = b2_reference(scn)
-    h = load_h(PILOT / "label_sheet.csv", PILOT / "by_law_sheet.csv", scn)
-    if h is None:
-        print("H pending")
+    sets = {}
+    for k, (lab, bl) in REFSETS.items():
+        if (PILOT / lab).exists():
+            h = load_h(PILOT / lab, PILOT / bl, scn)
+            if h:
+                sets[k] = h
     rows = []
     regex = json.loads((HOME / "data" / "candidates_scenario.json").read_text(encoding="utf-8"))
     rows.append({"method": "regex baseline", "digest": None, "fabricated": 0, "parse_errors": [],
-                 "b2": score(regex, b2), "h": score_h(regex, h, scn) if h else None})
+                 "scores": score_all(regex, b2, sets, scn)})
     for m in MODELS:
         if not info[m] or not (PILOT / "raw" / _safe(m)).exists():
             rows.append({"method": m, "dropped": "not available locally"})
@@ -238,18 +291,24 @@ def main(argv):
         rows.append({"method": m, "digest": info[m], "windows": len(list((PILOT / "raw" / _safe(m)).glob("*.json"))),
                      "fabricated": sum(c["fabricated"] for c in cands),
                      "think_blocks_stripped": think, "parse_errors": errors,
-                     "b2": score(cands, b2), "h": score_h(cands, h, scn) if h else None})
+                     "scores": score_all(cands, b2, sets, scn)})
         (OUT / "candidates").mkdir(parents=True, exist_ok=True)
         (OUT / "candidates" / f"{_safe(m)}.json").write_text(json.dumps(cands, ensure_ascii=False, indent=1), encoding="utf-8")
-    llm = [r for r in rows[1:] if "b2" in r]
-    sets = {"b2": [set(r["b2"]["found"]) for r in llm],
-            "h": [set(r["h"]["express"]["found"]) for r in llm if r.get("h") and r["h"]["express"]]}
-    overlap = {ref: {"union": sorted(set().union(*s)) if s else [], "intersection": sorted(set.intersection(*s)) if s else []}
-               for ref, s in sets.items()}
+    llm = [r for r in rows[1:] if "scores" in r]
+    overlap = {}
+    for ref in ["b2"] + list(sets):
+        s_ = [set((r["scores"][ref] if ref == "b2" else r["scores"][ref]["express"])["found"]) for r in llm]
+        overlap[ref] = {"union": sorted(set().union(*s_)) if s_ else [], "intersection": sorted(set.intersection(*s_)) if s_ else []}
     res = {"plan": "llm-pilot-plan.md", "window": WINDOW, "overlap": OVERLAP, "options": OPTIONS,
            "qwen3_thinking": "think=false sent; any <think> block stripped and counted", "models": info,
-           "rows": rows, "overlap_across_models": overlap, "h_status": "scored" if h else "H pending",
-           "agreement_h_b2": agreement(h, b2) if h else None}
+           "reference_sets": {"b2": "sources.md B2, compiled by the AI research assistant (19 confirmed dependencies)",
+                              "claude": "Claude-drafted label sheets (Amendment 3), kept as drafted; author verification removed",
+                              "gptoss": "gpt-oss:20b labels of the same 380 passages and 70 pairs (code/gptoss.py)"},
+           "rows": rows, "overlap_across_models": overlap,
+           "agreement_with_b2": {k: agreement(h, b2) for k, h in sets.items()},
+           "agreement_claude_vs_gptoss": sheet_agreement(PILOT / REFSETS["claude"][0], PILOT / REFSETS["claude"][1],
+                                                         PILOT / REFSETS["gptoss"][0], PILOT / REFSETS["gptoss"][1])
+           if {"claude", "gptoss"} <= set(sets) else None}
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "results.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "results.md").write_text(render(res), encoding="utf-8")
@@ -258,34 +317,46 @@ def main(argv):
 
 def render(res):
     def cell(s):
-        return f"{s['matched']}/{s['reference_size']} ({s['recall']:.1%}) | {s['matched_candidates']}/{s['candidates']} ({s['precision_lower_bound']:.1%})" if s else "H pending | H pending"
+        return (f"{s['matched']}/{s['reference_size']} ({s['recall']:.1%}) | {s['matched_candidates']}/{s['candidates']} "
+                f"({s['precision_lower_bound']:.1%})") if s else "- | -"
+    sets = [k for k in ("claude", "gptoss") if k in res["agreement_with_b2"]]
+    name = {"b2": "B2", "claude": "Claude-drafted set", "gptoss": "gpt-oss set"}
     lines = ["# Local-model discovery pilot: results", "",
-             f"Window {res['window']} characters, overlap {res['overlap']}; temperature 0, seed 42; prompt `code/pilot_prompt.txt`.", "",
-             "| Method | Candidates | Fabricated quotes | Recall vs B2 (19) | Precision lower bound vs B2 | Recall vs H (express) | Precision lower bound vs H (express) |",
-             "|---|---|---|---|---|---|---|"]
-    for r in res["rows"]:
-        if "dropped" in r:
-            lines.append(f"| {r['method']} | dropped: {r['dropped']} | | | | | |")
-            continue
-        lines.append(f"| {r['method']} | {r['b2']['candidates']} | {r['fabricated']} | {cell(r['b2'])} | "
-                     f"{cell(r['h']['express'] if r['h'] else None)} |")
-    lines += ["", "B2 edges matched only through fabricated quotes: " + "; ".join(
-        f"{r['method']}: {', '.join(r['b2']['found_only_via_fabricated_quotes']) or 'none'}" for r in res["rows"] if "b2" in r) + "."]
+             f"Window {res['window']} characters, overlap {res['overlap']}; temperature 0, seed 42; prompt `code/pilot_prompt.txt`.",
+             "Scores are agreement with agent-compiled reference sets, not recall against ground truth: B2 was compiled by "
+             "the AI research assistant, the Claude-drafted set by a blind Claude agent, the gpt-oss set by gpt-oss:20b.", ""]
+    for version, suffix in (("All matches", ""), ("Matches through fabricated quotes removed", "_no_fabricated")):
+        head = ["Method", "Candidates", "Fabricated quotes"]
+        for k in ["b2"] + sets:
+            head += [f"Agreement with {name[k]}", f"Precision lower bound, {name[k]}"]
+        lines += [f"## {version}", "", "| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
+        for r in res["rows"]:
+            if "dropped" in r:
+                lines.append(f"| {r['method']} | dropped: {r['dropped']} |" + " |" * (len(head) - 2))
+                continue
+            sc = r["scores"]
+            cells = [cell(sc["b2" + suffix])] + [cell(sc[k + suffix] if suffix else sc[k]["express"]) for k in sets]
+            lines.append(f"| {r['method']} | {sc['b2']['candidates']} | {r['fabricated']} | " + " | ".join(cells) + " |")
+        lines.append("")
+    lines += ["B2 edges matched only through fabricated quotes: " + "; ".join(
+        f"{r['method']}: {', '.join(r['scores']['b2']['found_only_via_fabricated_quotes']) or 'none'}" for r in res["rows"] if "scores" in r) + "."]
     lines += ["Parse errors (unparseable JSON, mostly output cut off at the 2,048-token limit): " + "; ".join(
-        f"{r['method']} {len(r['parse_errors'])}" for r in res["rows"] if "b2" in r and r["method"] != "regex baseline") + "."]
-    o = res["overlap_across_models"]
-    lines += ["", f"Across the models (B2): union {len(o['b2']['union'])}, intersection {len(o['b2']['intersection'])}.",
-              f"Union: {', '.join(o['b2']['union']) or '-'}", f"Intersection: {', '.join(o['b2']['intersection']) or '-'}",
-              "", f"H: {res['h_status']}."]
-    if res["h_status"] == "scored":
-        lines.append("H by-law edges found as (source, target) pairs (no text-based method is expected to find them): "
-                     + "; ".join(f"{r['method']} {r['h']['by_law']['found']}/{r['h']['by_law']['size']}"
-                                 for r in res["rows"] if r.get("h")) + ".")
-        a = res["agreement_h_b2"]
-        lines.append(f"Agreement, express: {a['express']['b2_edges_also_in_h']} of {a['express']['b2_size']} B2 edges also in H "
-                     f"({a['express']['h_size']} H edges); kappa on type {a['express']['kappa_on_type']} over "
-                     f"{a['express']['pairs']} pairs. By law: {a['by_law']['both']} pairs in both "
-                     f"(B2 {a['by_law']['b2_size']}, H {a['by_law']['h_size']}).")
+        f"{r['method']} {len(r['parse_errors'])}" for r in res["rows"] if "scores" in r and r["method"] != "regex baseline") + "."]
+    for ref, o in res["overlap_across_models"].items():
+        lines += ["", f"Across the models ({name[ref]}): union {len(o['union'])}, intersection {len(o['intersection'])}."]
+    for k in sets:
+        lines.append(f"{name[k]}, by-law edges found as (source, target) pairs: " + "; ".join(
+            f"{r['method']} {r['scores'][k]['by_law']['found']}/{r['scores'][k]['by_law']['size']}" for r in res["rows"] if "scores" in r) + ".")
+        a = res["agreement_with_b2"][k]["express"]
+        bl = res["agreement_with_b2"][k]["by_law"]
+        lines.append(f"B2 and the {name[k]}: {a['b2_edges_also_in_h']} of {a['b2_size']} B2 edges not implied by law also in the set "
+                     f"({a['h_size']} edges); on edge type, raw agreement {a['raw_agreement_on_type']} and kappa {a['kappa_on_type']} "
+                     f"(n = {a['pairs']}). By law: {bl['both']} pairs in both (B2 {bl['b2_size']}, set {bl['h_size']}).")
+    if res["agreement_claude_vs_gptoss"]:
+        g = res["agreement_claude_vs_gptoss"]
+        lines.append("Claude-drafted set and gpt-oss set: " + "; ".join(
+            f"{k}: raw {v['raw_agreement']}, kappa {v['kappa']} (n = {v['n']})" for k, v in g.items() if k != "Y_counts")
+            + f". Y counts (Claude, gpt-oss): dependency {g['Y_counts']['dependency']}, by law {g['Y_counts']['by_law']}.")
     lines += ["", "Models: " + "; ".join(f"{m} {d or 'not available'}" for m, d in res["models"].items())]
     return "\n".join(lines) + "\n"
 

@@ -4016,7 +4016,7 @@
  },
  {
   "source": "sg_cpfta_2003",
-  "source_text_sha256": "f7ff8923fb5c938fca6d535ddd935e9f75f9bf97a8f5ebecd36d105adce1c066",
+  "source_text_sha256": "fd2e249d2e4e782d4ccc4fdc1be4e54f0e5695fcbf2dca480212d9fb474898a1",
   "kind": "statutory_ref",
   "match": "Limitation Act 1959",
   "target": null,
@@ -4027,7 +4027,7 @@
  },
  {
   "source": "sg_cpfta_2003",
-  "source_text_sha256": "f7ff8923fb5c938fca6d535ddd935e9f75f9bf97a8f5ebecd36d105adce1c066",
+  "source_text_sha256": "fd2e249d2e4e782d4ccc4fdc1be4e54f0e5695fcbf2dca480212d9fb474898a1",
   "kind": "link",
   "match": "Privacy Statement",
   "target": "https://sso.agc.gov.sg/Privacy-Statement",
@@ -4038,7 +4038,7 @@
  },
  {
   "source": "sg_cpfta_2003",
-  "source_text_sha256": "f7ff8923fb5c938fca6d535ddd935e9f75f9bf97a8f5ebecd36d105adce1c066",
+  "source_text_sha256": "fd2e249d2e4e782d4ccc4fdc1be4e54f0e5695fcbf2dca480212d9fb474898a1",
   "kind": "link",
   "match": "Terms of Use",
   "target": "https://sso.agc.gov.sg/Terms-of-Use",
@@ -4049,7 +4049,7 @@
  },
  {
   "source": "sg_cpfta_2003",
-  "source_text_sha256": "f7ff8923fb5c938fca6d535ddd935e9f75f9bf97a8f5ebecd36d105adce1c066",
+  "source_text_sha256": "fd2e249d2e4e782d4ccc4fdc1be4e54f0e5695fcbf2dca480212d9fb474898a1",
   "kind": "section_ref",
   "match": "Sections 4(d)",
   "target": null,

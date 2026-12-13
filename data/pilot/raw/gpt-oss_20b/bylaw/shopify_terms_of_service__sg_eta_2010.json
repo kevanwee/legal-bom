@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "shopify_terms_of_service__sg_eta_2010",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "5cfa7145c720ed6ab036d914183f4e493c9298133fb26ab8bb2a867a63280afe",
+ "response": "{\"applies\":\"Y\",\"reason\":\"The Electronic Transactions Act 2010 applies to any contract formed electronically in Singapore, including merchant-facing terms of service, regardless of whether the contract itself references the Act.\"}",
+ "thinking_chars": 348,
+ "done_reason": "stop",
+ "error": null
+}

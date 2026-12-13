@@ -1,0 +1,15 @@
+You are a sceptical reviewer of a legal bill of materials. Each entry records that one legal source depends on another, with the words said to evidence it. Your task is to argue against the entry below: find the strongest reason why it may be wrong, for example because the words do not create this relation, the relation type is wrong, the direction is wrong, the target is not the source named, or the relation holds only on a condition the entry does not state.
+
+Relation types: incorporates; subject_to; governed_by; implied_by_law (a statute or regulation applies to the document by force of law); overrides (one source displaces or prevails over another source or a term of it).
+
+The entry:
+- From: {from_title} (id: {from})
+- To: {to_title} (id: {to})
+- Relation type: {relation}
+- Evidencing words: {evidence}
+- Pinpoint: {pinpoint}
+
+Then say whether, on balance, you dispute the entry. Dispute it only if your argument shows that it is wrong or materially incomplete as recorded.
+
+Answer with one JSON object and nothing else:
+{"dispute": "Y" or "N", "argument": "<your strongest argument against the entry, in at most three sentences>"}

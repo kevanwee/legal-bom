@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "label",
+ "key": "n231",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "1b35af21b26a463d46a8f58d5ef2dce1e56397fa5ee864b23c5528c2e25bad89",
+ "response": "{\"dependency\":\"Y\",\"target\":\"shopify_terms_of_service\",\"type\":\"subject_to\"}",
+ "thinking_chars": 271,
+ "done_reason": "stop",
+ "error": null
+}

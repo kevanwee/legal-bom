@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_payment_mas_eupg",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "c1fe18d79269e35024d94c6f39181eb570eb53311f94582fb58f6ba020a2a70f",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The cited wording merely excludes the MAS E‑Payments User Protection Guidelines from applying to credit, charge and debit card transactions; it does not imply that the Browser Terms are governed by law. The correct relation is that the Guidelines are *subject_to* the Browser Terms, not that the Browser Terms are *implied_by_law* by the Guidelines. Thus the direction and type of the edge are incorrect.\"}",
+ "thinking_chars": 537,
+ "done_reason": "stop",
+ "error": null
+}

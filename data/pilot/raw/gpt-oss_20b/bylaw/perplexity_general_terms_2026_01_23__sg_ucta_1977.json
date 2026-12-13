@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_general_terms_2026_01_23__sg_ucta_1977",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "53650c7ae07188930c50e34f29b5f5b2e79ca5aabd50ac4fa6e7f3f3cfd994d4",
+ "response": "{\"applies\":\"N\",\"reason\":\"The Unfair Contract Terms Act 1977 is UK legislation and applies only to contracts made in the UK or where the parties are UK residents; this Singapore‑based consumer transaction does not meet those criteria.\"}",
+ "thinking_chars": 530,
+ "done_reason": "stop",
+ "error": null
+}

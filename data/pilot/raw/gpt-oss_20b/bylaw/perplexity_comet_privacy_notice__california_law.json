@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_comet_privacy_notice__california_law",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "1b111684a0884b69568601e45a6978bde0641a6acd0b377d0dce5f39e13ba26b",
+ "response": "{\"applies\":\"N\",\"reason\":\"The consumer is located in Singapore and the transaction involves a Singapore-based consumer and a Shopify-hosted merchant, so California law does not apply to the privacy notice by force of law.\"}",
+ "thinking_chars": 409,
+ "done_reason": "stop",
+ "error": null
+}

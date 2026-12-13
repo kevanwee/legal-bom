@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_aup_2027_01_01__sg_ucta_1977",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "44b48e31becea173a2a80fbf3be8f804a2be928f317c09d2b8f8cb35191804c8",
+ "response": "{\"applies\":\"N\",\"reason\":\"The UCTA 1977 applies to contracts for the sale of goods or services, not to a website’s acceptable‑use policy, so it does not apply to this contract.\"}",
+ "thinking_chars": 208,
+ "done_reason": "stop",
+ "error": null
+}

@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_general_terms_2027_01_01__abs_credit_card_code",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "7cfc198d03c68341f4af36d0aa868053d43d2892aa3b78a09a7807afbef5d45e",
+ "response": "{\"applies\":\"N\",\"reason\":\"The ABS Code of Practice for Banks – Credit Cards applies only to banks and credit card issuers, not to a consumer’s contract with a browser or merchant.\"}",
+ "thinking_chars": 348,
+ "done_reason": "stop",
+ "error": null
+}

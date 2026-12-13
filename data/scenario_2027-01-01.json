@@ -189,7 +189,7 @@
    "version_note": "2020 RevEd; current version 9 Mar 2025 (Act 5 of 2025). s 4 text verified only as at 31 Dec 2021.",
    "why": "Unfair practices of suppliers (s 4). Second Schedule paras 11, 13 and 23.",
    "layer": "law",
-   "version": "2020 RevEd; s 4 as at 31 Dec 2021",
+   "version": "2020 RevEd; s 4 as at 31 Dec 2021; s 35 as from 1 Nov 2022",
    "capture": "data/captures/sg_cpfta_2003_20240811190541.json"
   },
   {
@@ -361,10 +361,22 @@
    "relation": "implied_by_law",
    "relation_text": "implied_by_law",
    "evidence": "Second Schedule para 13: \"Taking advantage of a consumer by including in an agreement terms or conditions that are harsh, oppressive or excessively one-sided so as to be unconscionable.\"",
-   "pinpoint": "CPFTA s 4(d), Second Schedule para 13",
+   "pinpoint": "CPFTA s 4(d), Second Schedule para 13; connection rule s 3 (S70). **Round 9: now unconditional.** Part 2 applies where \"the supplier or consumer is resident in Singapore\" (s 3(a)), so the edge holds whatever the governing law of the merchant contract.",
    "confirmed": true,
    "edge_class": "by_law",
-   "conditional": "source is a stand-in: no text, so no evidencing words of its own"
+   "unconditional_basis": "CPFTA s 3 (S70): Part 2 applies where the supplier or consumer is resident in Singapore, or the offer or acceptance is made in or sent from Singapore, so this edge does not depend on the governing law of the merchant contract (round 9, coordinator, 13 Dec 2026)."
+  },
+  {
+   "id": "dep_cpfta_overrides_merchant",
+   "from": "sg_cpfta_2003",
+   "to": "merchant_terms_of_sale_standin",
+   "relation": "overrides",
+   "relation_text": "overrides",
+   "evidence": "\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\"",
+   "pinpoint": "CPFTA s 35(1) (S70). **Added in round 9.**",
+   "confirmed": true,
+   "edge_class": "by_law",
+   "added_by": "B2 row marked \"Added in round 9\""
   },
   {
    "id": "dep_payment_mas_eupg",
@@ -413,6 +425,34 @@
    "not_confirmed_because": "no relation type in B2 (not an edge)"
   },
   {
+   "id": "dep_general2027_cpfta",
+   "from": "perplexity_general_terms_2027_01_01",
+   "to": "sg_cpfta_2003",
+   "relation": "implied_by_law",
+   "relation_text": "implied_by_law (2027 counterpart of dep_general2026_cpfta)",
+   "evidence": "Second Schedule para 13: \"Taking advantage of a consumer by including in an agreement terms or conditions that are harsh, oppressive or excessively one-sided so as to be unconscionable.\"",
+   "pinpoint": "CPFTA s 4(d), Second Schedule para 13; s 3 (S70). **Added in round 9.** The same open question about \"supplier\" status applies.",
+   "confirmed": true,
+   "edge_class": "by_law",
+   "conditional": "B2 (round 9): depends on Perplexity being a \"supplier\" in a \"consumer transaction\" for a free service; see adv_cpfta_unconscionable_terms.",
+   "added_by": "B2 row marked \"Added in round 9\"",
+   "counterpart_of": "dep_general2026_cpfta"
+  },
+  {
+   "id": "dep_cpfta_overrides_general_2027",
+   "from": "sg_cpfta_2003",
+   "to": "perplexity_general_terms_2027_01_01",
+   "relation": "overrides",
+   "relation_text": "overrides (2027 counterpart of dep_cpfta_overrides_general)",
+   "evidence": "\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\"",
+   "pinpoint": "CPFTA s 35(1) (S70). **Added in round 9.** Same condition as dep_cpfta_overrides_general.",
+   "confirmed": true,
+   "edge_class": "by_law",
+   "conditional": "B2 (round 9): depends on Perplexity being a \"supplier\" in a \"consumer transaction\" for a free service; see adv_cpfta_unconscionable_terms.",
+   "added_by": "B2 row marked \"Added in round 9\"",
+   "counterpart_of": "dep_cpfta_overrides_general"
+  },
+  {
    "id": "dep_comet_incorporates_general_2027",
    "from": "perplexity_comet_tos",
    "to": "perplexity_general_terms_2027_01_01",
@@ -430,7 +470,7 @@
    "to": "perplexity_general_terms_2027_01_01",
    "relation": "overrides",
    "relation_text": "overrides (2027 counterpart of dep_comet_overrides_general_privacy)",
-   "evidence": "Comet words: \"Notwithstanding any reference to a separate privacy policy in the General Terms, the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet.\" 2027 words: \"Our Privacy Notice describes how we handle the information you provide to us when you use the Services. For an explanation of our privacy practices, please visit our Privacy Notice located at https://www.perplexity.ai/hub/legal/privacy-notice .\" Caveat: the 2027 text calls it a \"Privacy Notice\" (2026: \"Privacy Policy\"), while the Comet override speaks of \"a separate privacy policy\". Whether the override still bites is a matter of construction, so record the edge with that caveat.",
+   "evidence": "Comet words: \"Notwithstanding any reference to a separate privacy policy in the General Terms, the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet.\" 2027 words: \"Our Privacy Notice describes how we handle the information you provide to us when you use the Services. For an explanation of our privacy practices, please visit our Privacy Notice located at https://www.perplexity.ai/hub/legal/privacy-notice.\" Caveat: the 2027 text calls it a \"Privacy Notice\" (2026: \"Privacy Policy\"), while the Comet override speaks of \"a separate privacy policy\". Whether the override still bites is a matter of construction, so record the edge with that caveat.",
    "pinpoint": "Comet ToS, \"Privacy Notice\"; 2027 General Terms s 4.1",
    "confirmed": true,
    "edge_class": "by_law",
@@ -468,11 +508,14 @@
    "to": "california_law",
    "relation": "overrides",
    "relation_text": "overrides (2027 counterpart of dep_ucta_overrides_california_choice)",
-   "evidence": "UCTA words as in the 2026 row (s 27(2)(b)). The 2027 term it acts on: \"These Terms are governed by the laws of the State of California, without regard to conflict of laws rules\"",
-   "pinpoint": "UCTA s 27(2)(b); 2027 General Terms s 11.7. Conditional: see adv_ucta_choice_of_law.",
+   "evidence": "\"This Act has effect notwithstanding any contract term which applies or purports to apply the law of some country outside Singapore, where ... (b) in the making of the contract one of the parties dealt as consumer, and he was then habitually resident in Singapore, and the essential steps necessary for the making of the contract were taken there, whether by him or by others on his behalf.\"",
+   "pinpoint": "UCTA s 27(2)(b). Conditional: see adv_ucta_choice_of_law (under investigation).",
    "confirmed": true,
    "edge_class": "by_law",
-   "counterpart_of": "dep_ucta_overrides_california_choice"
+   "counterpart_of": "dep_ucta_overrides_california_choice",
+   "b2_evidence": "UCTA words as in the 2026 row (s 27(2)(b)). The 2027 term it acts on: \"These Terms are governed by the laws of the State of California, without regard to conflict of laws rules\"",
+   "b2_pinpoint": "UCTA s 27(2)(b); 2027 General Terms s 11.7. Conditional: see adv_ucta_choice_of_law.",
+   "evidence_as_row": "dep_ucta_overrides_california_choice"
   },
   {
    "id": "dep_ucta_controls_general_exclusions_2027",
@@ -499,7 +542,9 @@
    "issue": "The Comet Terms incorporate the General Terms by URL, not by version, so the incorporated text changes when Perplexity posts a new version (next on 1 Jan 2027).",
    "state": "affected",
    "proposed_state": "affected",
-   "justification": "Incorporation is a question of construction (S19 [34]). The page itself says the 2027 version takes effect on 1 Jan 2027 and calls the 23 Jan 2026 version \"current\". The LBOM must pin the in-force version and flag the scheduled change."
+   "justification": "Incorporation is a question of construction (S19 [34]). The page itself says the 2027 version takes effect on 1 Jan 2027 and calls the 23 Jan 2026 version \"current\". The LBOM must pin the in-force version and flag the scheduled change.",
+   "state_as_at": "2026-12-10",
+   "effective_from": null
   },
   {
    "id": "adv_agentic_exclusions_2027",
@@ -510,7 +555,9 @@
    "issue": "From 1 Jan 2027 the user bears the \"results or consequences of Agentic Actions\", and the liability exclusions expressly extend to agentic actions \"OUTSIDE THE SCOPE OF YOUR AUTHORIZATION\".",
    "state": "not_affected",
    "proposed_state": "not_affected (as at 10 Dec 2026); becomes affected on 1 Jan 2027",
-   "justification": "The version is not yet in force on the as-at date. This is the diff demonstration. Note that s 8.2 adds a carve-out for fraud, gross negligence, wilful misconduct and non-excludable consumer rights."
+   "justification": "The version is not yet in force on the as-at date. This is the diff demonstration. Note that s 8.2 adds a carve-out for fraud, gross negligence, wilful misconduct and non-excludable consumer rights.",
+   "state_as_at": "2026-12-10",
+   "effective_from": "2027-01-01"
   },
   {
    "id": "adv_ucta_choice_of_law",
@@ -522,7 +569,9 @@
    "issue": "Whether UCTA applies despite the California choice of law depends on whether a Singapore-resident consumer \"dealt as consumer\" and took the \"essential steps\" in Singapore when accepting Perplexity's terms.",
    "state": "under_investigation",
    "proposed_state": "under_investigation",
-   "justification": "The consumer limb of s 27(2)(b) appears satisfied on the facts, but it has not been tested for online terms accepted in Singapore with a foreign provider. If UCTA applies, the US$100 cap must pass s 11 reasonableness (s 11(4): resources and insurance; s 11(5): burden on the party relying on it)."
+   "justification": "The consumer limb of s 27(2)(b) appears satisfied on the facts, but it has not been tested for online terms accepted in Singapore with a foreign provider. If UCTA applies, the US$100 cap must pass s 11 reasonableness (s 11(4): resources and insurance; s 11(5): burden on the party relying on it).",
+   "state_as_at": "2026-12-10",
+   "effective_from": null
   },
   {
    "id": "adv_arbitration_not_exclusion",
@@ -533,7 +582,9 @@
    "issue": "The JAMS arbitration clause is not itself an exclusion or restriction of liability for UCTA purposes.",
    "state": "not_affected",
    "proposed_state": "not_affected",
-   "justification": "s 13(2) expressly excludes written arbitration agreements from treatment as exclusion clauses. The separate question of enforceability against a consumer is not analysed here."
+   "justification": "s 13(2) expressly excludes written arbitration agreements from treatment as exclusion clauses. The separate question of enforceability against a consumer is not analysed here.",
+   "state_as_at": "2026-12-10",
+   "effective_from": null
   },
   {
    "id": "adv_cpfta_unconscionable_terms",
@@ -545,7 +596,9 @@
    "issue": "One-sided terms, or terms that misstate a consumer's rights and remedies, may be an unfair practice by a \"supplier\".",
    "state": "under_investigation",
    "proposed_state": "under_investigation",
-   "justification": "It is unclear whether Perplexity is a \"supplier\" in relation to a free service and a third-party sale. The merchant terms are a stand-in. The current text of s 4 is not verified (Gaps)."
+   "justification": "It is unclear whether Perplexity is a \"supplier\" in relation to a free service and a third-party sale. The merchant terms are a stand-in. The current text of s 4 is not verified (Gaps).",
+   "state_as_at": "2026-12-10",
+   "effective_from": null
   },
   {
    "id": "adv_eta_no_attribution",
@@ -556,7 +609,9 @@
    "issue": "The 2010 Act has no statutory rule attributing an automated message system's communications to a party, unlike the 1999 Act described in *Chwee Kin Keong*. Attribution of the agent's acts therefore rests on common-law agency and contract.",
    "state": "affected",
    "proposed_state": "affected",
-   "justification": "This is a gap in the law layer that bears directly on agent purchases. It is verified against the 1 Feb 2023 consolidation; the 2025 amendment is unread (Gaps)."
+   "justification": "This is a gap in the law layer that bears directly on agent purchases. It is verified against the 1 Feb 2023 consolidation; the 2025 amendment is unread (Gaps).",
+   "state_as_at": "2026-12-10",
+   "effective_from": null
   },
   {
    "id": "adv_eta_input_error_natural_person",
@@ -568,7 +623,9 @@
    "issue": "The input-error withdrawal right is framed for \"a natural person\" who makes an input error and has no opportunity to correct it, so it may not cover an error generated by the user's own AI agent.",
    "state": "under_investigation",
    "proposed_state": "under_investigation",
-   "justification": "Whether an agent's erroneous instruction counts as the user's \"input error\" is a question of construction with no authority found. The merchant can also vary or exclude s 16 by agreement (s 5(3))."
+   "justification": "Whether an agent's erroneous instruction counts as the user's \"input error\" is a question of construction with no authority found. The merchant can also vary or exclude s 16 by agreement (s 5(3)).",
+   "state_as_at": "2026-12-10",
+   "effective_from": null
   },
   {
    "id": "adv_quoine_deterministic_only",
@@ -580,7 +637,9 @@
    "issue": "Quoine fixes relevant knowledge, for unilateral mistake, at the programmer's state of mind for *deterministic* algorithms. An LLM agent is non-deterministic.",
    "state": "under_investigation",
    "proposed_state": "under_investigation",
-   "justification": "The court limited its reasoning to deterministic algorithms ([15], [97]–[98]). The dissent anticipates adaptation for AI. Its application to Comet is open."
+   "justification": "The court limited its reasoning to deterministic algorithms ([15], [97]–[98]). The dissent anticipates adaptation for AI. Its application to Comet is open.",
+   "state_as_at": "2026-12-10",
+   "effective_from": null
   },
   {
    "id": "adv_chwee_kin_keong_mistake",
@@ -591,7 +650,9 @@
    "issue": "Unilateral mistake can avoid an online contract where the buyer knew or should have known of a pricing error, and this raises the question whose knowledge counts when an agent buys.",
    "state": "under_investigation",
    "proposed_state": "under_investigation",
-   "justification": "The principle applies, but the agent's knowledge raises the Quoine question above. The CA reasoning is not verified."
+   "justification": "The principle applies, but the agent's knowledge raises the Quoine question above. The CA reasoning is not verified.",
+   "state_as_at": "2026-12-10",
+   "effective_from": null
   },
   {
    "id": "adv_amazon_tool_not_person",
@@ -602,7 +663,9 @@
    "issue": "A US appellate court treats the Comet Assistant as the user's tool, so that the user is the one who acts, which supports attributing the agent's purchases to the user.",
    "state": "under_investigation",
    "proposed_state": "under_investigation",
-   "justification": "The decision is persuasive only in Singapore and limited to the CFAA context. The court expressly declined to set a regime for agentic AI (17). It aligns with the Comet Terms' \"virtual agent to act on your behalf\" wording."
+   "justification": "The decision is persuasive only in Singapore and limited to the CFAA context. The court expressly declined to set a regime for agentic AI (17). It aligns with the Comet Terms' \"virtual agent to act on your behalf\" wording.",
+   "state_as_at": "2026-12-10",
+   "effective_from": null
   },
   {
    "id": "adv_mas_eupg_cards",
@@ -614,7 +677,9 @@
    "state": "not_affected",
    "proposed_state": "not_affected",
    "justification": "This rests on express scope exclusions (fn 3; para 5.1). Justification in CycloneDX terms: `requires_environment` (applies only if payment is by a non-card e-payment).",
-   "cdx_justification": "requires_environment"
+   "cdx_justification": "requires_environment",
+   "state_as_at": "2026-12-10",
+   "effective_from": null
   },
   {
    "id": "adv_mas_eupg_authorised",
@@ -626,7 +691,9 @@
    "issue": "A purchase that the user's agent initiates on the user's instruction is likely an *authorised* transaction (made with the account user's knowledge and consent), so unauthorised-transaction protection would not help with agent error.",
    "state": "under_investigation",
    "proposed_state": "under_investigation",
-   "justification": "The definition turns on \"actual or imputed knowledge and implied or express consent\". Agent-initiated transactions outside the user's instructions are untested. The ABS Code text was not retrieved."
+   "justification": "The definition turns on \"actual or imputed knowledge and implied or express consent\". Agent-initiated transactions outside the user's instructions are untested. The ABS Code text was not retrieved.",
+   "state_as_at": "2026-12-10",
+   "effective_from": null
   },
   {
    "id": "adv_shopify_agent_notice",
@@ -638,7 +705,9 @@
    "issue": "Shopify storefront files instruct agents to identify themselves and not use \"scripted form fills\", while Comet operates by browsing pages, and this notice may or may not bind anyone.",
    "state": "under_investigation",
    "proposed_state": "under_investigation",
-   "justification": "It is a browsewrap-type notice addressed to software. Notice is fact-centric (S20 [137]). Private terms may regulate access (S23 21 n 5). Whether it is the default on all stores is unverified."
+   "justification": "It is a browsewrap-type notice addressed to software. Notice is fact-centric (S20 [137]). Private terms may regulate access (S23 21 n 5). Whether it is the default on all stores is unverified.",
+   "state_as_at": "2026-12-10",
+   "effective_from": null
   },
   {
    "id": "adv_aup_incorporation_2026",
@@ -650,7 +719,9 @@
    "issue": "The AUP claims to be incorporated into the user's agreement, but the in-force 2026 General Terms contain no express reference incorporating it.",
    "state": "under_investigation",
    "proposed_state": "under_investigation",
-   "justification": "Incorporation depends on the words of the contract (S19). A text search of the 23 Jan 2026 capture finds no occurrence of \"Acceptable Use\" or \"/aup\". Express incorporation comes only with the 2027 version."
+   "justification": "Incorporation depends on the words of the contract (S19). A text search of the 23 Jan 2026 capture finds no occurrence of \"Acceptable Use\" or \"/aup\". Express incorporation comes only with the 2027 version.",
+   "state_as_at": "2026-12-10",
+   "effective_from": null
   },
   {
    "id": "adv_soga_non_excludable",
@@ -663,7 +734,9 @@
    "state": "under_investigation",
    "proposed_state": "under_investigation",
    "justification": "The merchant is outside Singapore and ships to Singapore (author decision, 13 Dec 2026). UCTA s 26(1): \"The limits imposed by this Act on the extent to which a person may exclude or restrict liability by reference to a contract term do not apply to liability arising under such a contract as is described in subsection (3).\" The sale may fall within s 26(3)(b) (parties' places of business or habitual residences in different States) and s 26(4)(a) (goods carried from one State to another), so s 26 may lift the s 6(2) bar. The governing law of the merchant contract is undetermined. No authority applying s 26 to a consumer buyer was found (S65).",
-   "b3_state": "affected",
+   "state_as_at": "2026-12-10",
+   "effective_from": null,
+   "b3_state": "under_investigation",
    "override_basis": "Author decision, 13 Dec 2026: the merchant is outside Singapore and ships to Singapore. Replaces the B3 state 'affected'."
   }
  ]

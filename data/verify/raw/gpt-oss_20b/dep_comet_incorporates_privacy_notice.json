@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_comet_incorporates_privacy_notice",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "094a518b40b568b88ff35a2dbefd74590b3da70418747b19c9e594f6796ecc18",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The wording \\\"Notwithstanding any reference to a separate privacy policy in the General Terms\\\" indicates that the Privacy Notice is a distinct document, not incorporated into the ToS; thus the relation should be subject_to or governed_by, not incorporates.\"}",
+ "thinking_chars": 942,
+ "done_reason": "stop",
+ "error": null
+}

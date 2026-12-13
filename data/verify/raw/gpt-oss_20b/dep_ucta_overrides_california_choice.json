@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_ucta_overrides_california_choice",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "a968de21c869e55d41ed7ec19bffbcd657b3da715b364ece6e9ddfd85a2e1655",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The UCTA provision cited only overrides a contract term that *applies* a foreign law; it does not override the governing law itself. California law can be the governing law of the contract, not merely a contract term, so UCTA does not displace it. Thus the ‘overrides’ relation is incorrect.\"}",
+ "thinking_chars": 508,
+ "done_reason": "stop",
+ "error": null
+}

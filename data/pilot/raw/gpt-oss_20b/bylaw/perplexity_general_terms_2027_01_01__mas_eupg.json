@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_general_terms_2027_01_01__mas_eupg",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "a2b33f4e999d51f837227ae84d16a188620b424b0704853ee28f00877f76d361",
+ "response": "{\"applies\":\"N\",\"reason\":\"Perplexity is not an e‑payment service provider; the payment is processed by the merchant’s gateway, so the MAS E‑Payments User Protection Guidelines do not apply to Perplexity’s Terms of Service.\"}",
+ "thinking_chars": 938,
+ "done_reason": "stop",
+ "error": null
+}

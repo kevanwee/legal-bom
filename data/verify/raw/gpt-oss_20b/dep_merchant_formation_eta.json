@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_merchant_formation_eta",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "018171a8ed813db9a8e5da5278bf937b61350b2ca6bb77dc4878a85aec0cb6ca",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"Section 15 of the ETA merely states that contracts formed by automated systems are not invalidated for lack of human review; it does not impose the ETA on a merchant’s terms of service. Therefore the relation type \\\"implied_by_law\\\" is incorrect, as the evidence does not show that the ETA governs the merchant’s terms.\"}",
+ "thinking_chars": 482,
+ "done_reason": "stop",
+ "error": null
+}

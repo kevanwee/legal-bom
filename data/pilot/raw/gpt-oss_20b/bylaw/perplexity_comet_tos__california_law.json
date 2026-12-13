@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_comet_tos__california_law",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "2174aae6bb9990e8ccce6559221ce51aabd6e52d2b5a2feed10c48d89d027bbd",
+ "response": "{\"applies\":\"N\",\"reason\":\"California law does not apply by force of law to a contract governed by Singapore law unless the contract expressly names it.\"}",
+ "thinking_chars": 564,
+ "done_reason": "stop",
+ "error": null
+}

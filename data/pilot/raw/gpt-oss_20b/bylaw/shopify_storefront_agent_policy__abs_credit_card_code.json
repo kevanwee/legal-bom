@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "shopify_storefront_agent_policy__abs_credit_card_code",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "e9966598087b040d9c0b0f4fe974406fed310905e3e6e5b727d8e52a136b1fc7",
+ "response": "{\"applies\":\"N\",\"reason\":\"The ABS Code of Practice for Banks – Credit Cards governs credit card agreements, not the Shopify storefront agent instructions contract, so it does not apply to that contract or its terms.\"}",
+ "thinking_chars": 715,
+ "done_reason": "stop",
+ "error": null
+}

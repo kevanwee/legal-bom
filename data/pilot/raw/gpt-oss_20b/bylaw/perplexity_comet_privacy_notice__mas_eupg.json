@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_comet_privacy_notice__mas_eupg",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "0267b324be8f6420df1475244f4aea49c8c6af2c6f1697dd9e1aa94d3531a1a6",
+ "response": "{\"applies\":\"N\",\"reason\":\"The MAS E‑Payments User Protection Guidelines apply to e‑payment service providers, not to a browser’s privacy notice, so they do not apply to this contract.\"}",
+ "thinking_chars": 314,
+ "done_reason": "stop",
+ "error": null
+}

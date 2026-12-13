@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_aup_2027_01_01__california_law",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "80f8ded9da477236b4d1794c3e425ee484204c99e9d3fb74578dd3a9743c5169",
+ "response": "{\"applies\":\"Y\",\"reason\":\"Perplexity is a California‑based company, and its Acceptable Use Policy governs the use of its browser, so California law applies to the contract by force of law.\"}",
+ "thinking_chars": 560,
+ "done_reason": "stop",
+ "error": null
+}

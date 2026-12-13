@@ -1,0 +1,14 @@
+You are labelling which laws apply to which contracts in one consumer transaction.
+
+The transaction:
+<<<
+{transaction}
+>>>
+
+The contract: {contract_title} (id: {contract}).
+The law: {law_title} (id: {law}).
+
+Question: in this transaction, does this law apply to this contract, or to a term of it, by force of law, whether or not the contract names it?
+
+Answer with one JSON object and nothing else:
+{"applies": "Y" or "N", "reason": "<one sentence>"}

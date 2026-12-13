@@ -1,0 +1,31 @@
+You are labelling passages from legal documents. Decide whether the PASSAGE at the end creates a relation between its document and another legal source (another contract, terms, policy, notice, rules, a statute, a regulation, guidelines, a code of practice, or a body of law). The passages before and after it are given only as context; label the PASSAGE alone.
+
+The relation types:
+- incorporates: the text makes the other source, or part of it, part of its own terms.
+- subject_to: the text makes itself, a transaction or a party subject to the other source, or defers to it.
+- governed_by: the text chooses a body of law to govern it.
+- implied_by_law: a statute or regulation applies to the document, or to a term of it, by force of law.
+- overrides: one source displaces, or prevails over, another source or a term of it.
+
+If it does, give the target as one id from this list, or "other" if the source named is not on the list:
+{targets}
+
+Answer with one JSON object and nothing else:
+{"dependency": "Y" or "N", "target": "<id from the list, or other, or empty if N>", "type": "<one of the five types, or empty if N>"}
+
+The document: {title} (document id: {document}).
+
+CONTEXT BEFORE:
+<<<
+{before}
+>>>
+
+PASSAGE:
+<<<
+{passage}
+>>>
+
+CONTEXT AFTER:
+<<<
+{after}
+>>>

@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "merchant_terms_of_sale_standin__sg_cpfta_2003",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "29cfaa0f0e646a36c0680323df7eff053f839edad5d87043d5647174178b5af7",
+ "response": "{\"applies\":\"Y\",\"reason\":\"The CPFTA applies to consumer contracts for the sale of goods, and this transaction is a consumer purchase of a physical product, so the law applies to the contract.\"}",
+ "thinking_chars": 144,
+ "done_reason": "stop",
+ "error": null
+}

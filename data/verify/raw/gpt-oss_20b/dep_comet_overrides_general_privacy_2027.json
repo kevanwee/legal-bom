@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_comet_overrides_general_privacy_2027",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "37ea28db2401c0ee292df21aa57199e8c3b27eea2a87291e0024b72223444917",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The cited language only addresses the privacy notice, not the substantive terms of service; an \\\"overrides\\\" relation requires a direct conflict between the two documents’ terms, which is not evidenced here. Moreover, the newer General Terms (effective 2027) would logically supersede the older Comet Terms, not the other way around, so the direction of the override is incorrect.\"}",
+ "thinking_chars": 298,
+ "done_reason": "stop",
+ "error": null
+}

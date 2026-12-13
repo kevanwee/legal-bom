@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_general_terms_2027_01_01__sg_ucta_1977",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "ec2deb8c21c9aa2cdb72b26219294904d2cececcd54d94a57de7c50dd9036740",
+ "response": "{\"applies\":\"N\",\"reason\":\"The Unfair Contract Terms Act 1977 is UK legislation and does not apply to a contract governed by Singapore law, such as Perplexity’s Singapore‑based Terms of Service.\"}",
+ "thinking_chars": 136,
+ "done_reason": "stop",
+ "error": null
+}

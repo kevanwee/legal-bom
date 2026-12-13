@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_comet_incorporates_general_2027",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "4280bdd3d454a45a5a331b694088876ec0304e47936972b5533f927e2f19eda8",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The Browser Terms state that the General Terms are incorporated by reference, but they do not specify which version of the General Terms is incorporated; the 2027 version may not have been in effect when the Browser Terms were drafted, so the entry assumes a specific version that the text does not actually establish.\"}",
+ "thinking_chars": 931,
+ "done_reason": "stop",
+ "error": null
+}

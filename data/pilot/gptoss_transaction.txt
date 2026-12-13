@@ -1,0 +1,3 @@
+A consumer in Singapore uses Perplexity's Comet browser and its AI assistant
+to buy a physical product from an independent merchant's online store hosted
+on Shopify, paying by card saved in the browser.

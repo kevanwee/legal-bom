@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_aup_incorporated_claim",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "96d3b6e2a5a9bed62df272f7502ea6338fc7ae0515a1eb2e227b315493067d69",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The wording \\\"incorporated into the terms and conditions or other agreement\\\" indicates that the General Terms incorporate the AUP, not that the AUP incorporates the General Terms; thus the direction of the relation is reversed, making the entry materially incorrect.\"}",
+ "thinking_chars": 694,
+ "done_reason": "stop",
+ "error": null
+}

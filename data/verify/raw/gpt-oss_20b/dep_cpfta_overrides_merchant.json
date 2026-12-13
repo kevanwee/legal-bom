@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_cpfta_overrides_merchant",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "e8b0c742b237d1e76e6e297247f1184595e3625b80705df831b70f02990ec68b",
+ "response": "{\"dispute\":\"N\",\"argument\":\"The entry correctly records that the Consumer Protection (Fair Trading) Act 2003 overrides any conflicting merchant terms, as the Act expressly provides that its provisions prevail over any contrary agreement and void inconsistent terms; the direction and relation type are appropriate, and the pinpoint citation is accurate.\"}",
+ "thinking_chars": 854,
+ "done_reason": "stop",
+ "error": null
+}

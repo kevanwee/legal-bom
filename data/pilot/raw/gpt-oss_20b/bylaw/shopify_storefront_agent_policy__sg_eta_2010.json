@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "shopify_storefront_agent_policy__sg_eta_2010",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "91c0ba688e225d32cd090fec9ecf7b3112ba90b4a43c19c50f13e05f77803978",
+ "response": "{\"applies\":\"N\",\"reason\":\"The Shopify storefront agent instructions are not a contract between the consumer and merchant, so the Electronic Transactions Act 2010 does not apply to them by force of law.\"}",
+ "thinking_chars": 716,
+ "done_reason": "stop",
+ "error": null
+}

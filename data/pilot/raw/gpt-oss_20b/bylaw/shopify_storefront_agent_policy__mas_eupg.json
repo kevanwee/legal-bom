@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "shopify_storefront_agent_policy__mas_eupg",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "07aed6d300c221321437f4498a78fb4280a77e3f059ca7609b498017b4deaea0",
+ "response": "{\"applies\":\"Y\",\"reason\":\"The MAS E‑Payments User Protection Guidelines apply to all e‑payment transactions in Singapore, including those processed through Shopify, so they apply to the merchant’s payment terms even if not explicitly named in the contract.\"}",
+ "thinking_chars": 358,
+ "done_reason": "stop",
+ "error": null
+}

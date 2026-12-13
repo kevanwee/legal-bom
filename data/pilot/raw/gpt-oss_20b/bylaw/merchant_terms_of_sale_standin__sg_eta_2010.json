@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "merchant_terms_of_sale_standin__sg_eta_2010",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "d72a163a1c129b3201761c65c42d67d2f2054292da7936faa111a95293a3f39b",
+ "response": "{\"applies\":\"Y\",\"reason\":\"The transaction is conducted electronically and the contract is formed via an online platform, so the Electronic Transactions Act 2010 applies to the contract as a whole.\"}",
+ "thinking_chars": 196,
+ "done_reason": "stop",
+ "error": null
+}

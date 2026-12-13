@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "merchant_terms_of_sale_standin__california_law",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "e8a3d6de29d8dd4a934d2e7b63f6294004d0995b926722bc6ba5313094cece82",
+ "response": "{\"applies\":\"N\",\"reason\":\"The contract does not name California law and the parties are not located in California, so California law does not apply by force of law.\"}",
+ "thinking_chars": 334,
+ "done_reason": "stop",
+ "error": null
+}

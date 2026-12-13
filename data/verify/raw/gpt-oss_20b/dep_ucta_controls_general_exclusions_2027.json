@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_ucta_controls_general_exclusions_2027",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "2f6ca780c4500cc9b9aff12f51a3d64b76014898939d80f14f550e85c3041349",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The entry misapplies the relation type: UCTA is a statute that governs the contract, so the correct relation is governed_by, not implied_by_law. The evidence cited (s 8.2) merely states that certain liabilities cannot be excluded, but does not show that the entire term is implied by UCTA; it is a contractual clause that is subject to UCTA, not implied by it. Thus the entry is materially incomplete and should be disputed.\"}",
+ "thinking_chars": 570,
+ "done_reason": "stop",
+ "error": null
+}

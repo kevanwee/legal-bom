@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_comet_tos__sg_cpfta_2003",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "b9bc1bca1c7ea0cc1b399725d8f2c1a6380f4d1326691f3305c9651857071c0f",
+ "response": "{\"applies\":\"N\",\"reason\":\"The CPFTA applies to contracts between a consumer and a merchant for goods or services, but the Browser Terms are a contract between the consumer and Perplexity, not the merchant, so the law does not apply to that contract.\"}",
+ "thinking_chars": 304,
+ "done_reason": "stop",
+ "error": null
+}

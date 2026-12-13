@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_general2026_incorporates_jams",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "0d7c6857c143720f0e60bc6dc246dfe42f046a335c72678dc41252377445e3ab",
+ "response": "{\"dispute\":\"Y\",\"argument\":\"The evidence only states that the JAMS rules are incorporated by reference into a specific section (s 9.3) of the Terms, not that they are incorporated into the entire Terms or that the Terms as a whole incorporate the rules. Thus the relation type \\\"incorporates\\\" is too broad and the direction is incomplete, making the entry materially inaccurate.\"}",
+ "thinking_chars": 2413,
+ "done_reason": "stop",
+ "error": null
+}

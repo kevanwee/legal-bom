@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "shopify_terms_of_service__abs_credit_card_code",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "8845a912f144ceb0911669331484daa09b770db9ac753cefcebbd921a65b5905",
+ "response": "{\"applies\":\"N\",\"reason\":\"The ABS Code of Practice for Banks – Credit Cards governs banks and card issuers, not merchant-facing terms of service, so it does not apply to the Shopify Terms of Service contract.\"}",
+ "thinking_chars": 537,
+ "done_reason": "stop",
+ "error": null
+}

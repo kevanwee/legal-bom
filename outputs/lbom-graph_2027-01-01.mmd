@@ -14,7 +14,7 @@ graph LR
     california_law["Law of the State of California (governing law) [referenced]<br/>as in force from time to time"]
     sg_eta_2010["Electronic Transactions Act 2010<br/>2020 RevEd; consolidation in force from 1 Feb 2023"]
     sg_ucta_1977["Unfair Contract Terms Act 1977<br/>2020 RevEd; in operation 31 Dec 2021"]
-    sg_cpfta_2003["Consumer Protection (Fair Trading) Act 2003<br/>2020 RevEd; s 4 as at 31 Dec 2021"]
+    sg_cpfta_2003["Consumer Protection (Fair Trading) Act 2003<br/>2020 RevEd; s 4 as at 31 Dec 2021; s 35 as from 1 Nov 2022"]
     sg_soga_1979["Sale of Goods Act 1979<br/>2020 RevEd; version of 1 Apr 2022"]
     mas_eupg["MAS E-Payments User Protection Guidelines<br/>with effect from 16 Dec 2024"]
     abs_credit_card_code["ABS Code of Practice for Banks – Credit Cards [referenced]<br/>unknown"]
@@ -36,12 +36,15 @@ graph LR
   perplexity_general_terms_2027_01_01 -->|incorporates| perplexity_refunds_policy
   perplexity_general_terms_2027_01_01 -->|incorporates| jams_rules
   perplexity_general_terms_2027_01_01 -->|governed_by| california_law
+  perplexity_general_terms_2027_01_01 -->|implied_by_law| sg_cpfta_2003
   perplexity_general_terms_2027_01_01 -->|implied_by_law| sg_ucta_1977
   perplexity_aup_2027_01_01 -->|incorporates| perplexity_general_terms_2027_01_01
   merchant_terms_of_sale_standin -->|implied_by_law| sg_soga_1979
   merchant_terms_of_sale_standin -->|implied_by_law| sg_eta_2010
   merchant_terms_of_sale_standin -->|implied_by_law| sg_cpfta_2003
   sg_ucta_1977 -->|overrides| california_law
+  sg_cpfta_2003 -->|overrides| merchant_terms_of_sale_standin
+  sg_cpfta_2003 -->|overrides| perplexity_general_terms_2027_01_01
   mas_eupg -->|subject_to| abs_credit_card_code
   adv_floating_incorporation{{"adv_floating_incorporation: exploitable"}}
   adv_floating_incorporation -.-> perplexity_comet_tos

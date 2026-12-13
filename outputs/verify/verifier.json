@@ -1,0 +1,489 @@
+{
+ "_2026-12-10": {
+  "edges": 22,
+  "counts": {
+   "a": {
+    "pass": 22,
+    "fail": 0,
+    "not_checkable": 0
+   },
+   "b": {
+    "pass": 22,
+    "fail": 0,
+    "not_checkable": 0
+   },
+   "c": {
+    "pass": 15,
+    "fail": 0,
+    "not_checkable": 7
+   }
+  },
+  "rows": [
+   {
+    "id": "dep_comet_incorporates_general",
+    "evidenced_in": "perplexity_comet_tos",
+    "a": "pass",
+    "found_in": [
+     "perplexity_comet_tos"
+    ],
+    "b": "pass",
+    "c": "not_checkable"
+   },
+   {
+    "id": "dep_comet_overrides_general_privacy",
+    "evidenced_in": "perplexity_comet_tos",
+    "a": "pass",
+    "found_in": [
+     "perplexity_comet_tos"
+    ],
+    "b": "pass",
+    "c": "not_checkable"
+   },
+   {
+    "id": "dep_comet_incorporates_privacy_notice",
+    "evidenced_in": "perplexity_comet_tos",
+    "a": "pass",
+    "found_in": [
+     "perplexity_comet_tos"
+    ],
+    "b": "pass",
+    "c": "not_checkable"
+   },
+   {
+    "id": "dep_comet_general_disclaimers",
+    "evidenced_in": "perplexity_comet_tos",
+    "a": "pass",
+    "found_in": [
+     "perplexity_comet_tos"
+    ],
+    "b": "pass",
+    "c": "not_checkable"
+   },
+   {
+    "id": "dep_comet_merchant_subject_to",
+    "evidenced_in": "perplexity_comet_tos",
+    "a": "pass",
+    "found_in": [
+     "perplexity_comet_tos"
+    ],
+    "b": "pass",
+    "c": "not_checkable"
+   },
+   {
+    "id": "dep_general2026_incorporates_jams",
+    "evidenced_in": "perplexity_general_terms_2026_01_23",
+    "a": "pass",
+    "found_in": [
+     "perplexity_general_terms_2026_01_23"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_general2026_governed_by_california",
+    "evidenced_in": "perplexity_general_terms_2026_01_23",
+    "a": "pass",
+    "found_in": [
+     "perplexity_general_terms_2026_01_23"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_general2027_incorporates_aup",
+    "evidenced_in": "perplexity_general_terms_2027_01_01",
+    "a": "pass",
+    "found_in": [
+     "perplexity_general_terms_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "not_checkable"
+   },
+   {
+    "id": "dep_general2027_incorporates_refunds",
+    "evidenced_in": "perplexity_general_terms_2027_01_01",
+    "a": "pass",
+    "found_in": [
+     "perplexity_general_terms_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_general2027_incorporates_jams",
+    "evidenced_in": "perplexity_general_terms_2027_01_01",
+    "a": "pass",
+    "found_in": [
+     "perplexity_general_terms_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_general2027_governed_by_california",
+    "evidenced_in": "perplexity_general_terms_2027_01_01",
+    "a": "pass",
+    "found_in": [
+     "perplexity_general_terms_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_aup_incorporated_claim",
+    "evidenced_in": "perplexity_aup_2027_01_01",
+    "a": "pass",
+    "found_in": [
+     "perplexity_aup_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "not_checkable"
+   },
+   {
+    "id": "dep_merchant_implied_soga",
+    "evidenced_in": "sg_soga_1979",
+    "a": "pass",
+    "found_in": [
+     "sg_soga_1979"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_merchant_formation_eta",
+    "evidenced_in": "sg_eta_2010",
+    "a": "pass",
+    "found_in": [
+     "sg_eta_2010"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_ucta_overrides_california_choice",
+    "evidenced_in": "sg_ucta_1977",
+    "a": "pass",
+    "found_in": [
+     "sg_ucta_1977"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_ucta_controls_general_exclusions",
+    "evidenced_in": "sg_ucta_1977",
+    "a": "pass",
+    "found_in": [
+     "sg_ucta_1977"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_merchant_cpfta",
+    "evidenced_in": "sg_cpfta_2003",
+    "a": "pass",
+    "found_in": [
+     "sg_cpfta_2003"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_general2026_cpfta",
+    "evidenced_in": "sg_cpfta_2003",
+    "a": "pass",
+    "found_in": [
+     "sg_cpfta_2003"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_cpfta_overrides_merchant",
+    "evidenced_in": "sg_cpfta_2003",
+    "a": "pass",
+    "found_in": [
+     "sg_cpfta_2003"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_cpfta_overrides_general",
+    "evidenced_in": "sg_cpfta_2003",
+    "a": "pass",
+    "found_in": [
+     "sg_cpfta_2003"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_payment_mas_eupg",
+    "evidenced_in": "mas_eupg",
+    "a": "pass",
+    "found_in": [
+     "mas_eupg"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_payment_abs_code",
+    "evidenced_in": "mas_eupg",
+    "a": "pass",
+    "found_in": [
+     "mas_eupg"
+    ],
+    "b": "pass",
+    "c": "pass"
+   }
+  ]
+ },
+ "_2027-01-01": {
+  "edges": 22,
+  "counts": {
+   "a": {
+    "pass": 22,
+    "fail": 0,
+    "not_checkable": 0
+   },
+   "b": {
+    "pass": 22,
+    "fail": 0,
+    "not_checkable": 0
+   },
+   "c": {
+    "pass": 17,
+    "fail": 0,
+    "not_checkable": 5
+   }
+  },
+  "rows": [
+   {
+    "id": "dep_comet_incorporates_privacy_notice",
+    "evidenced_in": "perplexity_comet_tos",
+    "a": "pass",
+    "found_in": [
+     "perplexity_comet_tos"
+    ],
+    "b": "pass",
+    "c": "not_checkable"
+   },
+   {
+    "id": "dep_comet_merchant_subject_to",
+    "evidenced_in": "perplexity_comet_tos",
+    "a": "pass",
+    "found_in": [
+     "perplexity_comet_tos"
+    ],
+    "b": "pass",
+    "c": "not_checkable"
+   },
+   {
+    "id": "dep_general2026_incorporates_jams",
+    "evidenced_in": "perplexity_general_terms_2026_01_23",
+    "a": "pass",
+    "found_in": [
+     "perplexity_general_terms_2026_01_23"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_general2026_governed_by_california",
+    "evidenced_in": "perplexity_general_terms_2026_01_23",
+    "a": "pass",
+    "found_in": [
+     "perplexity_general_terms_2026_01_23"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_general2027_incorporates_aup",
+    "evidenced_in": "perplexity_general_terms_2027_01_01",
+    "a": "pass",
+    "found_in": [
+     "perplexity_general_terms_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "not_checkable"
+   },
+   {
+    "id": "dep_general2027_incorporates_refunds",
+    "evidenced_in": "perplexity_general_terms_2027_01_01",
+    "a": "pass",
+    "found_in": [
+     "perplexity_general_terms_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_general2027_incorporates_jams",
+    "evidenced_in": "perplexity_general_terms_2027_01_01",
+    "a": "pass",
+    "found_in": [
+     "perplexity_general_terms_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_general2027_governed_by_california",
+    "evidenced_in": "perplexity_general_terms_2027_01_01",
+    "a": "pass",
+    "found_in": [
+     "perplexity_general_terms_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_aup_incorporated_claim",
+    "evidenced_in": "perplexity_aup_2027_01_01",
+    "a": "pass",
+    "found_in": [
+     "perplexity_aup_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "not_checkable"
+   },
+   {
+    "id": "dep_merchant_implied_soga",
+    "evidenced_in": "sg_soga_1979",
+    "a": "pass",
+    "found_in": [
+     "sg_soga_1979"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_merchant_formation_eta",
+    "evidenced_in": "sg_eta_2010",
+    "a": "pass",
+    "found_in": [
+     "sg_eta_2010"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_merchant_cpfta",
+    "evidenced_in": "sg_cpfta_2003",
+    "a": "pass",
+    "found_in": [
+     "sg_cpfta_2003"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_cpfta_overrides_merchant",
+    "evidenced_in": "sg_cpfta_2003",
+    "a": "pass",
+    "found_in": [
+     "sg_cpfta_2003"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_payment_mas_eupg",
+    "evidenced_in": "mas_eupg",
+    "a": "pass",
+    "found_in": [
+     "mas_eupg"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_payment_abs_code",
+    "evidenced_in": "mas_eupg",
+    "a": "pass",
+    "found_in": [
+     "mas_eupg"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_general2027_cpfta",
+    "evidenced_in": "sg_cpfta_2003",
+    "a": "pass",
+    "found_in": [
+     "sg_cpfta_2003"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_cpfta_overrides_general_2027",
+    "evidenced_in": "sg_cpfta_2003",
+    "a": "pass",
+    "found_in": [
+     "sg_cpfta_2003"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_comet_incorporates_general_2027",
+    "evidenced_in": "perplexity_comet_tos",
+    "a": "pass",
+    "found_in": [
+     "perplexity_comet_tos",
+     "perplexity_general_terms_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "not_checkable"
+   },
+   {
+    "id": "dep_comet_overrides_general_privacy_2027",
+    "evidenced_in": "perplexity_comet_tos",
+    "a": "pass",
+    "found_in": [
+     "perplexity_comet_tos",
+     "perplexity_general_terms_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_comet_general_disclaimers_2027",
+    "evidenced_in": "perplexity_comet_tos",
+    "a": "pass",
+    "found_in": [
+     "perplexity_comet_tos",
+     "perplexity_general_terms_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_ucta_overrides_california_choice_2027",
+    "evidenced_in": "sg_ucta_1977",
+    "a": "pass",
+    "found_in": [
+     "sg_ucta_1977"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_ucta_controls_general_exclusions_2027",
+    "evidenced_in": "sg_ucta_1977",
+    "a": "pass",
+    "found_in": [
+     "perplexity_general_terms_2027_01_01"
+    ],
+    "b": "pass",
+    "c": "pass"
+   }
+  ]
+ }
+}

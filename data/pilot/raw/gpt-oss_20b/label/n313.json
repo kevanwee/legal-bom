@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "label",
+ "key": "n313",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "025e94e1dabbe9cd655a4af267c923ef4c85056e6a6ab83ae4e674b9b57651b3",
+ "response": "{\"dependency\":\"Y\",\"target\":\"sg_ucta_1977\",\"type\":\"subject_to\"}",
+ "thinking_chars": 683,
+ "done_reason": "stop",
+ "error": null
+}

@@ -12,16 +12,19 @@
 <polygon points="134.0,82.0 136.6,76.6 131.4,76.6" fill="#000"/>
 <polyline points="44.0,47.0 37.0,47.0 37.0,283.0 44.0,283.0" fill="none" stroke="#000" stroke-width="1.6"/>
 <polygon points="44.0,283.0 38.6,280.4 38.6,285.6" fill="#000"/>
-<polyline points="194.0,58.7 247.0,237.0" fill="none" stroke="#000" stroke-width="1.6"/>
-<polygon points="247.0,237.0 248.0,231.1 243.0,232.6" fill="#000"/>
+<polyline points="194.0,58.7 247.0,231.3" fill="none" stroke="#000" stroke-width="1.6"/>
+<polygon points="247.0,231.3 247.9,225.4 242.9,226.9" fill="#000"/>
 <polyline points="194.0,47.3 450.0,145.0" fill="none" stroke="#000" stroke-width="0.75"/>
 <polygon points="450.0,145.0 445.9,140.6 444.0,145.5" fill="#000"/>
 <polyline points="44.0,96.0 30.0,96.0 30.0,375.0 44.0,375.0" fill="none" stroke="#000" stroke-width="1.6"/>
 <polygon points="44.0,375.0 38.6,372.4 38.6,377.6" fill="#000"/>
-<polyline points="194.0,93.3 450.0,47.3" fill="none" stroke="#000" stroke-width="1.6"/>
-<polygon points="450.0,47.3 444.2,45.7 445.1,50.9" fill="#000"/>
-<polyline points="194.0,104.7 450.0,99.0" fill="none" stroke="#000" stroke-width="0.75"/>
-<polygon points="450.0,99.0 444.5,96.5 444.7,101.7" fill="#000"/>
+<polyline points="194.0,90.5 450.0,47.3" fill="none" stroke="#000" stroke-width="1.6"/>
+<polygon points="450.0,47.3 444.2,45.7 445.1,50.8" fill="#000"/>
+<polyline points="194.0,99.0 450.0,99.0" fill="none" stroke="#000" stroke-width="0.75"/>
+<polygon points="450.0,99.0 444.6,96.4 444.6,101.6" fill="#000"/>
+<polyline points="194.0,107.5 220.5,107.5 220.5,306.0 450.0,323.3" fill="none" stroke="#000" stroke-width="0.75"/>
+<polygon points="450.0,323.3 444.8,320.3 444.4,325.5" fill="#000"/>
+<polygon points="194.0,107.5 199.4,110.1 199.4,104.9" fill="#000"/>
 <polyline points="89.0,162.0 89.0,174.0" fill="none" stroke="#000" stroke-width="1.6"/>
 <polygon points="89.0,174.0 91.6,168.6 86.4,168.6" fill="#000"/>
 <polyline points="44.0,145.0 23.0,145.0 23.0,237.0 44.0,237.0" fill="none" stroke="#000" stroke-width="1.6"/>
@@ -36,8 +39,9 @@
 <polygon points="450.0,283.0 447.6,277.5 444.2,281.4" fill="#000"/>
 <polyline points="397.0,228.5 450.0,237.0" fill="none" stroke="#000" stroke-width="0.75"/>
 <polygon points="450.0,237.0 445.1,233.6 444.3,238.7" fill="#000"/>
-<polyline points="397.0,245.5 450.0,329.0" fill="none" stroke="#000" stroke-width="0.75"/>
-<polygon points="450.0,329.0 449.3,323.0 444.9,325.8" fill="#000"/>
+<polyline points="397.0,245.5 450.0,334.7" fill="none" stroke="#000" stroke-width="0.75"/>
+<polygon points="450.0,334.7 449.5,328.7 445.0,331.4" fill="#000"/>
+<polygon points="397.0,245.5 397.5,251.5 402.0,248.8" fill="#000"/>
 <polyline points="525.0,82.0 525.0,70.0" fill="none" stroke="#000" stroke-width="0.75"/>
 <polygon points="525.0,70.0 522.4,75.4 527.6,75.4" fill="#000"/>
 <polyline points="525.0,162.0 525.0,174.0" fill="none" stroke="#000" stroke-width="1.6"/>
@@ -438,14 +442,16 @@
 <text x="83.4" y="80.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">inc</text>
 <rect x="111.4" y="71.0" width="19.6" height="12" fill="#fff" stroke="none"/>
 <text x="113.4" y="80.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">ovr</text>
-<rect x="208.2" y="134.4" width="19.6" height="12" fill="#fff" stroke="none"/>
-<text x="210.2" y="143.4" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">sub</text>
+<rect x="208.2" y="131.9" width="19.6" height="12" fill="#fff" stroke="none"/>
+<text x="210.2" y="140.9" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">sub</text>
 <rect x="235.4" y="61.9" width="19.6" height="12" fill="#fff" stroke="none"/>
 <text x="237.4" y="70.9" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">law</text>
-<rect x="235.4" y="79.1" width="19.6" height="12" fill="#fff" stroke="none"/>
-<text x="237.4" y="88.1" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">gov</text>
-<rect x="235.4" y="98.5" width="19.6" height="12" fill="#fff" stroke="none"/>
-<text x="237.4" y="107.5" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">law</text>
+<rect x="235.4" y="76.9" width="19.6" height="12" fill="#fff" stroke="none"/>
+<text x="237.4" y="85.9" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">gov</text>
+<rect x="235.4" y="94.0" width="19.6" height="12" fill="#fff" stroke="none"/>
+<text x="237.4" y="103.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">law</text>
+<rect x="304.6" y="309.7" width="61.2" height="12" fill="#fff" stroke="none"/>
+<text x="306.6" y="318.7" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">law* / ovr*</text>
 <rect x="66.4" y="163.0" width="19.6" height="12" fill="#fff" stroke="none"/>
 <text x="68.4" y="172.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">inc</text>
 <rect x="235.4" y="122.7" width="19.6" height="12" fill="#fff" stroke="none"/>
@@ -456,8 +462,8 @@
 <text x="410.6" y="261.8" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">law*</text>
 <rect x="408.6" y="227.3" width="24.8" height="12" fill="#fff" stroke="none"/>
 <text x="410.6" y="236.3" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">law*</text>
-<rect x="408.6" y="278.3" width="24.8" height="12" fill="#fff" stroke="none"/>
-<text x="410.6" y="287.3" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">law*</text>
+<rect x="398.1" y="285.1" width="50.8" height="12" fill="#fff" stroke="none"/>
+<text x="400.1" y="294.1" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">law / ovr</text>
 <rect x="502.4" y="71.0" width="19.6" height="12" fill="#fff" stroke="none"/>
 <text x="504.4" y="80.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">ovr</text>
 <rect x="502.4" y="163.0" width="19.6" height="12" fill="#fff" stroke="none"/>
@@ -498,5 +504,5 @@
 <text x="206.0" y="460.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">edge class: by law</text>
 <polyline points="346.0,456.0 368.0,456.0" fill="none" stroke="#888" stroke-width="1.2"/>
 <text x="374.0" y="460.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">annotation, not a dependency</text>
-<text x="10.0" y="479.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">inc incorporates; sub subject to; gov governed by; law implied by law; ovr overrides; * conditional (from the stand-in)</text>
+<text x="10.0" y="479.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-anchor="start" fill="#000">inc incorporates; sub subject to; gov governed by; law implied by law; ovr overrides; * conditional</text>
 </svg>

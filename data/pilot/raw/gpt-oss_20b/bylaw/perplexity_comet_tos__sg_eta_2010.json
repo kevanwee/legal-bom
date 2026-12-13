@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "perplexity_comet_tos__sg_eta_2010",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "cbe5c6e35b00b1c28771151a67d33fd930e6f2016b2555a5b46a39baa68dbde6",
+ "response": "{\"applies\":\"Y\",\"reason\":\"The Electronic Transactions Act 2010 applies to contracts formed electronically in Singapore, and the Browser Terms constitute an electronic contract between the consumer and Perplexity, so the law applies to the contract by force of law.\"}",
+ "thinking_chars": 414,
+ "done_reason": "stop",
+ "error": null
+}

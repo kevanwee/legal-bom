@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "label",
+ "key": "n062",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "9f524c86a6ea16ed45fb777a689087dd4e7dfdf953ed6bb3ae5c93565f7ab92a",
+ "response": "{\"dependency\":\"Y\",\"target\":\"perplexity_aup_current\",\"type\":\"subject_to\"}",
+ "thinking_chars": 460,
+ "done_reason": "stop",
+ "error": null
+}

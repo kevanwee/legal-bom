@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "bylaw",
+ "key": "shopify_storefront_agent_policy__sg_ucta_1977",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "e0b7b432547963f23c320a24233d54ad57715201c84fdf7f9b2728da9f4ebf6b",
+ "response": "{\"applies\":\"Y\",\"reason\":\"The Singapore Unfair Contract Terms Act 1977 applies to any contract between a consumer and a merchant in Singapore, including the Shopify storefront agent instructions, by force of law.\"}",
+ "thinking_chars": 621,
+ "done_reason": "stop",
+ "error": null
+}

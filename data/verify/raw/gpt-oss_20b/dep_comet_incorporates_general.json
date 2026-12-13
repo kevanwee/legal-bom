@@ -1,0 +1,18 @@
+{
+ "model": "gpt-oss:20b",
+ "kind": "adversary",
+ "key": "dep_comet_incorporates_general",
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192,
+  "num_predict": 4096,
+  "num_gpu": 0
+ },
+ "think": "low",
+ "prompt_sha256": "aacd6a570ef02d7dd6df6fe6e2e469b195c4d261b6a4ceeeada740d7a9aac907",
+ "response": "{\"dispute\":\"N\",\"argument\":\"The evidence explicitly states that the General Terms are incorporated into the Browser Terms by reference, which is the definition of an incorporates relationship; the direction and target are correct, and no conditionality is omitted that would invalidate the entry.\"}",
+ "thinking_chars": 898,
+ "done_reason": "stop",
+ "error": null
+}
