@@ -272,7 +272,7 @@ class ShippedResults(unittest.TestCase):
             errs, how = lbom.validate(bom)
             self.assertEqual(errs, [], how)
         self.assertEqual(lbom.diff(b26, b27), json_load(HOME / "outputs" / "scenario_diff.json"))
-        m = lbom.match_b2(json_load(HOME / "data" / "candidates_scenario.json"), scn)
+        m = lbom.match_b2(json_load(HOME / "data" / "candidates_scenario.json"), json_load(HOME / "data" / "b2_frozen.json"))
         self.assertEqual(json.loads(json.dumps(m)), json_load(HOME / "data" / "discovery_vs_b2.json"))  # tuples -> lists
         self.assertEqual(lbom.candidate_diff(json_load(HOME / "data" / "candidates_general_2026.json"),
                                              json_load(HOME / "data" / "candidates_general_2027.json")),
@@ -332,9 +332,10 @@ class RealScenario(unittest.TestCase):
 
     @unittest.skipUnless(REAL_BOM.exists(), "outputs/scenario.cdx.json not built yet")
     def test_annotation_and_conditional(self):
-        """22 dependencies (19 B2, 3 marked "Added in round 9") plus 1 annotation in both bills; the annotation is
-        outside dependsOn; conditional: every edge from the stand-in except the one cfg makes unconditional
-        (CPFTA s 3), plus the General Terms CPFTA edges B2 states a condition for; the summary shows them."""
+        """22 dependencies plus 1 annotation in both bills (round 10: two General Terms -> CPFTA edges dropped,
+        the cardholder agreement edge added); the annotation is outside dependsOn; conditional: every edge
+        from the stand-in except the one cfg makes unconditional (CPFTA s 3), plus the General Terms CPFTA
+        override B2 states a condition for; the summary shows them."""
         import json
         home = REAL_BOM.parent.parent
         for path in (REAL_BOM, home / "outputs" / "scenario_2027-01-01.cdx.json"):
@@ -345,14 +346,14 @@ class RealScenario(unittest.TestCase):
             deps = {d["ref"]: d["dependsOn"] for d in bom["dependencies"]}
             self.assertEqual(deps["shopify_terms_of_service"], [])
             stand = {c["bom-ref"] for c in bom["components"] if lbom.prop(c, "lbom:status") == "stand_in"}
-            uncond = {("merchant_terms_of_sale_standin", "sg_cpfta_2003", "implied_by_law")}
+            uncond = {("merchant_terms_of_sale_standin", "sg_cpfta_2003", "regulated_by")}
             gt_cpfta = {e for e in lbom.edges(bom) if "sg_cpfta_2003" in e[:2] and "perplexity_general_terms" in e[0] + e[1]}
-            self.assertEqual(len(gt_cpfta), 2)
+            self.assertEqual(len(gt_cpfta), 1)
             self.assertEqual(set(lbom.conditional_edges(bom)), ({e for e in lbom.edges(bom) if e[0] in stand} - uncond) | gt_cpfta)
-            self.assertEqual(len(lbom.conditional_edges(bom)), 4)
+            self.assertEqual(len(lbom.conditional_edges(bom)), 3)
             md = lbom.render_markdown(bom)
             self.assertIn("22 dependencies and 1 annotation(s)", md)
-            self.assertEqual(md.count("conditional)"), 4)
+            self.assertEqual(md.count("conditional)"), 3)
 
     @unittest.skipUnless(REAL_BOM.exists(), "outputs/scenario.cdx.json not built yet")
     def test_t2_three_states(self):
@@ -368,8 +369,9 @@ class RealScenario(unittest.TestCase):
 
     @unittest.skipUnless(REAL_BOM.exists(), "outputs/scenario.cdx.json not built yet")
     def test_basis_attribute(self):
-        """Round 9: every dependency carries lbom:basis; exactly the Comet privacy override and the MAS-to-ABS
-        reference disagree with their class, in both bills; class counts are unchanged in kind."""
+        """Every dependency carries lbom:basis. Basis and class disagree only on the Comet privacy override and the
+        MAS-to-ABS reference, in both bills; the two regulated_by edges (stand-in -> CPFTA, cardholder agreement ->
+        MAS EUPG) are by_law with a legislation or regulatory basis, so they agree."""
         import json
         home = REAL_BOM.parent.parent
         for path, privacy in ((REAL_BOM, "dep_comet_overrides_general_privacy"),
@@ -377,7 +379,10 @@ class RealScenario(unittest.TestCase):
             bom = json.loads(path.read_text(encoding="utf-8"))
             recs = [json.loads(p["value"]) for c in bom["components"] for p in c["properties"] if p["name"] == "lbom:basis"]
             self.assertEqual(len(recs), len(lbom.edges(bom)))
-            self.assertEqual({r["id"] for r in recs if not r["class_agrees"]}, {privacy, "dep_payment_abs_code"})
+            self.assertEqual({r["id"] for r in recs if not r["class_agrees"]},
+                             {privacy, "dep_payment_abs_code"})
+            card = next(r for r in recs if r["id"] == "dep_cardholder_agreement_mas_eupg")
+            self.assertEqual((card["evidential_basis"], card["evidenced_in"]), ("regulatory", "mas_eupg"))
             self.assertTrue({r["evidential_basis"] for r in recs} <= {"contract", "legislation", "regulatory", "other"})
 
 
@@ -440,6 +445,17 @@ class Round9(unittest.TestCase):
         self.assertEqual((r["evidential_basis"], r["class_agrees"]), ("regulatory", False))
         r = lbom.basis_record({"id": "z", "from": "t", "to": "law", "relation": "overrides", "edge_class": "by_law"}, kinds)
         self.assertEqual((r["evidential_basis"], r["class_agrees"]), ("contract", False))
+
+    def test_regulated_by(self):
+        """regulated_by is a by-law type: contract -> law, evidenced in the law, and set only by a cfg override."""
+        self.assertEqual(lbom.EDGE_CLASS["regulated_by"], "by_law")
+        r = lbom.basis_record({"id": "r", "from": "t", "to": "g", "relation": "regulated_by", "edge_class": "by_law"},
+                              {"t": "contract_terms", "g": "regulatory_guidance"})
+        self.assertEqual((r["evidenced_in"], r["evidential_basis"], r["class_agrees"]), ("g", "regulatory", True))
+        cur = {d["id"]: d for d in json_load(HOME / "data" / "scenario.json")["dependencies"]}
+        for i, to in (("dep_merchant_cpfta", "sg_cpfta_2003"), ("dep_cardholder_agreement_mas_eupg", "mas_eupg")):
+            self.assertEqual((cur[i]["relation"], cur[i]["edge_class"], cur[i]["to"]), ("regulated_by", "by_law", to))
+            self.assertIn("relation_override", cur[i])
 
     def test_quoted_segments_and_numbers(self):
         self.assertEqual(lbom.quoted_segments('s 14(2): "The Terms of Service (the "General Terms"), are incorporated here." (same)'),
@@ -524,6 +540,34 @@ class Round9(unittest.TestCase):
         self.assertEqual((g["dependency_Y_N"]["n"], g["dependency_Y_N"]["raw_agreement"]), (3, 0.667))  # row 4 uncoded in b
         self.assertEqual((g["type_where_both_Y"]["n"], g["type_where_both_Y"]["raw_agreement"]), (2, 0.5))
         self.assertEqual((g["by_law_Y_N"]["n"], g["by_law_Y_N"]["raw_agreement"], g["by_law_Y_N"]["kappa"]), (2, 0.5, 0.0))
+
+    def test_frozen_b2_matches_unrevised_rows(self):
+        """data/b2_frozen.json (B2 as scored) equals today's B2 on every row not revised or added since."""
+        cur = {d["id"]: d for d in json_load(HOME / "data" / "scenario.json")["dependencies"]}
+        frozen = json_load(HOME / "data" / "b2_frozen.json")["dependencies"]
+        self.assertEqual(sum(d["confirmed"] and not d.get("annotation") for d in frozen), 19)
+        for d in frozen:
+            c = cur.get(d["id"])
+            if c and not c.get("revised_in") and c.get("confirmed"):
+                self.assertEqual((c["from"], c["to"], c["relation"]), (d["from"], d["to"], d["relation"]), d["id"])
+        self.assertEqual(cur["dep_merchant_cpfta"]["relation"], "regulated_by")
+        self.assertEqual(next(d for d in frozen if d["id"] == "dep_merchant_cpfta")["relation"], "implied_by_law")
+        self.assertFalse(cur["dep_general2026_cpfta"]["confirmed"])
+
+    def test_gptoss_stale_cache(self):
+        import gptoss, json, tempfile
+        with tempfile.TemporaryDirectory() as d:
+            old = gptoss.RAW["adversary"]
+            gptoss.RAW["adversary"] = Path(d)
+            try:
+                (Path(d) / "e.json").write_text(json.dumps({"prompt_sha256": "0" * 64, "response": "{}"}), encoding="utf-8")
+                self.assertTrue(gptoss.ask("adversary", "e", "a changed prompt", live=False)["stale"])
+                import hashlib
+                (Path(d) / "e.json").write_text(json.dumps({"prompt_sha256": hashlib.sha256(b"same").hexdigest(),
+                                                           "response": "{}"}), encoding="utf-8")
+                self.assertNotIn("stale", gptoss.ask("adversary", "e", "same", live=False))
+            finally:
+                gptoss.RAW["adversary"] = old
 
     def test_gptoss_parsing(self):
         import gptoss

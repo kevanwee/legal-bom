@@ -22,7 +22,7 @@ This is research code and data, not legal advice.
 | `code/lbom.py` | The tool: capture, re-fetch, discovery, BOM build, diff, verifier, validation, rendering, tables, and `rebuild-all` |
 | `code/test_lbom.py` | Tests |
 | `data/scenario_config.json` | Engineering settings: layers, short version labels, capture files, hold-backs, the 2027 bill, and the recorded author decisions (an advisory override, an advisory's effective date, the conditional and unconditional marks, one evidence-as-row rule) |
-| `data/scenario.json` | The 2026 bill's input: 18 components, the evidenced dependencies (B2 plus the added ones), 15 advisories |
+| `data/scenario.json` | The 2026 bill's input: 19 components, the evidenced dependencies (B2 plus the added ones), 15 advisories |
 | `data/scenario_2027-01-01.json` | The 2027 bill's input, derived from `scenario.json` by one rule (below) |
 | `data/candidates_*.json` | Candidate dependencies proposed by discovery (unconfirmed) |
 | `data/discovery_vs_b2.json` | Discovery scored against the reference set (B2) |
@@ -95,41 +95,52 @@ change at any time, so its text hash may stop matching. The Wayback captures sho
 
 ## What the Bills Contain
 
-- **Components.** There are 18, in three layers (agent, merchant, law).
+- **Components.** There are 19, in three layers (agent, merchant, law).
   - 11 are captured with a text hash.
-  - 6 are referenced but not captured (current AUP, Refunds Policy, Comet Privacy Notice, JAMS
-    Rules, California law, ABS Code of Practice).
+  - 7 are referenced but not captured (current AUP, Refunds Policy, Comet Privacy Notice, JAMS
+    Rules, California law, ABS Code of Practice, and the consumer's cardholder agreement with the
+    card issuer). They have no hash. The bill marks each with `lbom:capture` = "not captured: no
+    text, no hash", and the summaries print "referenced (not captured)". The cardholder agreement's
+    version is "unknown".
   - 1 is a labelled stand-in: the merchant's terms of sale.
 - **Dependencies.** Each bill has 22 dependencies plus 1 annotation.
-  - 19 are relations in the reference set (B2) with quoted evidencing words: incorporates,
-    subject_to, governed_by, implied_by_law or overrides. Their "confirmed" flag was set from that
+  - Each is a relation in the reference set (B2) with quoted evidencing words. The types are
+    incorporates, subject_to, governed_by, implied_by_law, overrides and regulated_by.
+    `regulated_by` means that a statute or regulator governs the contract or its performance without
+    writing terms into it. It runs from the contract to the law, as `implied_by_law` does. The "confirmed" flag was set from that
     set, which an AI research assistant compiled (see Evaluation Protocol).
-  - 3 were added on 13 December 2026, after the author's review of the Consumer Protection (Fair
-    Trading) Act 2003 (CPFTA):
-    - the Perplexity General Terms implied by law to the CPFTA;
-    - the CPFTA's anti-contracting-out provision (s 35) overriding the merchant terms;
-    - the same override on the General Terms.
-    They are rows in B2 marked "Added in round 9", with their 2027 counterparts, and carry
-    `added_by`. Every score against B2 leaves them out, so B2 stays the 19 edges it was.
+  - B2 was revised on 13 December 2026, after the author's review:
+    - two edges were added on the Consumer Protection (Fair Trading) Act 2003 (CPFTA): its
+      anti-contracting-out provision (s 35(1)) overriding the merchant terms, and the same override
+      on the General Terms. B2 records that s 35 does not reach the CPFTA's Part 3 remedies;
+    - the stand-in merchant terms → CPFTA edge was retyped from implied_by_law to regulated_by
+      (CPFTA Part 2, ss 3(a), 6(1) and 7(5));
+    - the two General Terms → CPFTA edges added earlier were dropped;
+    - one edge was added: the cardholder agreement is regulated by the MAS E-Payments User Protection
+      Guidelines (EUPG) (para 2.1, "account agreement", and paras 4.1–4.2). No captured contract
+      names the cardholder agreement; the EUPG presupposes it, and the bill records that note.
+    B2 types these two edges subject_to. The author's decision to retype them regulated_by is
+    recorded in `data/scenario_config.json` (`relation_overrides`) and in each edge's
+    `relation_override`.
   - Each has an edge class: express (incorporates, subject_to, governed_by) or by_law
-    (implied_by_law, overrides). The count is express 12, by_law 10 (it was 12 and 7 before the
-    three additions).
+    (implied_by_law, overrides, regulated_by). By type: incorporates 8, implied_by_law 4, overrides 4,
+    subject_to 2, governed_by 2, regulated_by 2. By class: express 12, by_law 10.
   - Each also carries an `lbom:basis` property, which records two attributes separately:
     - the relation type;
     - the evidential basis: the kind of document whose words evidence the edge (contract,
       legislation, regulatory or other).
 
-    The counts are contract 12, legislation 8 and regulatory 2. In two edges the basis and the class
-    disagree:
+    The basis is the kind of the document that holds the evidencing words. When the source has no
+    text (the stand-in or an uncaptured document), that is the target. The counts are contract 12,
+    legislation 7 and regulatory 3. In two edges the basis and the class disagree:
     - the Comet privacy-notice override is class by_law, but its basis is contract;
     - the MAS reference to the ABS Code is class express, but its basis is regulatory.
   - A relation that touches a document marked as context only (the Shopify Terms, which bind the
     merchant, not the consumer) is recorded as an `lbom:annotation`, outside the dependency graph.
-  - Four dependencies in each bill are marked `conditional`:
+  - Three dependencies in each bill are marked `conditional`:
     - two whose source is the stand-in merchant terms. They have no evidencing words of their own;
       their evidence is the statute's words.
-    - two between the General Terms and the CPFTA. They depend on whether Perplexity is a
-      "supplier" for a free service.
+    - the s 35(1) override on the General Terms, for which B2 states a condition.
 
     The stand-in's CPFTA edge is unconditional, because CPFTA s 3 makes it turn on residence, not on
     the governing law.
@@ -185,6 +196,9 @@ dependencies, "B2".
 
 - **The merchant's terms are a stand-in.** No real merchant's terms were captured. Two of the three
   edges from them are conditional.
+- **B2 scores are frozen.** Every score against B2 uses `data/b2_frozen.json`, B2 as it stood
+  before the 13 December 2026 revisions. Rows added or revised since are not scored, so the
+  discovery scores, Table 2 and the agreement figures are unchanged.
 - **No human coder.** The same AI research assistant compiled the components, the dependencies
   and the advisories. The evaluation measures discovery against that model-compiled set, and
   against two more sets compiled by language models (see Local-Model Pilot). Agreement between
@@ -192,8 +206,8 @@ dependencies, "B2".
   with an agreement check.
 - **The counts are specific to this scenario.** They are not a measure of how many documents agent
   transactions involve in general.
-  - The 18 components count two versions of the Perplexity General Terms separately. Counted
-    once, there are 17 documents; if the two AUP entries are also counted once, there are 16.
+  - The 19 components count two versions of the Perplexity General Terms separately. Counted
+    once, there are 18 documents; if the two AUP entries are also counted once, there are 17.
   - One component, California law, is a body of law named by a term, not a document.
 - **The diff compares dependency targets.** A row swapped for its counterpart on the same pair of
   documents is not reported. The two General Terms versions are separate components, so the
@@ -319,9 +333,11 @@ verbatim cannot match.
 
 The CPFTA capture includes s 35 (version from 1 November 2022), as a third raw file.
 
-**Adversarial** (`outputs/verify/adversary.json`). gpt-oss:20b argued against each of 29 distinct
-edges across both bills and disputed 24. Its arguments are recorded as data only. It decides
-nothing, and several of its arguments are plainly wrong.
+**Adversarial** (`outputs/verify/adversary.json`). gpt-oss:20b argued against 27 of the 28
+distinct edges across both bills and disputed 22. Its arguments are recorded as data only. It
+decides nothing, and several of its arguments are plainly wrong. Six answers are marked `stale`:
+those edges were revised after the model answered, and the model is no longer available locally to
+ask again. The cardholder agreement edge was never put to it.
 
 **Limits of the pilot.**
 - Both labelled sets are drawn only from passages that passed a regex name filter, which favours

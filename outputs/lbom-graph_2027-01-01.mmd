@@ -23,6 +23,7 @@ graph LR
     merchant_terms_of_sale_standin["Merchant storefront terms of service and refund policy (STAND-IN) [stand_in]<br/>n/a (stand-in)"]
     shopify_terms_of_service["Shopify Terms of Service (merchant-facing)<br/>Last updated on: October 20, 2026"]
     shopify_storefront_agent_policy["Shopify storefront agent instructions (robots.txt / agents.md)<br/>retrieved 10 Dec 2026"]
+    cardholder_agreement["Card issuer's terms and conditions for the consumer's Singapore-issued card (the EUPG's 'account agreement') [referenced]<br/>unknown"]
   end
   scenario --> perplexity_comet_tos
   scenario --> merchant_terms_of_sale_standin
@@ -36,16 +37,16 @@ graph LR
   perplexity_general_terms_2027_01_01 -->|incorporates| perplexity_refunds_policy
   perplexity_general_terms_2027_01_01 -->|incorporates| jams_rules
   perplexity_general_terms_2027_01_01 -->|governed_by| california_law
-  perplexity_general_terms_2027_01_01 -->|implied_by_law| sg_cpfta_2003
   perplexity_general_terms_2027_01_01 -->|implied_by_law| sg_ucta_1977
   perplexity_aup_2027_01_01 -->|incorporates| perplexity_general_terms_2027_01_01
   merchant_terms_of_sale_standin -->|implied_by_law| sg_soga_1979
   merchant_terms_of_sale_standin -->|implied_by_law| sg_eta_2010
-  merchant_terms_of_sale_standin -->|implied_by_law| sg_cpfta_2003
+  merchant_terms_of_sale_standin -->|regulated_by| sg_cpfta_2003
   sg_ucta_1977 -->|overrides| california_law
   sg_cpfta_2003 -->|overrides| merchant_terms_of_sale_standin
   sg_cpfta_2003 -->|overrides| perplexity_general_terms_2027_01_01
   mas_eupg -->|subject_to| abs_credit_card_code
+  cardholder_agreement -->|regulated_by| mas_eupg
   adv_floating_incorporation{{"adv_floating_incorporation: exploitable"}}
   adv_floating_incorporation -.-> perplexity_comet_tos
   adv_floating_incorporation -.-> perplexity_general_terms_2026_01_23

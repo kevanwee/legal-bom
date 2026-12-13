@@ -190,16 +190,6 @@
     "c": "pass"
    },
    {
-    "id": "dep_general2026_cpfta",
-    "evidenced_in": "sg_cpfta_2003",
-    "a": "pass",
-    "found_in": [
-     "sg_cpfta_2003"
-    ],
-    "b": "pass",
-    "c": "pass"
-   },
-   {
     "id": "dep_cpfta_overrides_merchant",
     "evidenced_in": "sg_cpfta_2003",
     "a": "pass",
@@ -231,6 +221,16 @@
    },
    {
     "id": "dep_payment_abs_code",
+    "evidenced_in": "mas_eupg",
+    "a": "pass",
+    "found_in": [
+     "mas_eupg"
+    ],
+    "b": "pass",
+    "c": "pass"
+   },
+   {
+    "id": "dep_cardholder_agreement_mas_eupg",
     "evidenced_in": "mas_eupg",
     "a": "pass",
     "found_in": [
@@ -412,11 +412,11 @@
     "c": "pass"
    },
    {
-    "id": "dep_general2027_cpfta",
-    "evidenced_in": "sg_cpfta_2003",
+    "id": "dep_cardholder_agreement_mas_eupg",
+    "evidenced_in": "mas_eupg",
     "a": "pass",
     "found_in": [
-     "sg_cpfta_2003"
+     "mas_eupg"
     ],
     "b": "pass",
     "c": "pass"

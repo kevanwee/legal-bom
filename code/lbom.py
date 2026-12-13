@@ -379,6 +379,7 @@ def build(scn, base=HOME):
     comps, props_by = [], {}
     deps = {c["id"]: [] for c in scn["components"]}
     kinds = {c["id"]: c["kind"] for c in scn["components"]}
+    no_text = {c["id"] for c in scn["components"] if not c.get("capture") and not c.get("sha256")}
     for d in scn.get("dependencies", []):
         if d.get("confirmed") is True and d.get("annotation"):  # recorded, but not a dependency
             props_by.setdefault(d["from"], []).append(_prop("lbom:annotation", json.dumps(
@@ -388,11 +389,11 @@ def build(scn, base=HOME):
                 deps[d["from"]].append(d["to"])
             props_by.setdefault(d["from"], []).append(_prop("lbom:dependency", json.dumps(
                 {k: d.get(k) for k in ("id", "relation", "edge_class", "edge_class_review", "conditional",
-                                                    "unconditional_basis", "to", "evidence", "pinpoint", "added_by")
+                                                    "unconditional_basis", "relation_override", "to", "evidence", "pinpoint", "added_by")
                  if d.get(k)},
                 ensure_ascii=False)))
-            if d.get("edge_class") and d["from"] in kinds and d["to"] in kinds and kinds[evidenced_in(d)] in BASIS_OF_KIND:
-                props_by[d["from"]].append(_prop("lbom:basis", json.dumps(basis_record(d, kinds), ensure_ascii=False)))
+            if d.get("edge_class") and d["from"] in kinds and d["to"] in kinds and kinds[evidenced_in(d, no_text)] in BASIS_OF_KIND:
+                props_by[d["from"]].append(_prop("lbom:basis", json.dumps(basis_record(d, kinds, no_text), ensure_ascii=False)))
     for c in scn["components"]:
         cap = json.loads((base / c["capture"]).read_text(encoding="utf-8")) if c.get("capture") else {}
         digest = c.get("sha256") or cap.get("text_sha256")
@@ -413,7 +414,7 @@ def build(scn, base=HOME):
                 refs.append({"type": "evidence", "url": f["source_url"], "comment": "captured copy"})
         if refs:
             comp["externalReferences"] = refs
-        props = [_prop("lbom:kind", c["kind"])]
+        props = [_prop("lbom:kind", c["kind"])] + ([] if digest else [_prop("lbom:capture", "not captured: no text, no hash")])
         for k in ("layer", "status", "version_note"):
             if c.get(k):
                 props.append(_prop(f"lbom:{k}", c[k]))
@@ -506,11 +507,13 @@ def prop(comp, name):
 
 # ------------------------------------------------- scenario from sources.md (Part B)
 
-RELATIONS = ("incorporates", "subject_to", "governed_by", "implied_by_law", "overrides")
+# regulated_by (round 10): a statute or regulator governs the contract or its performance without writing
+# terms into it. It runs contract -> law, like implied_by_law. B2 has no such type; cfg relation_overrides sets it.
+RELATIONS = ("incorporates", "subject_to", "governed_by", "implied_by_law", "overrides", "regulated_by")
 # Edge class per relation (TASKS.md Revision 3 B). A B2 row touching a B1 "CONTEXT ONLY" component, or whose
 # relation text says "context", is not a dependency: it is recorded as an annotation (review-v3 A5).
 EDGE_CLASS = {"incorporates": "express", "subject_to": "express", "governed_by": "express",
-              "implied_by_law": "by_law", "overrides": "by_law"}
+              "implied_by_law": "by_law", "overrides": "by_law", "regulated_by": "by_law"}
 STATES = ("not_affected", "under_investigation", "affected")  # longest first: "affected" is a suffix
 # Second attribute (round 9): the evidential basis of an edge is the kind of the document whose words
 # evidence it. The edge class above stays derived from the relation, so earlier counts stay comparable.
@@ -520,16 +523,17 @@ BASIS_OF_KIND = {"contract_terms": "contract", "policy": "contract", "notice": "
 CLASS_BASES = {"express": {"contract"}, "by_law": {"legislation", "regulatory"}}  # bases each class presumes
 
 
-def evidenced_in(d):
-    """The component whose words evidence an edge: the law for implied_by_law (the statute applies to the
-    contract), the source otherwise (the clause or provision that creates the relation)."""
-    return d["to"] if d["relation"] == "implied_by_law" else d["from"]
+def evidenced_in(d, no_text=()):
+    """The component whose words evidence an edge: the law for implied_by_law and regulated_by (the law
+    applies to the contract); the target when the source has no text of its own (a stand-in or an uncaptured document,
+    in no_text); the source otherwise (the clause or provision that creates the relation)."""
+    return d["to"] if d["relation"] in ("implied_by_law", "regulated_by") or d["from"] in no_text else d["from"]
 
 
-def basis_record(d, kinds):
-    basis = BASIS_OF_KIND[kinds[evidenced_in(d)]]
-    return {"id": d["id"], "evidential_basis": basis, "relation_type": d["relation"], "evidenced_in": evidenced_in(d),
-            "class_agrees": basis in CLASS_BASES[d["edge_class"]]}
+def basis_record(d, kinds, no_text=()):
+    basis = BASIS_OF_KIND[kinds[evidenced_in(d, no_text)]]
+    return {"id": d["id"], "evidential_basis": basis, "relation_type": d["relation"], "evidenced_in": evidenced_in(d, no_text),
+            "class_agrees": basis in CLASS_BASES[d["edge_class"]], **({"note": d["basis_note"]} if d.get("basis_note") else {})}
 
 
 def md_table(md, heading):
@@ -578,20 +582,26 @@ def scenario_from_sources(md, cfg):
     deps, prev_evidence = [], None
     for r in md_table(md, "## B2. Dependencies"):
         ends = _ids_in(r["from → to"], ids)
-        rel = re.match(r"\s*(" + "|".join(RELATIONS) + r")\b", r["relation"])
+        rel = re.match(r"[\s*]*(" + "|".join(RELATIONS) + r")\b", r["relation"])  # B2 may bold a revised type
         evidence = r["exact evidencing words"]
         if evidence.lower().startswith("same words as above") and prev_evidence:
             evidence = prev_evidence
         prev_evidence = evidence
-        held = cfg.get("hold_back", {}).get(r["id"])
-        d = {"id": r["id"], "from": ends[0], "to": ends[1], "relation": rel.group(1) if rel else None,
+        held = cfg.get("hold_back", {}).get(r["id"]) or (
+            "B2: dropped in round 10" if "DROPPED" in r["pinpoint"] else None)
+        retype = cfg.get("relation_overrides", {}).get(r["id"])  # an author decision on the type (cfg)
+        d = {"id": r["id"], "from": ends[0], "to": ends[1], "relation": (retype or rel.group(1)) if rel else None,
              "relation_text": r["relation"], "evidence": evidence, "pinpoint": r["pinpoint"],
              "confirmed": bool(rel) and '"' in evidence and not held}
         if rel:
             if context & set(ends[:2]) or "context" in r["relation"]:
                 d["annotation"] = True
             else:
-                d["edge_class"] = EDGE_CLASS[rel.group(1)]
+                d["edge_class"] = EDGE_CLASS[d["relation"]]
+                if retype:
+                    d["relation_override"] = f"B2 type {rel.group(1)}; set to {retype} by author decision (cfg)"
+            if r["id"] in cfg.get("basis_notes", {}):
+                d["basis_note"] = cfg["basis_notes"][r["id"]]
             if r["id"] in cfg.get("edge_class_review", {}):
                 d["edge_class_review"] = cfg["edge_class_review"][r["id"]]
             if ends[0] in stand_ins and r["id"] in cfg.get("unconditional", {}):
@@ -600,8 +610,12 @@ def scenario_from_sources(md, cfg):
                 d["conditional"] = "source is a stand-in: no text, so no evidencing words of its own"
             elif r["id"] in cfg.get("conditional", {}):  # a condition B2 states in words (cfg records it)
                 d["conditional"] = cfg["conditional"][r["id"]]
-            if "Added in round 9" in r["pinpoint"]:  # not part of B2 as scored: B2 scores stay on the 19 edges
-                d["added_by"] = "B2 row marked \"Added in round 9\""
+            added = re.search(r"Added in round \d+", r["pinpoint"])
+            if added:  # not part of B2 as scored (data/b2_frozen.json)
+                d["added_by"] = f"B2 row marked \"{added.group(0)}\""
+            revised = re.search(r"Revised in round \d+", r["pinpoint"])
+            if revised:
+                d["revised_in"] = revised.group(0)
             cp = re.search(r"2027 counterpart of (\w+)", r["relation"])
             if cp:
                 d["counterpart_of"] = cp.group(1)
@@ -729,7 +743,7 @@ def verify_edges(scn, bom, base=HOME):
     for d in scn["dependencies"]:
         if not d.get("confirmed") or d.get("annotation"):
             continue
-        doc = evidenced_in(d)
+        doc = evidenced_in(d, {i for i, c in comps.items() if not c.get("capture")})
         r = {"id": d["id"], "evidenced_in": doc}
         texts = {i: json.loads((base / comps[i]["capture"]).read_text(encoding="utf-8"))["text"]
                  for i in dict.fromkeys([doc, d["to"] if doc == d["from"] else d["from"]]) if comps[i].get("capture")}
@@ -925,7 +939,7 @@ def render_markdown(bom):
         h = (c.get("hashes") or [{}])[0].get("content", "")[:12]
         deps, notes = labels.get(c["bom-ref"], ([], []))
         rows.append(f"| {c['name']} | {prop(c, 'lbom:layer') or ''} | {prop(c, 'lbom:kind') or ''} | "
-                    f"{prop(c, 'lbom:status') or ''} | {c.get('version', '')} | {f'`{h}`' if h else '-'} | "
+                    f"{prop(c, 'lbom:status') or ''}{' (not captured)' if prop(c, 'lbom:capture') and prop(c, 'lbom:status') != 'stand_in' else ''} | {c.get('version', '')} | {f'`{h}`' if h else '-'} | "
                     f"{', '.join(deps) or '-'} | {'; '.join(notes) or '-'} | {'; '.join(adv.get(c['bom-ref'], [])) or '-'} |")
     n_dep, n_ann = len(edges(bom)), len(annotations(bom))
     return "\n".join(rows) + f"\n\n{n_dep} dependencies and {n_ann} annotation(s). \"conditional\": the source is " \
@@ -1007,7 +1021,7 @@ def rebuild_all():
     _write("outputs/scenario_diff.json", json.dumps(diff(boms[""], boms["_2027-01-01"]), indent=1))
     cands = [c for p in caps for c in discover(json.loads(p.read_text(encoding="utf-8")))]
     _write("data/candidates_scenario.json", json.dumps(cands, indent=1, ensure_ascii=False))
-    _write("data/discovery_vs_b2.json", json.dumps(match_b2(cands, bills[""]), indent=1, ensure_ascii=False))
+    _write("data/discovery_vs_b2.json", json.dumps(match_b2(cands, _load("data/b2_frozen.json")), indent=1, ensure_ascii=False))
     gen = {}
     for year, cid in (("2026", "perplexity_general_terms_2026_01_23"), ("2027", "perplexity_general_terms_2027_01_01")):
         gen[year] = discover(_load(cfg["captures"][cid]))

@@ -40,9 +40,13 @@ def _post(path, body):
         return json.loads(r.read())
 
 
-def model_info():
-    """Tag and digest of each model from the local Ollama (the data behind `ollama list`). Without a
-    running Ollama, scoring from the cache uses the digests recorded with the cached run."""
+def model_info(live=False):
+    """Tag and digest of each model. Scoring from the cache uses the digests recorded with the cached run,
+    so it does not depend on which models the local Ollama holds now; a live run asks Ollama (the data
+    behind `ollama list`)."""
+    recorded = OUT / "results.json"
+    if not live and recorded.exists():
+        return json.loads(recorded.read_text(encoding="utf-8"))["models"]
     try:
         with urllib.request.urlopen(API + "/api/tags", timeout=30) as r:
             tags = {m["name"]: m["digest"] for m in json.loads(r.read())["models"]}
@@ -267,12 +271,12 @@ def score_all(cands, b2, sets, scn):
 def main(argv):
     cfg = json.loads((HOME / "data" / "scenario_config.json").read_text(encoding="utf-8"))
     scn = json.loads((HOME / "data" / "scenario.json").read_text(encoding="utf-8"))
-    info = model_info()
+    info = model_info(live=argv[1:2] == ["run"])
     if argv[1:2] == ["run"]:
         for m in MODELS:
             if info[m]:
                 run(m, cfg, scn)
-    b2 = b2_reference(scn)
+    b2 = b2_reference(json.loads((HOME / "data" / "b2_frozen.json").read_text(encoding="utf-8")))  # B2 as scored
     sets = {}
     for k, (lab, bl) in REFSETS.items():
         if (PILOT / lab).exists():

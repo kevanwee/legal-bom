@@ -1,7 +1,7 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:01068fec-474e-56df-b836-314b65ccd923",
+  "serialNumber": "urn:uuid:2ce4f010-c33f-5e84-a370-dbbdcae355dd",
   "version": 1,
   "metadata": {
     "timestamp": "2026-12-10T00:00:00Z",
@@ -200,14 +200,6 @@
         {
           "name": "lbom:basis",
           "value": "{\"id\": \"dep_ucta_controls_general_exclusions\", \"evidential_basis\": \"legislation\", \"relation_type\": \"implied_by_law\", \"evidenced_in\": \"sg_ucta_1977\", \"class_agrees\": true}"
-        },
-        {
-          "name": "lbom:dependency",
-          "value": "{\"id\": \"dep_general2026_cpfta\", \"relation\": \"implied_by_law\", \"edge_class\": \"by_law\", \"conditional\": \"B2 (round 9): depends on Perplexity being a \\\"supplier\\\" in a \\\"consumer transaction\\\" for a free service; see adv_cpfta_unconscionable_terms.\", \"to\": \"sg_cpfta_2003\", \"evidence\": \"Second Schedule para 13: \\\"Taking advantage of a consumer by including in an agreement terms or conditions that are harsh, oppressive or excessively one-sided so as to be unconscionable.\\\"\", \"pinpoint\": \"CPFTA s 4(d), Second Schedule para 13; connection rule s 3 (S70). **Added in round 9.** Whether Perplexity is a \\\"supplier\\\" in a \\\"consumer transaction\\\" for a free service is open (adv_cpfta_unconscionable_terms).\", \"added_by\": \"B2 row marked \\\"Added in round 9\\\"\"}"
-        },
-        {
-          "name": "lbom:basis",
-          "value": "{\"id\": \"dep_general2026_cpfta\", \"evidential_basis\": \"legislation\", \"relation_type\": \"implied_by_law\", \"evidenced_in\": \"sg_cpfta_2003\", \"class_agrees\": true}"
         }
       ]
     },
@@ -380,6 +372,10 @@
           "value": "policy"
         },
         {
+          "name": "lbom:capture",
+          "value": "not captured: no text, no hash"
+        },
+        {
           "name": "lbom:layer",
           "value": "agent"
         },
@@ -404,6 +400,10 @@
         {
           "name": "lbom:kind",
           "value": "policy"
+        },
+        {
+          "name": "lbom:capture",
+          "value": "not captured: no text, no hash"
         },
         {
           "name": "lbom:layer",
@@ -438,6 +438,10 @@
           "value": "policy"
         },
         {
+          "name": "lbom:capture",
+          "value": "not captured: no text, no hash"
+        },
+        {
           "name": "lbom:layer",
           "value": "agent"
         },
@@ -470,6 +474,10 @@
           "value": "arbitral_rules"
         },
         {
+          "name": "lbom:capture",
+          "value": "not captured: no text, no hash"
+        },
+        {
           "name": "lbom:layer",
           "value": "agent"
         },
@@ -496,6 +504,10 @@
           "value": "foreign_law"
         },
         {
+          "name": "lbom:capture",
+          "value": "not captured: no text, no hash"
+        },
+        {
           "name": "lbom:layer",
           "value": "law"
         },
@@ -520,6 +532,10 @@
         {
           "name": "lbom:kind",
           "value": "contract_terms"
+        },
+        {
+          "name": "lbom:capture",
+          "value": "not captured: no text, no hash"
         },
         {
           "name": "lbom:layer",
@@ -551,11 +567,11 @@
         },
         {
           "name": "lbom:dependency",
-          "value": "{\"id\": \"dep_merchant_cpfta\", \"relation\": \"implied_by_law\", \"edge_class\": \"by_law\", \"unconditional_basis\": \"CPFTA s 3 (S70): Part 2 applies where the supplier or consumer is resident in Singapore, or the offer or acceptance is made in or sent from Singapore, so this edge does not depend on the governing law of the merchant contract (round 9, coordinator, 13 Dec 2026).\", \"to\": \"sg_cpfta_2003\", \"evidence\": \"Second Schedule para 13: \\\"Taking advantage of a consumer by including in an agreement terms or conditions that are harsh, oppressive or excessively one-sided so as to be unconscionable.\\\"\", \"pinpoint\": \"CPFTA s 4(d), Second Schedule para 13; connection rule s 3 (S70). **Round 9: now unconditional.** Part 2 applies where \\\"the supplier or consumer is resident in Singapore\\\" (s 3(a)), so the edge holds whatever the governing law of the merchant contract.\"}"
+          "value": "{\"id\": \"dep_merchant_cpfta\", \"relation\": \"regulated_by\", \"edge_class\": \"by_law\", \"unconditional_basis\": \"CPFTA s 3 (S70): Part 2 applies where the supplier or consumer is resident in Singapore, or the offer or acceptance is made in or sent from Singapore, so this edge does not depend on the governing law of the merchant contract (round 9, coordinator, 13 Dec 2026).\", \"relation_override\": \"B2 type subject_to; set to regulated_by by author decision (cfg)\", \"to\": \"sg_cpfta_2003\", \"evidence\": \"Second Schedule para 13: \\\"Taking advantage of a consumer by including in an agreement terms or conditions that are harsh, oppressive or excessively one-sided so as to be unconscionable.\\\"\", \"pinpoint\": \"CPFTA s 4(d), Second Schedule para 13; connection rule s 3 (S70). **Round 9: now unconditional.** Part 2 applies where \\\"the supplier or consumer is resident in Singapore\\\" (s 3(a)), so the edge holds whatever the governing law of the merchant contract. **Revised in round 10.** Part 2 implies no term. It gives the consumer a right of action (s 6(1)) and the court remedies, including \\\"make an order varying the contract between the supplier and the consumer\\\" (s 7(5)(e)) (S77). The relation is therefore subject_to, not implied_by_law. Part 3 (ss 13–18, non-conforming goods; the brief's \\\"Part 3A\\\" is investigation powers) is **not** a better basis for this edge. It too gives remedies only (repair, replacement, reduction, rescission: s 14(2)). The terms it enforces are the express terms and the SOGA implied terms (s 13(4)(a)), which dep_merchant_implied_soga already records. It has no residence connection rule like s 3. And s 35 does not apply to it (s 13(5)(c)). If the author wants the goods-quality remedies shown, add a separate conditional edge (merchant_terms_of_sale_standin → sg_cpfta_2003, subject_to, CPFTA s 14(1)–(2)), conditional on Singapore law governing the sale.\"}"
         },
         {
           "name": "lbom:basis",
-          "value": "{\"id\": \"dep_merchant_cpfta\", \"evidential_basis\": \"legislation\", \"relation_type\": \"implied_by_law\", \"evidenced_in\": \"sg_cpfta_2003\", \"class_agrees\": true}"
+          "value": "{\"id\": \"dep_merchant_cpfta\", \"evidential_basis\": \"legislation\", \"relation_type\": \"regulated_by\", \"evidenced_in\": \"sg_cpfta_2003\", \"class_agrees\": true}"
         }
       ]
     },
@@ -843,7 +859,7 @@
         },
         {
           "name": "lbom:dependency",
-          "value": "{\"id\": \"dep_cpfta_overrides_merchant\", \"relation\": \"overrides\", \"edge_class\": \"by_law\", \"to\": \"merchant_terms_of_sale_standin\", \"evidence\": \"\\\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\\\"\", \"pinpoint\": \"CPFTA s 35(1) (S70). **Added in round 9.**\", \"added_by\": \"B2 row marked \\\"Added in round 9\\\"\"}"
+          "value": "{\"id\": \"dep_cpfta_overrides_merchant\", \"relation\": \"overrides\", \"edge_class\": \"by_law\", \"to\": \"merchant_terms_of_sale_standin\", \"evidence\": \"\\\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\\\"\", \"pinpoint\": \"CPFTA s 35(1) (S70). **Added in round 9.** **Revised in round 10:** s 35 is in Part 4, and Part 4 does not apply to Part 3 (s 13(5)(c); S77). This override therefore covers the Part 2 unfair-practice rules. It does not cover the Part 3 non-conforming-goods remedies.\", \"added_by\": \"B2 row marked \\\"Added in round 9\\\"\"}"
         },
         {
           "name": "lbom:basis",
@@ -851,7 +867,7 @@
         },
         {
           "name": "lbom:dependency",
-          "value": "{\"id\": \"dep_cpfta_overrides_general\", \"relation\": \"overrides\", \"edge_class\": \"by_law\", \"conditional\": \"B2 (round 9): depends on Perplexity being a \\\"supplier\\\" in a \\\"consumer transaction\\\" for a free service; see adv_cpfta_unconscionable_terms.\", \"to\": \"perplexity_general_terms_2026_01_23\", \"evidence\": \"\\\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\\\"\", \"pinpoint\": \"CPFTA s 35(1) (S70). **Added in round 9.** This is conditional on the CPFTA applying to the Perplexity relationship (see dep_general2026_cpfta).\", \"added_by\": \"B2 row marked \\\"Added in round 9\\\"\"}"
+          "value": "{\"id\": \"dep_cpfta_overrides_general\", \"relation\": \"overrides\", \"edge_class\": \"by_law\", \"conditional\": \"B2 (round 9): depends on Perplexity being a \\\"supplier\\\" in a \\\"consumer transaction\\\" for a free service; see adv_cpfta_unconscionable_terms.\", \"to\": \"perplexity_general_terms_2026_01_23\", \"evidence\": \"\\\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\\\"\", \"pinpoint\": \"CPFTA s 35(1) (S70). **Added in round 9.** This is conditional on the CPFTA applying to the Perplexity relationship (see dep_general2026_cpfta). **Revised in round 10:** dep_general2026_cpfta is dropped. The condition, whether Perplexity is a \\\"supplier\\\" in a \\\"consumer transaction\\\", now sits with adv_cpfta_unconscionable_terms. This row is now the only CPFTA edge on the General Terms.\", \"added_by\": \"B2 row marked \\\"Added in round 9\\\"\"}"
         },
         {
           "name": "lbom:basis",
@@ -990,6 +1006,10 @@
           "value": "industry_code"
         },
         {
+          "name": "lbom:capture",
+          "value": "not captured: no text, no hash"
+        },
+        {
           "name": "lbom:layer",
           "value": "law"
         },
@@ -1000,6 +1020,44 @@
         {
           "name": "lbom:version_note",
           "value": "unknown"
+        }
+      ]
+    },
+    {
+      "type": "data",
+      "bom-ref": "cardholder_agreement",
+      "name": "Card issuer's terms and conditions for the consumer's Singapore-issued card (the EUPG's \"account agreement\")",
+      "version": "unknown",
+      "publisher": "the consumer's card-issuing bank (not identified)",
+      "description": "It governs the payment leg between the consumer and the issuer. No captured contract names it. The MAS EUPG presupposes it (see dep_cardholder_agreement_mas_eupg). **Added in round 10.**",
+      "properties": [
+        {
+          "name": "lbom:kind",
+          "value": "contract_terms"
+        },
+        {
+          "name": "lbom:capture",
+          "value": "not captured: no text, no hash"
+        },
+        {
+          "name": "lbom:layer",
+          "value": "merchant"
+        },
+        {
+          "name": "lbom:status",
+          "value": "referenced"
+        },
+        {
+          "name": "lbom:version_note",
+          "value": "unknown"
+        },
+        {
+          "name": "lbom:dependency",
+          "value": "{\"id\": \"dep_cardholder_agreement_mas_eupg\", \"relation\": \"regulated_by\", \"edge_class\": \"by_law\", \"relation_override\": \"B2 type subject_to; set to regulated_by by author decision (cfg)\", \"to\": \"mas_eupg\", \"evidence\": \"\\\"\\\\\\\"account agreement\\\\\\\" means the terms and conditions that the responsible FI and account holder have agreed to that governs the use of a payment account issued by the responsible FI to the account holder;\\\" and \\\"4.2 A responsible FI should inform every account holder of a protected account of the user protection duties, including providing such information on its website or mobile application, and in the Terms and Conditions provided to an account holder for any new protected account issued.\\\"\", \"pinpoint\": \"MAS EUPG para 2.1 (definition, p 3); para 4.1 (p 15) keeps paras 4.2–4.6, 4.10–4.12 and 4.14–4.16 for \\\"any credit card, charge card or debit card\\\"; para 4.2 (p 15). Also para 2.1: \\\"account holder\\\" \\\"includes … a supplementary credit card holder\\\" (p 3). **Added in round 10.** Basis: **presupposed, not named.** No captured text uses the words \\\"cardholder agreement\\\". The EUPG presupposes the issuer's card terms through its defined \\\"account agreement\\\" and para 4.2's \\\"Terms and Conditions\\\". No captured contract names the issuer's terms. The Comet Terms say nothing about payment. The General Terms (23 Jan 2026) only have the user warrant \\\"the legal right to use the payment method you provide\\\" for Perplexity's own Offerings. Whether a card account is a \\\"payment account\\\" under the Payment Services Act 2019 s 2(1), to which the EUPG definition refers, was not read.\", \"added_by\": \"B2 row marked \\\"Added in round 10\\\"\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_cardholder_agreement_mas_eupg\", \"evidential_basis\": \"regulatory\", \"relation_type\": \"regulated_by\", \"evidenced_in\": \"mas_eupg\", \"class_agrees\": true, \"note\": \"Presupposed, not named: no captured contract names the cardholder agreement. The MAS EUPG's definition of \\\"account agreement\\\" (para 2.1, p 3) and paras 4.1-4.2 presuppose it (B2, round 10).\"}"
         }
       ]
     }
@@ -1026,8 +1084,7 @@
       "dependsOn": [
         "jams_rules",
         "california_law",
-        "sg_ucta_1977",
-        "sg_cpfta_2003"
+        "sg_ucta_1977"
       ]
     },
     {
@@ -1111,6 +1168,12 @@
     {
       "ref": "abs_credit_card_code",
       "dependsOn": []
+    },
+    {
+      "ref": "cardholder_agreement",
+      "dependsOn": [
+        "mas_eupg"
+      ]
     }
   ],
   "vulnerabilities": [

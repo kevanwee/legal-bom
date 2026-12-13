@@ -10,184 +10,207 @@
  },
  "think": "low",
  "role": "adversarial verifier: argues against each edge; recorded as data, decides nothing",
- "edges": 29,
- "disputed": 24,
+ "edges": 28,
+ "disputed": 22,
  "not_disputed": 5,
- "unparsed_or_missing": 0,
+ "unparsed_or_missing": 1,
+ "stale": 6,
  "rows": [
   {
    "id": "dep_comet_incorporates_general",
    "dispute": "N",
    "argument": "The evidence explicitly states that the General Terms are incorporated into the Browser Terms by reference, which is the definition of an incorporates relationship; the direction and target are correct, and no conditionality is omitted that would invalidate the entry.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_comet_overrides_general_privacy",
    "dispute": "Y",
    "argument": "The quoted clause states that the Privacy Notice overrides any reference to a separate privacy policy in the General Terms, not that the Comet ToS itself overrides the General Terms. Thus the direction of the overrides relation is incorrect; it should be from the Privacy Notice to the General Terms, not from the Comet ToS to the General Terms.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_comet_incorporates_privacy_notice",
    "dispute": "Y",
    "argument": "The wording \"Notwithstanding any reference to a separate privacy policy in the General Terms\" indicates that the Privacy Notice is a distinct document, not incorporated into the ToS; thus the relation should be subject_to or governed_by, not incorporates.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_comet_general_disclaimers",
    "dispute": "Y",
    "argument": "The cited clause only states that the *disclaimers and liability limitations* in the General Terms apply to Comet, not that the entire General Terms are incorporated; thus the relation should be limited to those specific provisions rather than a blanket \"incorporates\" of the whole document.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_comet_merchant_subject_to",
    "dispute": "Y",
    "argument": "The cited clause merely limits Comet’s liability for third‑party interactions; it does not establish that the Comet ToS is governed by or subject to the merchant’s terms. Therefore the direction and type of relation are incorrect, making the entry materially incomplete.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_general2026_incorporates_jams",
    "dispute": "Y",
    "argument": "The evidence only states that the JAMS rules are incorporated by reference into a specific section (s 9.3) of the Terms, not that they are incorporated into the entire Terms or that the Terms as a whole incorporate the rules. Thus the relation type \"incorporates\" is too broad and the direction is incomplete, making the entry materially inaccurate.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_general2026_governed_by_california",
    "dispute": "N",
    "argument": "The evidencing clause explicitly states that the Terms are governed by California law, making the governed_by relation accurate and complete; there is no misdirection or missing condition.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_general2027_incorporates_aup",
    "dispute": "N",
    "argument": "The phrase \"The Perplexity Acceptable Use Policy forms part of these Terms\" clearly indicates that the AUP is incorporated into the General Terms, matching the direction and type of the entry; there is no evidence of a mis‑direction or missing condition.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_general2027_incorporates_refunds",
    "dispute": "Y",
    "argument": "The wording \"forms part of these Terms\" is ambiguous and does not explicitly state that the Refunds Policy is incorporated into the General Terms; it could merely be a referenced document. Without a clear statement that the policy is incorporated by reference, the relation type \"incorporates\" is unsupported, making the entry potentially incorrect.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_general2027_incorporates_jams",
    "dispute": "Y",
    "argument": "The wording \"incorporated by reference\" in §9.4 merely makes the JAMS Rules applicable to any arbitration arising under the Terms; it does not make the Rules a governing source of the Terms themselves.  Thus the correct relation is subject_to (or implied_by_law if applicable), not incorporates, and the entry is materially incomplete.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_general2027_governed_by_california",
    "dispute": "N",
    "argument": "The clause explicitly states that the Terms are governed by California law, which is a direct statement of governing law; thus the governed_by relation is accurate and complete.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_aup_incorporated_claim",
    "dispute": "Y",
    "argument": "The wording \"incorporated into the terms and conditions or other agreement\" indicates that the General Terms incorporate the AUP, not that the AUP incorporates the General Terms; thus the direction of the relation is reversed, making the entry materially incorrect.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_merchant_implied_soga",
    "dispute": "Y",
    "argument": "The Sale of Goods Act 1979 imposes conditions on contracts for the sale of goods, but it does not imply that a merchant’s storefront terms of service and refund policy are themselves governed by the Act; the Act’s provisions apply to the contract, not to the policy text. The cited section concerns the quality of goods, not refund procedures, so the evidence does not support an implied_by_law relation from the policy to the Act. Therefore the entry is materially incomplete and should be disputed.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_merchant_formation_eta",
    "dispute": "Y",
    "argument": "Section 15 of the ETA merely states that contracts formed by automated systems are not invalidated for lack of human review; it does not impose the ETA on a merchant’s terms of service. Therefore the relation type \"implied_by_law\" is incorrect, as the evidence does not show that the ETA governs the merchant’s terms.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_ucta_overrides_california_choice",
    "dispute": "Y",
    "argument": "The UCTA provision cited only overrides a contract term that *applies* a foreign law; it does not override the governing law itself. California law can be the governing law of the contract, not merely a contract term, so UCTA does not displace it. Thus the ‘overrides’ relation is incorrect.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_ucta_controls_general_exclusions",
    "dispute": "Y",
    "argument": "The Perplexity Terms of Service are a commercial contract between a business and another business, not a consumer contract; UCTA only applies to contracts where one party is a consumer or to written standard terms in consumer contracts, so the law does not implicitly apply to these terms.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_merchant_cpfta",
    "dispute": "Y",
    "argument": "The CPFTA does not imply that a merchant’s storefront terms of service are a source of law; rather, it applies to consumer contracts and can invalidate unconscionable terms, but it does not create a legal source that the merchant terms incorporate. The direction should be subject_to, not implied_by_law, and the evidence cited refers to the effect of the law on contracts, not to the merchant terms themselves.",
-   "cached": true
-  },
-  {
-   "id": "dep_general2026_cpfta",
-   "dispute": "Y",
-   "argument": "The cited paragraph merely defines what is \"unconscionable\"; it does not impose a statutory prohibition on the specific terms of the Perplexity Terms of Service. Therefore the CPFTA does not *imply* a law‑based restriction on those terms, but rather *governs* or *subject‑to* them, making the implied_by_law relation incorrect.",
-   "cached": true
+   "cached": true,
+   "stale": true
   },
   {
    "id": "dep_cpfta_overrides_merchant",
    "dispute": "N",
    "argument": "The entry correctly records that the Consumer Protection (Fair Trading) Act 2003 overrides any conflicting merchant terms, as the Act expressly provides that its provisions prevail over any contrary agreement and void inconsistent terms; the direction and relation type are appropriate, and the pinpoint citation is accurate.",
-   "cached": true
+   "cached": true,
+   "stale": true
   },
   {
    "id": "dep_cpfta_overrides_general",
    "dispute": "Y",
    "argument": "The CPFTA only invalidates contract terms that are inconsistent with the Act; it does not unconditionally override all terms of a private agreement. Therefore the relation should be ‘subject_to’ or ‘implied_by_law’, not a blanket ‘overrides’.",
-   "cached": true
+   "cached": true,
+   "stale": true
   },
   {
    "id": "dep_payment_mas_eupg",
    "dispute": "Y",
    "argument": "The cited wording merely excludes the MAS E‑Payments User Protection Guidelines from applying to credit, charge and debit card transactions; it does not imply that the Browser Terms are governed by law. The correct relation is that the Guidelines are *subject_to* the Browser Terms, not that the Browser Terms are *implied_by_law* by the Guidelines. Thus the direction and type of the edge are incorrect.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_payment_abs_code",
    "dispute": "Y",
    "argument": "The MAS E‑Payments User Protection Guidelines are a regulatory guideline, not a statutory instrument, and the wording in fn 3 merely references the ABS Code of Practice for Banks – Credit Cards as a source of guidance for Singapore‑issued cards; it does not establish that the MAS guidelines are subject to the ABS Code. Therefore the relation type should be ‘incorporates’ or ‘references’, not ‘subject_to’.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
-   "id": "dep_general2027_cpfta",
-   "dispute": "Y",
-   "argument": "The cited paragraph merely defines what constitutes an unconscionable term; it does not state that the CPFTA applies to the Perplexity Terms of Service. Implied_by_law requires that the law directly governs the document, which is not established by a definition of harsh terms. Therefore the relation is unsupported and should be disputed.",
-   "cached": true
+   "id": "dep_cardholder_agreement_mas_eupg",
+   "dispute": null,
+   "argument": null,
+   "cached": false,
+   "stale": false
   },
   {
    "id": "dep_cpfta_overrides_general_2027",
    "dispute": "Y",
    "argument": "The CPFTA does not unconditionally override a contract; it only applies where the contract’s terms are inconsistent with the Act. The evidence cites a general principle, but the pinpoint s 35(1) merely states that the Act prevails over inconsistent provisions, not that it overrides all terms of the service agreement. Thus the entry is incomplete and potentially incorrect.",
-   "cached": true
+   "cached": true,
+   "stale": true
   },
   {
    "id": "dep_comet_incorporates_general_2027",
    "dispute": "Y",
    "argument": "The Browser Terms state that the General Terms are incorporated by reference, but they do not specify which version of the General Terms is incorporated; the 2027 version may not have been in effect when the Browser Terms were drafted, so the entry assumes a specific version that the text does not actually establish.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_comet_overrides_general_privacy_2027",
    "dispute": "Y",
    "argument": "The cited language only addresses the privacy notice, not the substantive terms of service; an \"overrides\" relation requires a direct conflict between the two documents’ terms, which is not evidenced here. Moreover, the newer General Terms (effective 2027) would logically supersede the older Comet Terms, not the other way around, so the direction of the override is incorrect.",
-   "cached": true
+   "cached": true,
+   "stale": true
   },
   {
    "id": "dep_comet_general_disclaimers_2027",
    "dispute": "Y",
    "argument": "The evidence only shows that the disclaimer and liability limitation clauses of the General Terms are incorporated into the Comet ToS, not the entire General Terms document; moreover, it does not specify the 2027 version, so the relation as recorded is incomplete and potentially incorrect.",
-   "cached": true
+   "cached": true,
+   "stale": false
   },
   {
    "id": "dep_ucta_overrides_california_choice_2027",
    "dispute": "Y",
    "argument": "The UCTA is a UK statute that applies only to contracts governed by UK law or involving UK parties; it cannot override a choice‑of‑law clause that expressly makes the contract governed by California law. The clause in 2027 General Terms is a valid choice‑of‑law provision, and UCTA s 27(2)(b) does not have the power to override it. Thus the entry incorrectly records an overrides relation.",
-   "cached": true
+   "cached": true,
+   "stale": true
   },
   {
    "id": "dep_ucta_controls_general_exclusions_2027",
    "dispute": "Y",
    "argument": "The entry misapplies the relation type: UCTA is a statute that governs the contract, so the correct relation is governed_by, not implied_by_law. The evidence cited (s 8.2) merely states that certain liabilities cannot be excluded, but does not show that the entire term is implied by UCTA; it is a contractual clause that is subject to UCTA, not implied by it. Thus the entry is materially incomplete and should be disputed.",
-   "cached": true
+   "cached": true,
+   "stale": false
   }
  ]
 }

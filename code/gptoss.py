@@ -43,8 +43,15 @@ def fill(template, **kw):
 def ask(kind, key, prompt, live):
     """The cached response for (kind, key); with live=True a missing one is fetched and cached first."""
     f = RAW[kind] / f"{key}.json"
-    if f.exists() or not live:
-        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+    sha = hashlib.sha256(prompt.encode()).hexdigest()
+    rec = json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+    if rec and rec["prompt_sha256"] != sha:  # the item changed since it was asked: the cached answer is stale
+        if not live:
+            return dict(rec, stale=True)
+        f = RAW[kind] / f"{key}__{sha[:12]}.json"  # a live run asks again and keeps the old answer
+        rec = json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+    if rec or not live:
+        return rec
     body = {"model": MODEL, "prompt": prompt, "stream": False, "options": OPTIONS, "think": THINK}
     r, err = {}, None
     for _ in range(2):  # a server error is retried once with the identical request, then recorded
@@ -57,7 +64,7 @@ def ask(kind, key, prompt, live):
         except urllib.error.HTTPError as e:
             err = f"HTTP {e.code}"
     rec = {"model": MODEL, "kind": kind, "key": key, "options": OPTIONS, "think": THINK,
-           "prompt_sha256": hashlib.sha256(prompt.encode()).hexdigest(), "response": r.get("response", ""),
+           "prompt_sha256": sha, "response": r.get("response", ""),
            "thinking_chars": len(r.get("thinking") or ""), "done_reason": r.get("done_reason"), "error": err}
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -157,11 +164,13 @@ def adversary(bills, live):
             rec = ask("adversary", d["id"], p, live)
             obj = parse_obj(rec["response"]) if rec else None
             out.append({"id": d["id"], "dispute": (obj or {}).get("dispute", "").upper() or None,
-                        "argument": (obj or {}).get("argument"), "cached": rec is not None})
+                        "argument": (obj or {}).get("argument"), "cached": rec is not None,
+                        "stale": bool(rec and rec.get("stale"))})
     return {"model": MODEL, "role": "adversarial verifier: argues against each edge; recorded as data, decides nothing",
             "edges": len(out), "disputed": sum(r["dispute"] == "Y" for r in out),
             "not_disputed": sum(r["dispute"] == "N" for r in out),
-            "unparsed_or_missing": sum(r["dispute"] not in ("Y", "N") for r in out), "rows": out}
+            "unparsed_or_missing": sum(r["dispute"] not in ("Y", "N") for r in out),
+            "stale": sum(r["stale"] for r in out), "rows": out}
 
 
 def main(argv):
@@ -169,7 +178,8 @@ def main(argv):
     scn = json.loads((HOME / "data" / "scenario.json").read_text(encoding="utf-8"))
     later = json.loads((HOME / "data" / "scenario_2027-01-01.json").read_text(encoding="utf-8"))
     info = {"model": MODEL, "digest": model_digest(), "options": OPTIONS, "think": THINK}
-    rs = refset(scn, live)
+    # the sheets were labelled with the components as they stood then (B2 as scored), so their prompts do not move
+    rs = refset(json.loads((HOME / "data" / "b2_frozen.json").read_text(encoding="utf-8")), live)
     adv = adversary([scn, later], live)
     out = HOME / "outputs" / "verify"
     out.mkdir(parents=True, exist_ok=True)
