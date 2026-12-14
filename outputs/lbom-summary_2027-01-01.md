@@ -18,6 +18,6 @@
 | Sale of Goods Act 1979 | law | statute | captured | 2020 RevEd; version of 1 Apr 2022 | `6d87e2de7688` | - | - | adv_soga_non_excludable (in_triage) |
 | MAS E-Payments User Protection Guidelines | law | regulatory_guidance | captured | with effect from 16 Dec 2024 | `c3c37a8ae684` | abs_credit_card_code (express) | - | adv_mas_eupg_cards (not_affected); adv_mas_eupg_authorised (in_triage) |
 | ABS Code of Practice for Banks – Credit Cards | law | industry_code | referenced (not captured) | unknown | - | - | - | adv_mas_eupg_authorised (in_triage) |
-| Card issuer's terms and conditions for the consumer's Singapore-issued card (the EUPG's "account agreement") | merchant | contract_terms | referenced (not captured) | unknown | - | mas_eupg (by_law) | - | - |
+| Card issuer's terms and conditions for the consumer's Singapore-issued card (the EUPG's "account agreement") | law | contract_terms | referenced (not captured) | unknown | - | mas_eupg (by_law) | - | - |
 
 22 dependencies and 1 annotation(s). "conditional": the source is a stand-in, so the edge has no evidencing words of its own, or B2 states a condition (lbom:dependency).

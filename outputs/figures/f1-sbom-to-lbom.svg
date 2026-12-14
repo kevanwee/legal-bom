@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 605 339" width="605" height="339">
-<rect width="605" height="339" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 605 395" width="605" height="395">
+<rect width="605" height="395" fill="#fff"/>
 <text x="107.0" y="18.0" font-family="Times New Roman, Times, serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">SBOM element</text>
 <text x="408.5" y="18.0" font-family="Times New Roman, Times, serif" font-size="13" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">LBOM equivalent (lbom)</text>
 <rect x="22.0" y="34.0" width="170.0" height="38.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
@@ -7,7 +7,7 @@
 <circle cx="22" cy="53.0" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
 <text x="22.0" y="57.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">1</text>
 <text x="37.0" y="49.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Component</text>
-<text x="230.0" y="49.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Legal document: contract terms, policy, statute, regulatory</text>
+<text x="230.0" y="49.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Legal source: contract terms, policy, statute, regulatory</text>
 <text x="230.0" y="63.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">guidance, industry code, notice</text>
 <polyline points="195.0,53.0 219.0,53.0" fill="none" stroke="#000" stroke-width="1.0"/>
 <polygon points="219.0,53.0 213.6,50.4 213.6,55.6" fill="#000"/>
@@ -35,34 +35,38 @@
 <text x="230.0" y="156.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">SHA-256 of the normalised text</text>
 <polyline points="195.0,153.0 219.0,153.0" fill="none" stroke="#000" stroke-width="1.0"/>
 <polygon points="219.0,153.0 213.6,150.4 213.6,155.6" fill="#000"/>
-<rect x="22.0" y="172.0" width="170.0" height="52.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
-<rect x="222.0" y="172.0" width="373.0" height="52.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
-<circle cx="22" cy="198.0" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
-<text x="22.0" y="202.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">5</text>
+<rect x="22.0" y="172.0" width="170.0" height="108.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
+<rect x="222.0" y="172.0" width="373.0" height="108.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
+<circle cx="22" cy="226.0" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="22.0" y="230.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">5</text>
 <text x="37.0" y="187.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Dependency relationship</text>
-<text x="230.0" y="187.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Confirmed relation (incorporates, subject_to, governed_by,</text>
-<text x="230.0" y="201.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">implied_by_law, overrides, regulated_by) with the exact</text>
-<text x="230.0" y="215.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">evidencing words</text>
-<polyline points="195.0,198.0 219.0,198.0" fill="none" stroke="#000" stroke-width="1.0"/>
-<polygon points="219.0,198.0 213.6,195.4 213.6,200.6" fill="#000"/>
-<rect x="22.0" y="231.0" width="170.0" height="38.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
-<rect x="222.0" y="231.0" width="373.0" height="38.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
-<circle cx="22" cy="250.0" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
-<text x="22.0" y="254.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">6</text>
-<text x="37.0" y="246.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Timestamp and generation</text>
-<text x="37.0" y="260.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">context</text>
-<text x="230.0" y="246.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Retrieval time (UTC) and source URL or Wayback capture</text>
-<polyline points="195.0,250.0 219.0,250.0" fill="none" stroke="#000" stroke-width="1.0"/>
-<polygon points="219.0,250.0 213.6,247.4 213.6,252.6" fill="#000"/>
-<rect x="22.0" y="276.0" width="170.0" height="52.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
-<rect x="222.0" y="276.0" width="373.0" height="52.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
-<circle cx="22" cy="302.0" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
-<text x="22.0" y="306.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">7</text>
-<text x="37.0" y="291.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Vulnerability with VEX</text>
-<text x="37.0" y="305.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">status, kept apart from</text>
-<text x="37.0" y="319.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">components</text>
-<text x="230.0" y="291.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Advisory citing an authority, with state affected, not_affected</text>
-<text x="230.0" y="305.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">or under_investigation and a justification</text>
-<polyline points="195.0,302.0 219.0,302.0" fill="none" stroke="#000" stroke-width="1.0"/>
-<polygon points="219.0,302.0 213.6,299.4 213.6,304.6" fill="#000"/>
+<text x="230.0" y="187.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Confirmed relation, with the exact evidencing words and two</text>
+<text x="230.0" y="201.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">attributes:</text>
+<text x="230.0" y="215.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">1. Relation type, which fixes the edge class: incorporates,</text>
+<text x="230.0" y="229.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">subject_to, governed_by (express); implied_by_law, overrides,</text>
+<text x="230.0" y="243.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">regulated_by (by law)</text>
+<text x="230.0" y="257.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">2. Evidential basis: the kind of source whose words evidence the</text>
+<text x="230.0" y="271.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">edge (contract, legislation, regulatory, other)</text>
+<polyline points="195.0,226.0 219.0,226.0" fill="none" stroke="#000" stroke-width="1.0"/>
+<polygon points="219.0,226.0 213.6,223.4 213.6,228.6" fill="#000"/>
+<rect x="22.0" y="287.0" width="170.0" height="38.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
+<rect x="222.0" y="287.0" width="373.0" height="38.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
+<circle cx="22" cy="306.0" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="22.0" y="310.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">6</text>
+<text x="37.0" y="302.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Timestamp and generation</text>
+<text x="37.0" y="316.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">context</text>
+<text x="230.0" y="302.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Retrieval time (UTC) and source URL or Wayback capture</text>
+<polyline points="195.0,306.0 219.0,306.0" fill="none" stroke="#000" stroke-width="1.0"/>
+<polygon points="219.0,306.0 213.6,303.4 213.6,308.6" fill="#000"/>
+<rect x="22.0" y="332.0" width="170.0" height="52.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
+<rect x="222.0" y="332.0" width="373.0" height="52.0" fill="#fff" stroke="#000" stroke-width="1.0"/>
+<circle cx="22" cy="358.0" r="9" fill="#fff" stroke="#000" stroke-width="1"/>
+<text x="22.0" y="362.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-anchor="middle" fill="#000">7</text>
+<text x="37.0" y="347.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Vulnerability with VEX</text>
+<text x="37.0" y="361.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">status, kept apart from</text>
+<text x="37.0" y="375.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">components</text>
+<text x="230.0" y="347.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">Advisory citing an authority, with state affected, not_affected</text>
+<text x="230.0" y="361.0" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-anchor="start" fill="#000">or under_investigation and a justification</text>
+<polyline points="195.0,358.0 219.0,358.0" fill="none" stroke="#000" stroke-width="1.0"/>
+<polygon points="219.0,358.0 213.6,355.4 213.6,360.6" fill="#000"/>
 </svg>

@@ -18,12 +18,12 @@ graph LR
     sg_soga_1979["Sale of Goods Act 1979<br/>2020 RevEd; version of 1 Apr 2022"]
     mas_eupg["MAS E-Payments User Protection Guidelines<br/>with effect from 16 Dec 2024"]
     abs_credit_card_code["ABS Code of Practice for Banks – Credit Cards [referenced]<br/>unknown"]
+    cardholder_agreement["Card issuer's terms and conditions for the consumer's Singapore-issued card (the EUPG's 'account agreement') [referenced]<br/>unknown"]
   end
   subgraph merchant_layer["merchant layer"]
     merchant_terms_of_sale_standin["Merchant storefront terms of service and refund policy (STAND-IN) [stand_in]<br/>n/a (stand-in)"]
     shopify_terms_of_service["Shopify Terms of Service (merchant-facing)<br/>Last updated on: October 20, 2026"]
     shopify_storefront_agent_policy["Shopify storefront agent instructions (robots.txt / agents.md)<br/>retrieved 10 Dec 2026"]
-    cardholder_agreement["Card issuer's terms and conditions for the consumer's Singapore-issued card (the EUPG's 'account agreement') [referenced]<br/>unknown"]
   end
   scenario --> perplexity_comet_tos
   scenario --> merchant_terms_of_sale_standin

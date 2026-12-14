@@ -237,7 +237,7 @@
    "status": "referenced",
    "version_note": "unknown",
    "why": "It governs the payment leg between the consumer and the issuer. No captured contract names it. The MAS EUPG presupposes it (see dep_cardholder_agreement_mas_eupg). **Added in round 10.**",
-   "layer": "merchant",
+   "layer": "law",
    "version": "unknown"
   }
  ],

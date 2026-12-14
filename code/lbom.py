@@ -956,7 +956,7 @@ def write_tables(bom):
         labels = dep_labels(bom)
         for c in bom["components"]:
             deps, notes = labels.get(c["bom-ref"], ([], []))
-            w.writerow([c["bom-ref"], c["name"], prop(c, "lbom:layer"), prop(c, "lbom:kind"), c.get("publisher", ""),
+            w.writerow([c["bom-ref"], c["name"], {"law": "law and payment"}.get(prop(c, "lbom:layer"), prop(c, "lbom:layer")), prop(c, "lbom:kind"), c.get("publisher", ""),
                         prop(c, "lbom:status"), c.get("version", ""),
                         (c.get("hashes") or [{}])[0].get("content", "")[:12], "; ".join(deps), "; ".join(notes)])
     with (tdir / "t2-advisories.csv").open("w", newline="", encoding="utf-8") as f:

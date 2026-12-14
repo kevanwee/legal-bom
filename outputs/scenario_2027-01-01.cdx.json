@@ -1,7 +1,7 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:a5e25827-6d1b-58c0-892a-6152abeac58f",
+  "serialNumber": "urn:uuid:48f8b722-14be-59de-ad52-5b6a245cf386",
   "version": 1,
   "metadata": {
     "timestamp": "2027-01-01T00:00:00Z",
@@ -1041,7 +1041,7 @@
         },
         {
           "name": "lbom:layer",
-          "value": "merchant"
+          "value": "law"
         },
         {
           "name": "lbom:status",
