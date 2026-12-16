@@ -14,7 +14,7 @@
  "disputed": 22,
  "not_disputed": 5,
  "unparsed_or_missing": 1,
- "stale": 6,
+ "stale": 9,
  "rows": [
   {
    "id": "dep_comet_incorporates_general",
@@ -24,11 +24,11 @@
    "stale": false
   },
   {
-   "id": "dep_comet_overrides_general_privacy",
+   "id": "dep_general_privacy_overridden_by_comet",
    "dispute": "Y",
    "argument": "The quoted clause states that the Privacy Notice overrides any reference to a separate privacy policy in the General Terms, not that the Comet ToS itself overrides the General Terms. Thus the direction of the overrides relation is incorrect; it should be from the Privacy Notice to the General Terms, not from the Comet ToS to the General Terms.",
    "cached": true,
-   "stale": false
+   "stale": true
   },
   {
    "id": "dep_comet_incorporates_privacy_notice",
@@ -115,11 +115,11 @@
    "stale": false
   },
   {
-   "id": "dep_ucta_overrides_california_choice",
+   "id": "dep_general_choice_of_law_overridden_by_ucta",
    "dispute": "Y",
    "argument": "The UCTA provision cited only overrides a contract term that *applies* a foreign law; it does not override the governing law itself. California law can be the governing law of the contract, not merely a contract term, so UCTA does not displace it. Thus the ‘overrides’ relation is incorrect.",
    "cached": true,
-   "stale": false
+   "stale": true
   },
   {
    "id": "dep_ucta_controls_general_exclusions",
@@ -136,14 +136,14 @@
    "stale": true
   },
   {
-   "id": "dep_cpfta_overrides_merchant",
+   "id": "dep_merchant_overridden_by_cpfta",
    "dispute": "N",
    "argument": "The entry correctly records that the Consumer Protection (Fair Trading) Act 2003 overrides any conflicting merchant terms, as the Act expressly provides that its provisions prevail over any contrary agreement and void inconsistent terms; the direction and relation type are appropriate, and the pinpoint citation is accurate.",
    "cached": true,
    "stale": true
   },
   {
-   "id": "dep_cpfta_overrides_general",
+   "id": "dep_general_overridden_by_cpfta",
    "dispute": "Y",
    "argument": "The CPFTA only invalidates contract terms that are inconsistent with the Act; it does not unconditionally override all terms of a private agreement. Therefore the relation should be ‘subject_to’ or ‘implied_by_law’, not a blanket ‘overrides’.",
    "cached": true,
@@ -154,7 +154,7 @@
    "dispute": "Y",
    "argument": "The cited wording merely excludes the MAS E‑Payments User Protection Guidelines from applying to credit, charge and debit card transactions; it does not imply that the Browser Terms are governed by law. The correct relation is that the Guidelines are *subject_to* the Browser Terms, not that the Browser Terms are *implied_by_law* by the Guidelines. Thus the direction and type of the edge are incorrect.",
    "cached": true,
-   "stale": false
+   "stale": true
   },
   {
    "id": "dep_payment_abs_code",
@@ -171,7 +171,7 @@
    "stale": false
   },
   {
-   "id": "dep_cpfta_overrides_general_2027",
+   "id": "dep_general_overridden_by_cpfta_2027",
    "dispute": "Y",
    "argument": "The CPFTA does not unconditionally override a contract; it only applies where the contract’s terms are inconsistent with the Act. The evidence cites a general principle, but the pinpoint s 35(1) merely states that the Act prevails over inconsistent provisions, not that it overrides all terms of the service agreement. Thus the entry is incomplete and potentially incorrect.",
    "cached": true,
@@ -185,7 +185,7 @@
    "stale": false
   },
   {
-   "id": "dep_comet_overrides_general_privacy_2027",
+   "id": "dep_general_privacy_overridden_by_comet_2027",
    "dispute": "Y",
    "argument": "The cited language only addresses the privacy notice, not the substantive terms of service; an \"overrides\" relation requires a direct conflict between the two documents’ terms, which is not evidenced here. Moreover, the newer General Terms (effective 2027) would logically supersede the older Comet Terms, not the other way around, so the direction of the override is incorrect.",
    "cached": true,
@@ -199,7 +199,7 @@
    "stale": false
   },
   {
-   "id": "dep_ucta_overrides_california_choice_2027",
+   "id": "dep_general_choice_of_law_overridden_by_ucta_2027",
    "dispute": "Y",
    "argument": "The UCTA is a UK statute that applies only to contracts governed by UK law or involving UK parties; it cannot override a choice‑of‑law clause that expressly makes the contract governed by California law. The clause in 2027 General Terms is a valid choice‑of‑law provision, and UCTA s 27(2)(b) does not have the power to override it. Thus the entry incorrectly records an overrides relation.",
    "cached": true,

@@ -29,22 +29,21 @@ graph LR
   scenario --> merchant_terms_of_sale_standin
   perplexity_comet_tos -->|incorporates| perplexity_comet_privacy_notice
   perplexity_comet_tos -->|subject_to| merchant_terms_of_sale_standin
-  perplexity_comet_tos -->|implied_by_law| mas_eupg
-  perplexity_comet_tos -->|incorporates, overrides, incorporates| perplexity_general_terms_2027_01_01
+  perplexity_comet_tos -->|regulated_by| mas_eupg
+  perplexity_comet_tos -->|incorporates, incorporates| perplexity_general_terms_2027_01_01
   perplexity_general_terms_2026_01_23 -->|incorporates| jams_rules
   perplexity_general_terms_2026_01_23 -->|governed_by| california_law
   perplexity_general_terms_2027_01_01 -->|incorporates| perplexity_aup_2027_01_01
   perplexity_general_terms_2027_01_01 -->|incorporates| perplexity_refunds_policy
   perplexity_general_terms_2027_01_01 -->|incorporates| jams_rules
   perplexity_general_terms_2027_01_01 -->|governed_by| california_law
-  perplexity_general_terms_2027_01_01 -->|implied_by_law| sg_ucta_1977
+  perplexity_general_terms_2027_01_01 -->|overridden_by| sg_cpfta_2003
+  perplexity_general_terms_2027_01_01 -->|overridden_by| perplexity_comet_tos
+  perplexity_general_terms_2027_01_01 -->|overridden_by, implied_by_law| sg_ucta_1977
   perplexity_aup_2027_01_01 -->|incorporates| perplexity_general_terms_2027_01_01
   merchant_terms_of_sale_standin -->|implied_by_law| sg_soga_1979
   merchant_terms_of_sale_standin -->|implied_by_law| sg_eta_2010
-  merchant_terms_of_sale_standin -->|regulated_by| sg_cpfta_2003
-  sg_ucta_1977 -->|overrides| california_law
-  sg_cpfta_2003 -->|overrides| merchant_terms_of_sale_standin
-  sg_cpfta_2003 -->|overrides| perplexity_general_terms_2027_01_01
+  merchant_terms_of_sale_standin -->|regulated_by, overridden_by| sg_cpfta_2003
   mas_eupg -->|subject_to| abs_credit_card_code
   cardholder_agreement -->|regulated_by| mas_eupg
   adv_floating_incorporation{{"adv_floating_incorporation: exploitable"}}

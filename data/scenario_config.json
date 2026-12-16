@@ -104,5 +104,14 @@
  },
  "basis_notes": {
   "dep_cardholder_agreement_mas_eupg": "Presupposed, not named: no captured contract names the cardholder agreement. The MAS EUPG's definition of \"account agreement\" (para 2.1, p 3) and para 4.2 presuppose it. Narrowed in round 11 (B2): only EUPG paras 4.2-4.6, 4.10-4.12 and 4.14-4.16 apply to cards (para 4.1, p 15); liability apportionment stays with dep_payment_abs_code (fn 3)."
+ },
+ "id_renames": {
+  "dep_cpfta_overrides_merchant": "dep_merchant_overridden_by_cpfta",
+  "dep_cpfta_overrides_general": "dep_general_overridden_by_cpfta",
+  "dep_cpfta_overrides_general_2027": "dep_general_overridden_by_cpfta_2027",
+  "dep_comet_overrides_general_privacy": "dep_general_privacy_overridden_by_comet",
+  "dep_comet_overrides_general_privacy_2027": "dep_general_privacy_overridden_by_comet_2027",
+  "dep_ucta_overrides_california_choice": "dep_general_choice_of_law_overridden_by_ucta",
+  "dep_ucta_overrides_california_choice_2027": "dep_general_choice_of_law_overridden_by_ucta_2027"
  }
 }

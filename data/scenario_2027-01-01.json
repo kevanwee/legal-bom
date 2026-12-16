@@ -379,30 +379,32 @@
    "revised_in": "Revised in round 10"
   },
   {
-   "id": "dep_cpfta_overrides_merchant",
-   "from": "sg_cpfta_2003",
-   "to": "merchant_terms_of_sale_standin",
-   "relation": "overrides",
-   "relation_text": "overrides",
+   "id": "dep_merchant_overridden_by_cpfta",
+   "from": "merchant_terms_of_sale_standin",
+   "to": "sg_cpfta_2003",
+   "relation": "overridden_by",
+   "relation_text": "overridden_by (was overrides, sg_cpfta_2003 → merchant_terms_of_sale_standin)",
    "evidence": "\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\"",
-   "pinpoint": "CPFTA s 35(1) (S70). **Added in round 9.** **Revised in round 10:** s 35 is in Part 4, and Part 4 does not apply to Part 3 (s 13(5)(c); S77). This override therefore covers the Part 2 unfair-practice rules. It does not cover the Part 3 non-conforming-goods remedies.",
+   "pinpoint": "CPFTA s 35(1) (S70). **Added in round 9.** **Revised in round 10:** s 35 is in Part 4, and Part 4 does not apply to Part 3 (s 13(5)(c); S77). This override therefore covers the Part 2 unfair-practice rules. It does not cover the Part 3 non-conforming-goods remedies. **Revised in round 13 (direction).**",
    "confirmed": true,
    "edge_class": "by_law",
    "conditional": "Coordinator, round 11 (13 Dec 2026): holds only if Singapore law, or a Singapore court applying the Act, reaches the sale with a merchant abroad; the paper leaves this \"not pursued here\".",
    "added_by": "B2 row marked \"Added in round 9\"",
-   "revised_in": "Revised in round 10"
+   "revised_in": "Revised in round 10",
+   "b2_id": "dep_cpfta_overrides_merchant"
   },
   {
    "id": "dep_payment_mas_eupg",
    "from": "perplexity_comet_tos",
    "to": "mas_eupg",
-   "relation": "implied_by_law",
-   "relation_text": "implied_by_law (regulatory overlay on the payment leg)",
+   "relation": "regulated_by",
+   "relation_text": "regulated_by (was implied_by_law; regulatory overlay on the payment leg)",
    "evidence": "\"the liability apportionment set out in the Guidelines do not apply to transactions on credit cards, charge cards and debit cards issued in Singapore\"",
-   "pinpoint": "MAS EUPG para 1.2 fn 3; para 5.1. Record this edge with adv_mas_eupg_cards (not affected).",
+   "pinpoint": "MAS EUPG para 1.2 fn 3; para 5.1. Record this edge with adv_mas_eupg_cards (not affected). **Revised in round 13 (type).** Classing guidance as implied by law would take a position on its legal force.",
    "confirmed": true,
    "edge_class": "by_law",
-   "edge_class_review": "Class set by the relation rule (implied_by_law -> by_law), but the target is MAS guidelines, not a statute; B2 labels the relation \"implied_by_law (regulatory overlay on the payment leg)\". For human decision."
+   "edge_class_review": "Class set by the relation rule (implied_by_law -> by_law), but the target is MAS guidelines, not a statute; B2 labels the relation \"implied_by_law (regulatory overlay on the payment leg)\". For human decision.",
+   "revised_in": "Revised in round 13"
   },
   {
    "id": "dep_payment_abs_code",
@@ -467,19 +469,20 @@
    "not_confirmed_because": "B2: dropped in round 10"
   },
   {
-   "id": "dep_cpfta_overrides_general_2027",
-   "from": "sg_cpfta_2003",
-   "to": "perplexity_general_terms_2027_01_01",
-   "relation": "overrides",
-   "relation_text": "overrides (2027 counterpart of dep_cpfta_overrides_general)",
+   "id": "dep_general_overridden_by_cpfta_2027",
+   "from": "perplexity_general_terms_2027_01_01",
+   "to": "sg_cpfta_2003",
+   "relation": "overridden_by",
+   "relation_text": "overridden_by (2027 counterpart; was overrides, sg_cpfta_2003 → perplexity_general_terms_2027_01_01)",
    "evidence": "\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\"",
-   "pinpoint": "CPFTA s 35(1) (S70). **Added in round 9.** Same condition as dep_cpfta_overrides_general. **Revised in round 10:** as for dep_cpfta_overrides_general.",
+   "pinpoint": "CPFTA s 35(1) (S70). **Added in round 9.** Same condition as dep_cpfta_overrides_general. **Revised in round 10:** as for dep_cpfta_overrides_general. **Revised in round 13 (direction).**",
    "confirmed": true,
    "edge_class": "by_law",
    "conditional": "B2 (round 9): depends on Perplexity being a \"supplier\" in a \"consumer transaction\" for a free service; see adv_cpfta_unconscionable_terms.",
    "added_by": "B2 row marked \"Added in round 9\"",
    "revised_in": "Revised in round 10",
-   "counterpart_of": "dep_cpfta_overrides_general"
+   "counterpart_of": "dep_general_overridden_by_cpfta",
+   "b2_id": "dep_cpfta_overrides_general_2027"
   },
   {
    "id": "dep_comet_incorporates_general_2027",
@@ -494,17 +497,19 @@
    "counterpart_of": "dep_comet_incorporates_general"
   },
   {
-   "id": "dep_comet_overrides_general_privacy_2027",
-   "from": "perplexity_comet_tos",
-   "to": "perplexity_general_terms_2027_01_01",
-   "relation": "overrides",
-   "relation_text": "overrides (2027 counterpart of dep_comet_overrides_general_privacy)",
+   "id": "dep_general_privacy_overridden_by_comet_2027",
+   "from": "perplexity_general_terms_2027_01_01",
+   "to": "perplexity_comet_tos",
+   "relation": "overridden_by",
+   "relation_text": "overridden_by (2027 counterpart; was overrides, perplexity_comet_tos → perplexity_general_terms_2027_01_01)",
    "evidence": "Comet words: \"Notwithstanding any reference to a separate privacy policy in the General Terms, the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet.\" 2027 words: \"Our Privacy Notice describes how we handle the information you provide to us when you use the Services. For an explanation of our privacy practices, please visit our Privacy Notice located at https://www.perplexity.ai/hub/legal/privacy-notice.\" Caveat: the 2027 text calls it a \"Privacy Notice\" (2026: \"Privacy Policy\"), while the Comet override speaks of \"a separate privacy policy\". Whether the override still bites is a matter of construction, so record the edge with that caveat.",
-   "pinpoint": "Comet ToS, \"Privacy Notice\"; 2027 General Terms s 4.1",
+   "pinpoint": "Comet ToS, \"Privacy Notice\"; 2027 General Terms s 4.1 Direction as for the 2026 row. **Revised in round 13 (direction).**",
    "confirmed": true,
    "edge_class": "by_law",
    "edge_class_review": "Class set by the relation rule (overrides -> by_law), but the evidencing words are a clause of the Comet ToS itself (\"Notwithstanding any reference to a separate privacy policy in the General Terms\"). Same as its 2026 row. For human decision.",
-   "counterpart_of": "dep_comet_overrides_general_privacy"
+   "revised_in": "Revised in round 13",
+   "counterpart_of": "dep_general_privacy_overridden_by_comet",
+   "b2_id": "dep_comet_overrides_general_privacy_2027"
   },
   {
    "id": "dep_comet_general_disclaimers_2027",
@@ -532,19 +537,21 @@
    "not_confirmed_because": "2027 counterpart of the held-back ProShop row; B2: \"Same caveat as the 2026 row\". Left unconfirmed for the human reviewer."
   },
   {
-   "id": "dep_ucta_overrides_california_choice_2027",
-   "from": "sg_ucta_1977",
-   "to": "california_law",
-   "relation": "overrides",
-   "relation_text": "overrides (2027 counterpart of dep_ucta_overrides_california_choice)",
+   "id": "dep_general_choice_of_law_overridden_by_ucta_2027",
+   "from": "perplexity_general_terms_2027_01_01",
+   "to": "sg_ucta_1977",
+   "relation": "overridden_by",
+   "relation_text": "overridden_by (2027 counterpart; was overrides, sg_ucta_1977 → california_law)",
    "evidence": "\"This Act has effect notwithstanding any contract term which applies or purports to apply the law of some country outside Singapore, where ... (b) in the making of the contract one of the parties dealt as consumer, and he was then habitually resident in Singapore, and the essential steps necessary for the making of the contract were taken there, whether by him or by others on his behalf.\"",
-   "pinpoint": "UCTA s 27(2)(b). Conditional: see adv_ucta_choice_of_law (under investigation).",
+   "pinpoint": "UCTA s 27(2)(b). Conditional: see adv_ucta_choice_of_law (under investigation). 2026 s 11.7 (\"11.7 Miscellaneous.\"), verbatim: \"These Terms are governed by the laws of the State of California, without regard to conflict of laws rules, and the proper venue for any disputes arising out of or relating to any of the same will be the arbitration venue set forth in Section 9, or if arbitration does not apply, then the state and federal courts located in San Francisco, California.\" (`refs/raw/perplexity_tos_current_20261205.txt`). Retargeted: the edge now runs from the General Terms (s 11.7) to UCTA s 27(2). Section 27(2) does not strike down the California choice. It makes UCTA apply despite that choice, for a consumer habitually resident in Singapore (Part V.C). **Revised in round 13 (direction).**",
    "confirmed": true,
    "edge_class": "by_law",
-   "counterpart_of": "dep_ucta_overrides_california_choice",
+   "revised_in": "Revised in round 13",
+   "counterpart_of": "dep_general_choice_of_law_overridden_by_ucta",
    "b2_evidence": "UCTA words as in the 2026 row (s 27(2)(b)). The 2027 term it acts on: \"These Terms are governed by the laws of the State of California, without regard to conflict of laws rules\"",
-   "b2_pinpoint": "UCTA s 27(2)(b); 2027 General Terms s 11.7. Conditional: see adv_ucta_choice_of_law.",
-   "evidence_as_row": "dep_ucta_overrides_california_choice"
+   "b2_pinpoint": "UCTA s 27(2)(b); 2027 General Terms s 11.7. Conditional: see adv_ucta_choice_of_law. 2027 s 11.7 (\"11.7 Miscellaneous.\"), verbatim and identical to 2026: \"These Terms are governed by the laws of the State of California, without regard to conflict of laws rules, and the proper venue for any disputes arising out of or relating to any of the same will be the arbitration venue set forth in Section 9, or if arbitration does not apply, then the state and federal courts located in San Francisco, California.\" (`refs/raw/perplexity_tos_20261205.txt`). Retargeted as for the 2026 row. **Revised in round 13 (direction).**",
+   "evidence_as_row": "dep_general_choice_of_law_overridden_by_ucta",
+   "b2_id": "dep_ucta_overrides_california_choice_2027"
   },
   {
    "id": "dep_ucta_controls_general_exclusions_2027",

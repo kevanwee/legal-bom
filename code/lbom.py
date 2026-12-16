@@ -389,7 +389,7 @@ def build(scn, base=HOME):
                 deps[d["from"]].append(d["to"])
             props_by.setdefault(d["from"], []).append(_prop("lbom:dependency", json.dumps(
                 {k: d.get(k) for k in ("id", "relation", "edge_class", "edge_class_review", "conditional",
-                                                    "unconditional_basis", "to", "evidence", "pinpoint", "added_by")
+                                                    "unconditional_basis", "b2_id", "to", "evidence", "pinpoint", "added_by")
                  if d.get(k)},
                 ensure_ascii=False)))
             if d.get("edge_class") and d["from"] in kinds and d["to"] in kinds and kinds[evidenced_in(d, no_text)] in BASIS_OF_KIND:
@@ -509,11 +509,13 @@ def prop(comp, name):
 
 # regulated_by (round 10): a statute or regulator governs the contract or its performance without writing
 # terms into it. It runs contract -> law, like implied_by_law.
-RELATIONS = ("incorporates", "subject_to", "governed_by", "implied_by_law", "overrides", "regulated_by")
+# Every edge runs from the dependent source to the source it depends on (round 13), so dependsOn reads
+# "the contract depends on the statute". overridden_by replaced overrides, which ran the other way.
+RELATIONS = ("incorporates", "subject_to", "governed_by", "implied_by_law", "overridden_by", "regulated_by")
 # Edge class per relation (TASKS.md Revision 3 B). A B2 row touching a B1 "CONTEXT ONLY" component, or whose
 # relation text says "context", is not a dependency: it is recorded as an annotation (review-v3 A5).
 EDGE_CLASS = {"incorporates": "express", "subject_to": "express", "governed_by": "express",
-              "implied_by_law": "by_law", "overrides": "by_law", "regulated_by": "by_law"}
+              "implied_by_law": "by_law", "overridden_by": "by_law", "regulated_by": "by_law"}
 STATES = ("not_affected", "under_investigation", "affected")  # longest first: "affected" is a suffix
 # Second attribute (round 9): the evidential basis of an edge is the kind of the document whose words
 # evidence it. The edge class above stays derived from the relation, so earlier counts stay comparable.
@@ -524,10 +526,10 @@ CLASS_BASES = {"express": {"contract"}, "by_law": {"legislation", "regulatory"}}
 
 
 def evidenced_in(d, no_text=()):
-    """The component whose words evidence an edge: the law for implied_by_law and regulated_by (the law
-    applies to the contract); the target when the source has no text of its own (a stand-in or an uncaptured document,
+    """The component whose words evidence an edge: the target for implied_by_law, regulated_by and
+    overridden_by (the law, or the overriding clause, acts on the source); the target when the source has no text of its own (a stand-in or an uncaptured document,
     in no_text); the source otherwise (the clause or provision that creates the relation)."""
-    return d["to"] if d["relation"] in ("implied_by_law", "regulated_by") or d["from"] in no_text else d["from"]
+    return d["to"] if d["relation"] in ("implied_by_law", "regulated_by", "overridden_by") or d["from"] in no_text else d["from"]
 
 
 def basis_record(d, kinds, no_text=()):
@@ -613,9 +615,9 @@ def scenario_from_sources(md, cfg):
             revised = re.search(r"Revised in round \d+", r["pinpoint"])
             if revised:
                 d["revised_in"] = revised.group(0)
-            cp = re.search(r"2027 counterpart of (\w+)", r["relation"])
-            if cp:
-                d["counterpart_of"] = cp.group(1)
+            cp = re.search(r"2027 counterpart(?: of (\w+))?", r["relation"])
+            if cp:  # round-13 rows say only "2027 counterpart"; their id is the 2026 id plus _2027
+                d["counterpart_of"] = cp.group(1) or r["id"].removesuffix("_2027")
         if not rel:
             d["not_confirmed_because"] = "no relation type in B2 (not an edge)"
         elif held:
@@ -626,6 +628,13 @@ def scenario_from_sources(md, cfg):
         d = by_id[rid]
         d.update(b2_evidence=d["evidence"], b2_pinpoint=d["pinpoint"], evidence=by_id[src]["evidence"],
                  pinpoint=by_id[src]["pinpoint"], evidence_as_row=src)
+    renames = cfg.get("id_renames", {})  # B2 keeps the old ids; the bill uses ids that read in edge direction
+    for d in deps:  # done last, so every cfg key above stays a B2 id
+        if d["id"] in renames:
+            d["b2_id"], d["id"] = d["id"], renames[d["id"]]
+        for k in ("counterpart_of", "evidence_as_row"):
+            if d.get(k) in renames:
+                d[k] = renames[d[k]]
     advs = []
     for r in md_table(md, "## B3. Advisories"):
         state = next(s for s in STATES if r["proposed state"].strip().startswith(s))

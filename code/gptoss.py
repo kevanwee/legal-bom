@@ -161,7 +161,7 @@ def adversary(bills, live):
             seen.add(d["id"])
             p = fill(PROMPTS["adversary"], from_title=titles[d["from"]], to_title=titles[d["to"]],
                      relation=d["relation"], evidence=d["evidence"], pinpoint=d.get("pinpoint", ""), **{"from": d["from"], "to": d["to"]})
-            rec = ask("adversary", d["id"], p, live)
+            rec = ask("adversary", d.get("b2_id", d["id"]), p, live)  # the cache is keyed by the B2 id
             obj = parse_obj(rec["response"]) if rec else None
             out.append({"id": d["id"], "dispute": (obj or {}).get("dispute", "").upper() or None,
                         "argument": (obj or {}).get("argument"), "cached": rec is not None,

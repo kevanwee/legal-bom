@@ -1,7 +1,7 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:48f8b722-14be-59de-ad52-5b6a245cf386",
+  "serialNumber": "urn:uuid:76d64cfc-e00a-513f-b246-bd5bff90f084",
   "version": 1,
   "metadata": {
     "timestamp": "2027-01-01T00:00:00Z",
@@ -92,11 +92,11 @@
         },
         {
           "name": "lbom:dependency",
-          "value": "{\"id\": \"dep_payment_mas_eupg\", \"relation\": \"implied_by_law\", \"edge_class\": \"by_law\", \"edge_class_review\": \"Class set by the relation rule (implied_by_law -> by_law), but the target is MAS guidelines, not a statute; B2 labels the relation \\\"implied_by_law (regulatory overlay on the payment leg)\\\". For human decision.\", \"to\": \"mas_eupg\", \"evidence\": \"\\\"the liability apportionment set out in the Guidelines do not apply to transactions on credit cards, charge cards and debit cards issued in Singapore\\\"\", \"pinpoint\": \"MAS EUPG para 1.2 fn 3; para 5.1. Record this edge with adv_mas_eupg_cards (not affected).\"}"
+          "value": "{\"id\": \"dep_payment_mas_eupg\", \"relation\": \"regulated_by\", \"edge_class\": \"by_law\", \"edge_class_review\": \"Class set by the relation rule (implied_by_law -> by_law), but the target is MAS guidelines, not a statute; B2 labels the relation \\\"implied_by_law (regulatory overlay on the payment leg)\\\". For human decision.\", \"to\": \"mas_eupg\", \"evidence\": \"\\\"the liability apportionment set out in the Guidelines do not apply to transactions on credit cards, charge cards and debit cards issued in Singapore\\\"\", \"pinpoint\": \"MAS EUPG para 1.2 fn 3; para 5.1. Record this edge with adv_mas_eupg_cards (not affected). **Revised in round 13 (type).** Classing guidance as implied by law would take a position on its legal force.\"}"
         },
         {
           "name": "lbom:basis",
-          "value": "{\"id\": \"dep_payment_mas_eupg\", \"evidential_basis\": \"regulatory\", \"relation_type\": \"implied_by_law\", \"evidenced_in\": \"mas_eupg\", \"class_agrees\": true}"
+          "value": "{\"id\": \"dep_payment_mas_eupg\", \"evidential_basis\": \"regulatory\", \"relation_type\": \"regulated_by\", \"evidenced_in\": \"mas_eupg\", \"class_agrees\": true}"
         },
         {
           "name": "lbom:dependency",
@@ -105,14 +105,6 @@
         {
           "name": "lbom:basis",
           "value": "{\"id\": \"dep_comet_incorporates_general_2027\", \"evidential_basis\": \"contract\", \"relation_type\": \"incorporates\", \"evidenced_in\": \"perplexity_comet_tos\", \"class_agrees\": true}"
-        },
-        {
-          "name": "lbom:dependency",
-          "value": "{\"id\": \"dep_comet_overrides_general_privacy_2027\", \"relation\": \"overrides\", \"edge_class\": \"by_law\", \"edge_class_review\": \"Class set by the relation rule (overrides -> by_law), but the evidencing words are a clause of the Comet ToS itself (\\\"Notwithstanding any reference to a separate privacy policy in the General Terms\\\"). Same as its 2026 row. For human decision.\", \"to\": \"perplexity_general_terms_2027_01_01\", \"evidence\": \"Comet words: \\\"Notwithstanding any reference to a separate privacy policy in the General Terms, the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet.\\\" 2027 words: \\\"Our Privacy Notice describes how we handle the information you provide to us when you use the Services. For an explanation of our privacy practices, please visit our Privacy Notice located at https://www.perplexity.ai/hub/legal/privacy-notice.\\\" Caveat: the 2027 text calls it a \\\"Privacy Notice\\\" (2026: \\\"Privacy Policy\\\"), while the Comet override speaks of \\\"a separate privacy policy\\\". Whether the override still bites is a matter of construction, so record the edge with that caveat.\", \"pinpoint\": \"Comet ToS, \\\"Privacy Notice\\\"; 2027 General Terms s 4.1\"}"
-        },
-        {
-          "name": "lbom:basis",
-          "value": "{\"id\": \"dep_comet_overrides_general_privacy_2027\", \"evidential_basis\": \"contract\", \"relation_type\": \"overrides\", \"evidenced_in\": \"perplexity_comet_tos\", \"class_agrees\": false}"
         },
         {
           "name": "lbom:dependency",
@@ -279,6 +271,30 @@
         {
           "name": "lbom:basis",
           "value": "{\"id\": \"dep_general2027_governed_by_california\", \"evidential_basis\": \"contract\", \"relation_type\": \"governed_by\", \"evidenced_in\": \"perplexity_general_terms_2027_01_01\", \"class_agrees\": true}"
+        },
+        {
+          "name": "lbom:dependency",
+          "value": "{\"id\": \"dep_general_overridden_by_cpfta_2027\", \"relation\": \"overridden_by\", \"edge_class\": \"by_law\", \"conditional\": \"B2 (round 9): depends on Perplexity being a \\\"supplier\\\" in a \\\"consumer transaction\\\" for a free service; see adv_cpfta_unconscionable_terms.\", \"b2_id\": \"dep_cpfta_overrides_general_2027\", \"to\": \"sg_cpfta_2003\", \"evidence\": \"\\\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\\\"\", \"pinpoint\": \"CPFTA s 35(1) (S70). **Added in round 9.** Same condition as dep_cpfta_overrides_general. **Revised in round 10:** as for dep_cpfta_overrides_general. **Revised in round 13 (direction).**\", \"added_by\": \"B2 row marked \\\"Added in round 9\\\"\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_general_overridden_by_cpfta_2027\", \"evidential_basis\": \"legislation\", \"relation_type\": \"overridden_by\", \"evidenced_in\": \"sg_cpfta_2003\", \"class_agrees\": true}"
+        },
+        {
+          "name": "lbom:dependency",
+          "value": "{\"id\": \"dep_general_privacy_overridden_by_comet_2027\", \"relation\": \"overridden_by\", \"edge_class\": \"by_law\", \"edge_class_review\": \"Class set by the relation rule (overrides -> by_law), but the evidencing words are a clause of the Comet ToS itself (\\\"Notwithstanding any reference to a separate privacy policy in the General Terms\\\"). Same as its 2026 row. For human decision.\", \"b2_id\": \"dep_comet_overrides_general_privacy_2027\", \"to\": \"perplexity_comet_tos\", \"evidence\": \"Comet words: \\\"Notwithstanding any reference to a separate privacy policy in the General Terms, the Privacy Notice located at https://www.perplexity.ai/hub/legal/comet-privacy-notice describes how we handle information collected about you when you use Comet.\\\" 2027 words: \\\"Our Privacy Notice describes how we handle the information you provide to us when you use the Services. For an explanation of our privacy practices, please visit our Privacy Notice located at https://www.perplexity.ai/hub/legal/privacy-notice.\\\" Caveat: the 2027 text calls it a \\\"Privacy Notice\\\" (2026: \\\"Privacy Policy\\\"), while the Comet override speaks of \\\"a separate privacy policy\\\". Whether the override still bites is a matter of construction, so record the edge with that caveat.\", \"pinpoint\": \"Comet ToS, \\\"Privacy Notice\\\"; 2027 General Terms s 4.1 Direction as for the 2026 row. **Revised in round 13 (direction).**\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_general_privacy_overridden_by_comet_2027\", \"evidential_basis\": \"contract\", \"relation_type\": \"overridden_by\", \"evidenced_in\": \"perplexity_comet_tos\", \"class_agrees\": false}"
+        },
+        {
+          "name": "lbom:dependency",
+          "value": "{\"id\": \"dep_general_choice_of_law_overridden_by_ucta_2027\", \"relation\": \"overridden_by\", \"edge_class\": \"by_law\", \"b2_id\": \"dep_ucta_overrides_california_choice_2027\", \"to\": \"sg_ucta_1977\", \"evidence\": \"\\\"This Act has effect notwithstanding any contract term which applies or purports to apply the law of some country outside Singapore, where ... (b) in the making of the contract one of the parties dealt as consumer, and he was then habitually resident in Singapore, and the essential steps necessary for the making of the contract were taken there, whether by him or by others on his behalf.\\\"\", \"pinpoint\": \"UCTA s 27(2)(b). Conditional: see adv_ucta_choice_of_law (under investigation). 2026 s 11.7 (\\\"11.7 Miscellaneous.\\\"), verbatim: \\\"These Terms are governed by the laws of the State of California, without regard to conflict of laws rules, and the proper venue for any disputes arising out of or relating to any of the same will be the arbitration venue set forth in Section 9, or if arbitration does not apply, then the state and federal courts located in San Francisco, California.\\\" (`refs/raw/perplexity_tos_current_20261205.txt`). Retargeted: the edge now runs from the General Terms (s 11.7) to UCTA s 27(2). Section 27(2) does not strike down the California choice. It makes UCTA apply despite that choice, for a consumer habitually resident in Singapore (Part V.C). **Revised in round 13 (direction).**\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_general_choice_of_law_overridden_by_ucta_2027\", \"evidential_basis\": \"legislation\", \"relation_type\": \"overridden_by\", \"evidenced_in\": \"sg_ucta_1977\", \"class_agrees\": true}"
         },
         {
           "name": "lbom:dependency",
@@ -572,6 +588,14 @@
         {
           "name": "lbom:basis",
           "value": "{\"id\": \"dep_merchant_cpfta\", \"evidential_basis\": \"legislation\", \"relation_type\": \"regulated_by\", \"evidenced_in\": \"sg_cpfta_2003\", \"class_agrees\": true}"
+        },
+        {
+          "name": "lbom:dependency",
+          "value": "{\"id\": \"dep_merchant_overridden_by_cpfta\", \"relation\": \"overridden_by\", \"edge_class\": \"by_law\", \"conditional\": \"Coordinator, round 11 (13 Dec 2026): holds only if Singapore law, or a Singapore court applying the Act, reaches the sale with a merchant abroad; the paper leaves this \\\"not pursued here\\\".\", \"b2_id\": \"dep_cpfta_overrides_merchant\", \"to\": \"sg_cpfta_2003\", \"evidence\": \"\\\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\\\"\", \"pinpoint\": \"CPFTA s 35(1) (S70). **Added in round 9.** **Revised in round 10:** s 35 is in Part 4, and Part 4 does not apply to Part 3 (s 13(5)(c); S77). This override therefore covers the Part 2 unfair-practice rules. It does not cover the Part 3 non-conforming-goods remedies. **Revised in round 13 (direction).**\", \"added_by\": \"B2 row marked \\\"Added in round 9\\\"\"}"
+        },
+        {
+          "name": "lbom:basis",
+          "value": "{\"id\": \"dep_merchant_overridden_by_cpfta\", \"evidential_basis\": \"legislation\", \"relation_type\": \"overridden_by\", \"evidenced_in\": \"sg_cpfta_2003\", \"class_agrees\": true}"
         }
       ]
     },
@@ -783,14 +807,6 @@
         {
           "name": "lbom:raw_sha256",
           "value": "f92bf4bde9f378403f8568d6431d48b24140515dc518b0c4dd4442cb47097c9c"
-        },
-        {
-          "name": "lbom:dependency",
-          "value": "{\"id\": \"dep_ucta_overrides_california_choice_2027\", \"relation\": \"overrides\", \"edge_class\": \"by_law\", \"to\": \"california_law\", \"evidence\": \"\\\"This Act has effect notwithstanding any contract term which applies or purports to apply the law of some country outside Singapore, where ... (b) in the making of the contract one of the parties dealt as consumer, and he was then habitually resident in Singapore, and the essential steps necessary for the making of the contract were taken there, whether by him or by others on his behalf.\\\"\", \"pinpoint\": \"UCTA s 27(2)(b). Conditional: see adv_ucta_choice_of_law (under investigation).\"}"
-        },
-        {
-          "name": "lbom:basis",
-          "value": "{\"id\": \"dep_ucta_overrides_california_choice_2027\", \"evidential_basis\": \"legislation\", \"relation_type\": \"overrides\", \"evidenced_in\": \"sg_ucta_1977\", \"class_agrees\": true}"
         }
       ]
     },
@@ -856,22 +872,6 @@
         {
           "name": "lbom:raw_sha256",
           "value": "d8f110af89c5859d65dfba6c2e71bc7675d6d35fcdfb6fce5ccb7e9c56162c7c"
-        },
-        {
-          "name": "lbom:dependency",
-          "value": "{\"id\": \"dep_cpfta_overrides_merchant\", \"relation\": \"overrides\", \"edge_class\": \"by_law\", \"conditional\": \"Coordinator, round 11 (13 Dec 2026): holds only if Singapore law, or a Singapore court applying the Act, reaches the sale with a merchant abroad; the paper leaves this \\\"not pursued here\\\".\", \"to\": \"merchant_terms_of_sale_standin\", \"evidence\": \"\\\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\\\"\", \"pinpoint\": \"CPFTA s 35(1) (S70). **Added in round 9.** **Revised in round 10:** s 35 is in Part 4, and Part 4 does not apply to Part 3 (s 13(5)(c); S77). This override therefore covers the Part 2 unfair-practice rules. It does not cover the Part 3 non-conforming-goods remedies.\", \"added_by\": \"B2 row marked \\\"Added in round 9\\\"\"}"
-        },
-        {
-          "name": "lbom:basis",
-          "value": "{\"id\": \"dep_cpfta_overrides_merchant\", \"evidential_basis\": \"legislation\", \"relation_type\": \"overrides\", \"evidenced_in\": \"sg_cpfta_2003\", \"class_agrees\": true}"
-        },
-        {
-          "name": "lbom:dependency",
-          "value": "{\"id\": \"dep_cpfta_overrides_general_2027\", \"relation\": \"overrides\", \"edge_class\": \"by_law\", \"conditional\": \"B2 (round 9): depends on Perplexity being a \\\"supplier\\\" in a \\\"consumer transaction\\\" for a free service; see adv_cpfta_unconscionable_terms.\", \"to\": \"perplexity_general_terms_2027_01_01\", \"evidence\": \"\\\"The provisions of this Act prevail despite any agreement to the contrary and any term contained in a contract is void, if and to the extent that it is inconsistent with the provisions of this Act.\\\"\", \"pinpoint\": \"CPFTA s 35(1) (S70). **Added in round 9.** Same condition as dep_cpfta_overrides_general. **Revised in round 10:** as for dep_cpfta_overrides_general.\", \"added_by\": \"B2 row marked \\\"Added in round 9\\\"\"}"
-        },
-        {
-          "name": "lbom:basis",
-          "value": "{\"id\": \"dep_cpfta_overrides_general_2027\", \"evidential_basis\": \"legislation\", \"relation_type\": \"overrides\", \"evidenced_in\": \"sg_cpfta_2003\", \"class_agrees\": true}"
         }
       ]
     },
@@ -1093,6 +1093,8 @@
         "perplexity_refunds_policy",
         "jams_rules",
         "california_law",
+        "sg_cpfta_2003",
+        "perplexity_comet_tos",
         "sg_ucta_1977"
       ]
     },
@@ -1144,16 +1146,11 @@
     },
     {
       "ref": "sg_ucta_1977",
-      "dependsOn": [
-        "california_law"
-      ]
+      "dependsOn": []
     },
     {
       "ref": "sg_cpfta_2003",
-      "dependsOn": [
-        "merchant_terms_of_sale_standin",
-        "perplexity_general_terms_2027_01_01"
-      ]
+      "dependsOn": []
     },
     {
       "ref": "sg_soga_1979",

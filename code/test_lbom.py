@@ -168,7 +168,7 @@ SOURCES_FIXTURE = """# Part B
 | id | from → to | relation | exact evidencing words | pinpoint |
 |---|---|---|---|---|
 | d1 | a → b | incorporates | "B forms part of these Terms." | s 1 |
-| d2 | a → b | overrides | same words as above | s 1 |
+| d2 | a → b | overridden_by | same words as above | s 1 |
 | d3 | a → m | subject_to | "purchases are between you and the merchant" | s 2 |
 | d4 | a → b | (not a legal relation: version succession) | "Effective" | header |
 | d5 | b → m | incorporates | no quoted words here | s 3 |
@@ -220,7 +220,7 @@ class ScenarioFromSources(unittest.TestCase):
         bom = lbom.build(scn)
         deps = {d["ref"]: d["dependsOn"] for d in bom["dependencies"]}
         self.assertEqual((deps["a"], deps["scenario"]), (["b"], ["a"]))   # two typed edges, one dependsOn
-        self.assertEqual(sorted(lbom.edges(bom)), [("a", "b", "incorporates"), ("a", "b", "overrides")])
+        self.assertEqual(sorted(lbom.edges(bom)), [("a", "b", "incorporates"), ("a", "b", "overridden_by")])
         self.assertEqual(bom["vulnerabilities"][0]["analysis"]["justification"], "requires_environment")
         errs, how = lbom.validate(bom)
         self.assertEqual(errs, [], how)
@@ -237,7 +237,7 @@ class ScenarioFromSources(unittest.TestCase):
         d = lbom.diff(lbom.build(strip(scn)), lbom.build(strip(later)))
         self.assertEqual(d["rewired"], {"a": {"added": ["m"], "removed": []}})  # d2 still points a -> b
         self.assertEqual(d["now_reachable"], ["m"])  # d3 (a -> m) is held back, so only d1b reaches m
-        self.assertEqual(lbom.edges(lbom.build(strip(later))), [("a", "b", "overrides"), ("a", "m", "incorporates")])
+        self.assertEqual(lbom.edges(lbom.build(strip(later))), [("a", "b", "overridden_by"), ("a", "m", "incorporates")])
 
     def test_match_b2(self):
         cands = [{"id": "a:c1", "source": "a", "kind": "incorporation", "snippet": "B forms part of these Terms."},
@@ -334,7 +334,7 @@ class RealScenario(unittest.TestCase):
     def test_annotation_and_conditional(self):
         """22 dependencies plus 1 annotation in both bills (round 10: two General Terms -> CPFTA edges dropped,
         the cardholder agreement edge added); the annotation is outside dependsOn; conditional: every edge
-        from the stand-in, the CPFTA s 35 override into the stand-in (round 11), and the General Terms CPFTA
+        from the stand-in (including its CPFTA s 35 override, round 11), and the General Terms CPFTA
         override B2 states a condition for; the summary shows them."""
         import json
         home = REAL_BOM.parent.parent
@@ -348,12 +348,11 @@ class RealScenario(unittest.TestCase):
             stand = {c["bom-ref"] for c in bom["components"] if lbom.prop(c, "lbom:status") == "stand_in"}
             gt_cpfta = {e for e in lbom.edges(bom) if "sg_cpfta_2003" in e[:2] and "perplexity_general_terms" in e[0] + e[1]}
             self.assertEqual(len(gt_cpfta), 1)
-            into = {("sg_cpfta_2003", "merchant_terms_of_sale_standin", "overrides")}
-            self.assertEqual(set(lbom.conditional_edges(bom)), {e for e in lbom.edges(bom) if e[0] in stand} | gt_cpfta | into)
+            self.assertEqual(set(lbom.conditional_edges(bom)), {e for e in lbom.edges(bom) if e[0] in stand} | gt_cpfta)
             self.assertEqual(len(lbom.conditional_edges(bom)), 5)
             md = lbom.render_markdown(bom)
             self.assertIn("22 dependencies and 1 annotation(s)", md)
-            self.assertEqual(md.count("conditional)"), 5)
+            self.assertEqual(md.count("conditional)"), 4)  # the stand-in's two CPFTA edges share one entry
 
     @unittest.skipUnless(REAL_BOM.exists(), "outputs/scenario.cdx.json not built yet")
     def test_t2_three_states(self):
@@ -374,8 +373,8 @@ class RealScenario(unittest.TestCase):
         MAS EUPG) are by_law with a legislation or regulatory basis, so they agree."""
         import json
         home = REAL_BOM.parent.parent
-        for path, privacy in ((REAL_BOM, "dep_comet_overrides_general_privacy"),
-                              (home / "outputs" / "scenario_2027-01-01.cdx.json", "dep_comet_overrides_general_privacy_2027")):
+        for path, privacy in ((REAL_BOM, "dep_general_privacy_overridden_by_comet"),
+                              (home / "outputs" / "scenario_2027-01-01.cdx.json", "dep_general_privacy_overridden_by_comet_2027")):
             bom = json.loads(path.read_text(encoding="utf-8"))
             recs = [json.loads(p["value"]) for c in bom["components"] for p in c["properties"] if p["name"] == "lbom:basis"]
             self.assertEqual(len(recs), len(lbom.edges(bom)))
@@ -443,8 +442,25 @@ class Round9(unittest.TestCase):
         self.assertEqual((r["evidential_basis"], r["evidenced_in"], r["class_agrees"]), ("legislation", "law", True))
         r = lbom.basis_record({"id": "y", "from": "g", "to": "c", "relation": "subject_to", "edge_class": "express"}, kinds)
         self.assertEqual((r["evidential_basis"], r["class_agrees"]), ("regulatory", False))
-        r = lbom.basis_record({"id": "z", "from": "t", "to": "law", "relation": "overrides", "edge_class": "by_law"}, kinds)
-        self.assertEqual((r["evidential_basis"], r["class_agrees"]), ("contract", False))
+        r = lbom.basis_record({"id": "z", "from": "t", "to": "law", "relation": "overridden_by", "edge_class": "by_law"}, kinds)
+        self.assertEqual((r["evidential_basis"], r["evidenced_in"], r["class_agrees"]), ("legislation", "law", True))
+        r = lbom.basis_record({"id": "w", "from": "g", "to": "t", "relation": "overridden_by", "edge_class": "by_law"}, kinds)
+        self.assertEqual((r["evidential_basis"], r["class_agrees"]), ("contract", False))  # a contract clause overrides
+
+    def test_edges_run_from_the_dependent_source(self):
+        """Round 13: every edge runs from the dependent source to the source it depends on, so a statute,
+        foreign law, guidance or code depends only on another such source (MAS EUPG -> ABS Code), and the
+        statutes the contracts give way to depend on nothing."""
+        lawlike = {"statute", "foreign_law", "regulatory_guidance", "industry_code"}
+        for path in (REAL_BOM, HOME / "outputs" / "scenario_2027-01-01.cdx.json"):
+            bom = json_load(path)
+            kind = {c["bom-ref"]: lbom.prop(c, "lbom:kind") for c in bom["components"]}
+            for f, t, r in lbom.edges(bom):
+                self.assertTrue(kind[f] not in lawlike or kind[t] in lawlike, (f, t, r))
+                self.assertNotEqual(r, "overrides")
+            deps = {d["ref"]: d["dependsOn"] for d in bom["dependencies"]}
+            self.assertEqual((deps["sg_cpfta_2003"], deps["sg_ucta_1977"]), ([], []))
+            self.assertIn("sg_cpfta_2003", deps["merchant_terms_of_sale_standin"])
 
     def test_regulated_by(self):
         """regulated_by is a by-law type: contract -> law, evidenced in the law; B2 types the two round-10 edges with it."""
@@ -492,8 +508,8 @@ class Round9(unittest.TestCase):
         self.assertEqual(v2["counts"]["b"]["fail"], 2)
 
     def test_round9_rows_conditions_and_effective_from(self):
-        rows = ('| d9 | m → a | overrides | "fixture words of the addition" | s 9. **Added in round 9.** |\n'
-                '| d8 | m → b | overrides | "fixture words of the addition" | s 9. **Added in round 9.** |\n'
+        rows = ('| d9 | m → a | overridden_by | "fixture words of the addition" | s 9. **Added in round 9.** |\n'
+                '| d8 | m → b | overridden_by | "fixture words of the addition" | s 9. **Added in round 9.** |\n'
                 '| d7 | a → b | subject_to | "fixture words on a stated condition" | s 7 |\n')
         d5 = "| d5 | b → m | incorporates | no quoted words here | s 3 |\n"
         md = SOURCES_FIXTURE.replace(d5, d5 + rows)

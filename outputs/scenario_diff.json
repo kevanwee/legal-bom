@@ -14,22 +14,18 @@
   "perplexity_general_terms_2026_01_23": {
    "added": [],
    "removed": [
+    "perplexity_comet_tos",
+    "sg_cpfta_2003",
     "sg_ucta_1977"
    ]
   },
   "perplexity_general_terms_2027_01_01": {
    "added": [
+    "perplexity_comet_tos",
+    "sg_cpfta_2003",
     "sg_ucta_1977"
    ],
    "removed": []
-  },
-  "sg_cpfta_2003": {
-   "added": [
-    "perplexity_general_terms_2027_01_01"
-   ],
-   "removed": [
-    "perplexity_general_terms_2026_01_23"
-   ]
   }
  },
  "now_reachable": [
@@ -41,10 +37,10 @@
   "perplexity_general_terms_2026_01_23"
  ],
  "impacted": {
-  "merchant_terms_of_sale_standin": "sg_cpfta_2003 <- merchant_terms_of_sale_standin",
   "perplexity_aup_2027_01_01": "perplexity_general_terms_2027_01_01 <- perplexity_aup_2027_01_01",
   "perplexity_comet_tos": "perplexity_general_terms_2026_01_23 <- perplexity_comet_tos",
-  "scenario": "perplexity_comet_tos <- scenario",
-  "sg_cpfta_2003": "perplexity_general_terms_2026_01_23 <- sg_cpfta_2003"
+  "perplexity_general_terms_2026_01_23": "perplexity_comet_tos <- perplexity_general_terms_2026_01_23",
+  "perplexity_general_terms_2027_01_01": "perplexity_comet_tos <- perplexity_general_terms_2027_01_01",
+  "scenario": "perplexity_comet_tos <- scenario"
  }
 }

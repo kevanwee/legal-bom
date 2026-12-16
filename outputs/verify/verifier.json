@@ -30,7 +30,7 @@
     "c": "not_checkable"
    },
    {
-    "id": "dep_comet_overrides_general_privacy",
+    "id": "dep_general_privacy_overridden_by_comet",
     "evidenced_in": "perplexity_comet_tos",
     "a": "pass",
     "found_in": [
@@ -160,7 +160,7 @@
     "c": "pass"
    },
    {
-    "id": "dep_ucta_overrides_california_choice",
+    "id": "dep_general_choice_of_law_overridden_by_ucta",
     "evidenced_in": "sg_ucta_1977",
     "a": "pass",
     "found_in": [
@@ -190,7 +190,7 @@
     "c": "pass"
    },
    {
-    "id": "dep_cpfta_overrides_merchant",
+    "id": "dep_merchant_overridden_by_cpfta",
     "evidenced_in": "sg_cpfta_2003",
     "a": "pass",
     "found_in": [
@@ -200,7 +200,7 @@
     "c": "pass"
    },
    {
-    "id": "dep_cpfta_overrides_general",
+    "id": "dep_general_overridden_by_cpfta",
     "evidenced_in": "sg_cpfta_2003",
     "a": "pass",
     "found_in": [
@@ -382,7 +382,7 @@
     "c": "pass"
    },
    {
-    "id": "dep_cpfta_overrides_merchant",
+    "id": "dep_merchant_overridden_by_cpfta",
     "evidenced_in": "sg_cpfta_2003",
     "a": "pass",
     "found_in": [
@@ -422,7 +422,7 @@
     "c": "pass"
    },
    {
-    "id": "dep_cpfta_overrides_general_2027",
+    "id": "dep_general_overridden_by_cpfta_2027",
     "evidenced_in": "sg_cpfta_2003",
     "a": "pass",
     "found_in": [
@@ -443,7 +443,7 @@
     "c": "not_checkable"
    },
    {
-    "id": "dep_comet_overrides_general_privacy_2027",
+    "id": "dep_general_privacy_overridden_by_comet_2027",
     "evidenced_in": "perplexity_comet_tos",
     "a": "pass",
     "found_in": [
@@ -465,7 +465,7 @@
     "c": "pass"
    },
    {
-    "id": "dep_ucta_overrides_california_choice_2027",
+    "id": "dep_general_choice_of_law_overridden_by_ucta_2027",
     "evidenced_in": "sg_ucta_1977",
     "a": "pass",
     "found_in": [
